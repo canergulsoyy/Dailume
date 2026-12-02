@@ -7,7 +7,7 @@
 import { parse } from 'csv-parse/sync';
 import fs from 'node:fs';
 import path from 'node:path';
-import { LEVELS } from '../lib/core/types';
+import { CefrLevel, LEVELS, levelIndex } from '../lib/core/types';
 import { DATA_DIR } from './load';
 import { POS } from './schemas';
 import { slugify } from './transform';
@@ -67,8 +67,21 @@ export function mergeSkeleton(existing: { id?: string; headword: string; pos: st
   return { added, skipped };
 }
 
+/** Kelime seviyesi kategorinin alt sınırından düşük olamaz; kategori var olmalı. */
+export function checkCategories(entries: SkeletonEntry[], categories: Record<string, CefrLevel>): string[] {
+  const errors: string[] = [];
+  for (const e of entries) {
+    const min = categories[e.category];
+    if (!min) errors.push(`${e.headword}: bilinmeyen kategori ${e.category}`);
+    else if (levelIndex(e.level as CefrLevel) < levelIndex(min)) errors.push(`${e.headword}: ${e.level} < ${e.category} alt sınırı ${min}`);
+  }
+  return errors;
+}
+
 function main() {
-  const { entries, errors } = parseSkeleton(fs.readFileSync(SKELETON_FILE, 'utf8'));
+  const { entries, errors: parseErrors } = parseSkeleton(fs.readFileSync(SKELETON_FILE, 'utf8'));
+  const cats = parse(fs.readFileSync(path.join(DATA_DIR, 'categories.csv'), 'utf8'), { columns: true, bom: true }) as Record<string, string>[];
+  const errors = [...parseErrors, ...checkCategories(entries, Object.fromEntries(cats.map((c) => [c.id, c.level_min as CefrLevel])))];
   if (errors.length) {
     for (const e of errors) console.error(e);
     process.exit(1);

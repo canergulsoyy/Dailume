@@ -15,3 +15,12 @@ kontrolü bekliyor) → `approved` (yayına girer).
    `content:build:dev` taslakları da alır. `pending` satırlar hiçbir derlemeye girmez.
 
 Hakkında ekranı yalnızca içerikte GERÇEKTEN kullanılan dış kaynakları listeler (LICENSES.md ile eşleşir).
+
+## Güncelleme (2026-12-02): referans karşılaştırması
+- Kullanıcının sağladığı Oxford 3000/5000 PDF'leri (© OUP) planın 4.1 kuralı gereği **içe aktarılmadı**;
+  yalnızca kapsam analizi için kullanıldı. Referanstaki A1/A2 kelimelerin %73'ü zaten vardı; boşluklar
+  (A1: 119, A2: 333) konu konu incelendi ve 469 kelime proje içi seçim, kategori ve seviye etiketleriyle
+  eklendi. Uygunsuz/çift anlamlı (drug, gun, god) ve aşırı teknik kelimeler bilinçli olarak dışarıda bırakıldı.
+- Yeni kategori: `cat-news-society` (Haberler ve toplum, A2).
+- `cat-tech-phone` alt sınırı A1'e indi: phone/computer/email gibi kelimeler başlangıç seviyesidir
+  (yeni `checkCategories` kontrolü bu tutarsızlığı yakaladı; iskelet artık seviye<kategori alt sınırı satırlarını reddeder).

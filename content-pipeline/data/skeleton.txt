@@ -101,3 +101,71 @@ A2|cat-hobbies-sports|adjective: active, sporty, competitive, exciting, boring, 
 A2|cat-tech-phone|noun: technology, device, smartphone, screen, touchscreen, mouse, printer, speaker, headphones, microphone, webcam, software, program, application, download, upload, file, folder, document, link, browser, search engine, social media, account, profile, username, online, network, Wi-Fi, signal, data, storage, memory, update, settings, notification, text message, voice message, video call, selfie, emoji, robot, electricity
 A2|cat-tech-phone|verb: download, upload, install, delete, save, send, receive, share, post, like, follow, search, click, type, scroll, log in, log out, sign up, charge, connect, disconnect, restart, update, back up, text, call back, hang up, switch off
 A2|cat-tech-phone|adjective: online, offline, digital, electronic, wireless, smart, modern, fast, slow, useful, available, connected, dead
+
+# ==================== Kapsam boşlukları (2026-12-02) ====================
+# Bir dış listeyle yapılan iç karşılaştırmada görülen konu boşlukları için EKLENDİ. Dış liste içe aktarılmadı:
+# kelime seçimi, konu gruplaması ve seviye etiketleri proje içinde, Türkçe konuşan yetişkin öğrenci için yapıldı.
+
+# --- A1 ---
+A1|cat-common-phrases|phrase: have to, a lot of, because of, no one, thank you very much, be born, wake up early
+A1|cat-common-phrases|interjection: hey, oh, yeah
+A1|cat-common-phrases|adverb: not, off, upstairs, downstairs, a little, of course
+A1|cat-common-phrases|preposition: of, by, from, like
+A1|cat-common-phrases|determiner: both, few, more, most, enough
+A1|cat-common-phrases|pronoun: anyone, anything, everybody, somebody, yourself, nobody
+A1|cat-common-phrases|adjective: favorite, extra, dear, quick, high, low, poor, rich, left, right, awesome, same
+A1|cat-common-phrases|noun: thing, way, place, part, reason, idea, lot, life, end, beginning, fact, example, situation, space
+A1|cat-basic-verbs|verb: thank, become, mean, could, would, will, may, might, need to, happen
+A1|cat-school-education|noun: article, chart, conversation, description, detail, dialogue, form, information, line, list, meaning, note, opinion, phrase, spelling, title, topic, reader, difference, paper
+A1|cat-family-people|noun: parent, grandparent, actor, actress, dancer, visitor, worker, people, life
+A1|cat-hobbies-sports|noun: club, dancing, cooking, magazine, blog, event, group, model, photograph, newspaper, news
+A1|cat-home-objects|noun: machine, object, pair, thing, space, purple
+A1|cat-clothes|noun: boot, shoe, pants, sock
+A1|cat-numbers-time|number: fourth, fifth, sixth, tenth
+A1|cat-numbers-time|noun: end, routine, meter, cent, weekend
+A1|cat-city-directions|noun: police, bar, place, front, left, right
+A1|cat-weather-nature|noun: farm, pig, goat, duck
+A1|cat-home-objects|noun: tv, telephone
+A1|cat-shopping|noun: pound, shopping, euro cent
+
+# --- A2 ---
+A2|cat-common-phrases|phrase: according to, instead of, used to, as well as, at least, more or less
+A2|cat-common-phrases|interjection: ah, wow, sir
+A2|cat-common-phrases|pronoun: anybody, hers, herself, himself, itself, ourselves, themselves, none
+A2|cat-common-phrases|preposition: onto, toward
+A2|cat-common-phrases|adverb: anymore, badly, completely, correctly, definitely, differently, extremely, fortunately, happily, loudly, quietly, sadly, normally, forward, overseas, least, less
+A2|cat-common-phrases|determiner: several, such
+A2|cat-common-phrases|adjective: alive, asleep, likely, exact, typical, unusual, ordinary, regular, separate, specific, particular, surprising, incredible, enormous, huge, brilliant, helpful, deep, thick, double, fair, original, everyday, informal, missing, lost, male, female, human, individual, major, ideal, extreme
+A2|cat-common-phrases|noun: amount, average, case, chance, choice, condition, effect, error, evidence, factor, feature, figure, image, level, manner, matter, method, middle, option, possibility, purpose, sense, series, shape, side, sort, source, step, system, top, bottom, variety, bit, gap, hole, circle, ground
+A2|cat-basic-verbs|verb: achieve, act, affect, behave, burn, cause, consider, control, deal with, depend, express, fight, focus, identify, involve, react, refer to, request, respond, rise, shut, wish, comment, greet, predict, perform, invent, communicate
+A2|cat-family-people|noun: birth, death, human, individual, guy, teenager, adult, lifestyle, habit, height, weight, voice, laughter, behavior, personality
+A2|cat-family-people|adjective: teenage, alive, lucky, crazy, helpful, friendly, ordinary
+A2|cat-feelings|noun: argument, joke, luck, secret, trouble, thought, wish, attention, pleasure
+A2|cat-feelings|adjective: scary, lucky, crazy, surprising, brilliant
+A2|cat-health-doctor|noun: ankle, wrist, elbow, cigarette, smoking, virus, condition, weight, height, habit, physical exercise
+A2|cat-health-doctor|adjective: medical, physical, asleep, alive
+A2|cat-health-doctor|verb: smoke, burn, recover
+A2|cat-home-objects|noun: closet, refrigerator, stove, garbage, toy, stair, step, wheel, equipment, material, gold, silver
+A2|cat-clothes|noun: clothing, jewelry, sneaker, sock
+A2|cat-food-drink|noun: candy, chip, grocery, gas stove
+A2|cat-weather-nature|noun: frog, pet, continent, ground, disaster, environment
+A2|cat-hobbies-sports|noun: hockey, soccer, jazz, pop music, cartoon, comedy, drama, fiction, novel, drawing, painter, musician, singing, athlete, award, audience, stage, scene, series, camp, record, recording, runner, player, performance
+A2|cat-hobbies-sports|adjective: classical, musical
+A2|cat-tech-phone|noun: audio, code, mobile, user, web, site, cell phone, image, system, recording
+A2|cat-transport-travel|noun: motorcycle, railroad, transportation, traveler, gas, engine, driving, flying, wheel, tourism, guide, map
+A2|cat-transport-travel|adjective: underground, overseas
+A2|cat-school-education|noun: ability, explanation, instruction, instructor, introduction, lab, learning, mathematics, method, research, researcher, teaching, thinking, understanding, column, symbol, unit, experiment, discovery, invention, diary, discussion, solution, suggestion, survey, statement, section, paragraph
+A2|cat-school-education|verb: analyze, invent, refer to
+A2|cat-work-office|noun: advantage, benefit, assistant, clerk, director, designer, officer, reporter, organization, industry, process, progress, strategy, target, rate, percent, billion, position, role, leader, opportunity, permission, request, response, mail, stamp, advertisement, advertising, deal, expert, method, unit
+A2|cat-work-office|verb: advertise, publish, achieve, manage, organize
+A2|cat-shopping|noun: penny, credit, deal, choice, option, variety, advertisement
+A2|cat-news-society|noun: news, media, government, president, mayor, law, crime, criminal, thief, detective, prison, police officer, army, war, peace, society, community, charity, tradition, culture, region, state, country, celebrity, speech, power, movement, evidence, violence, election, vote
+A2|cat-news-society|adjective: social, traditional, political, international, national, public, private, local, official
+A2|cat-news-society|verb: vote, protest, report, announce, support, fight, publish
+A1|cat-common-phrases|noun: advice, action
+A1|cat-common-phrases|adjective: common, personal
+A2|cat-common-phrases|noun: success, decision, danger, noise, expression, alternative
+A2|cat-family-people|noun: invitation, background
+A2|cat-hobbies-sports|noun: author, poster, listener
+A2|cat-tech-phone|verb: chat
+A2|cat-home-objects|adjective: electrical

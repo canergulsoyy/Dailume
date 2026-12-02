@@ -44,3 +44,6 @@ yarn-error.*
 content-pipeline/.cache/
 coverage/
 .env
+
+# Telifli referans belgeler (yalnız iç karşılaştırma; dağıtılmaz)
+docs/sources/

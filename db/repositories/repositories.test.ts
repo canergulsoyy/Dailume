@@ -5,7 +5,7 @@ describe('içerik repository (bellek içi SQLite)', () => {
 
   it('sürüm, kategoriler ve kelimeler okunur', () => {
     expect(contentRepo.getVersion()).toBe(1);
-    expect(contentRepo.getCategories()).toHaveLength(20);
+    expect(contentRepo.getCategories()).toHaveLength(21);
     expect(contentRepo.getAllWords().length).toBeGreaterThanOrEqual(200);
   });
 

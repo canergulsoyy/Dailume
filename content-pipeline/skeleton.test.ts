@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { mergeSkeleton, parseSkeleton } from './skeleton';
+import { checkCategories, mergeSkeleton, parseSkeleton } from './skeleton';
 
 describe('kelime iskeleti', () => {
   it('satırları çözer, hatalı seviye/türü bildirir', () => {
@@ -20,6 +20,29 @@ describe('kelime iskeleti', () => {
     );
     expect(skipped).toBe(2);
     expect(added.map((a) => a.id)).toEqual(['light-adjective']);
+  });
+
+  it('seviye kategori alt sınırının altında olamaz', () => {
+    const errs = checkCategories(
+      [
+        { headword: 'tv', pos: 'noun', level: 'A1', category: 'cat-tech' },
+        { headword: 'app', pos: 'noun', level: 'A2', category: 'cat-tech' },
+        { headword: 'x', pos: 'noun', level: 'A2', category: 'yok' },
+      ],
+      { 'cat-tech': 'A2' },
+    );
+    expect(errs).toHaveLength(2);
+  });
+
+  it('gerçek iskelet dosyası kategorilerle tutarlı', () => {
+    const cats = fs
+      .readFileSync(path.join(__dirname, 'data', 'categories.csv'), 'utf8')
+      .trim()
+      .split(/\r?\n/)
+      .slice(1)
+      .map((l) => l.trim().split(','));
+    const { entries } = parseSkeleton(fs.readFileSync(path.join(__dirname, 'data', 'skeleton.txt'), 'utf8'));
+    expect(checkCategories(entries, Object.fromEntries(cats.map((c) => [c[0], c[6] as never])))).toEqual([]);
   });
 
   it('gerçek iskelet dosyası hatasız çözülür ve A1/A2 içerir', () => {
