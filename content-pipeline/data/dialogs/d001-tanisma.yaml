@@ -1,0 +1,41 @@
+id: d001
+title_tr: İlk tanışma
+scene: Bir dil kursunda iki öğrenci tanışıyor
+level: preA1
+category: cat-greetings
+status: draft
+lines:
+  - speaker: Ali
+    en: Hello! My name is Ali.
+    tr: Merhaba! Benim adım Ali.
+  - speaker: Emma
+    en: Hi Ali, I'm Emma. Nice to meet you.
+    tr: Selam Ali, ben Emma. Tanıştığıma memnun oldum.
+  - speaker: Ali
+    en: Nice to meet you too. Where are you from?
+    tr: Ben de memnun oldum. Nerelisin?
+  - speaker: Emma
+    en: I'm from London. And you?
+    tr: Londralıyım. Ya sen?
+  - speaker: Ali
+    en: I'm from Izmir. I'm a student.
+    tr: Ben İzmirliyim. Öğrenciyim.
+  - speaker: Emma
+    en: Me too! How are you today?
+    tr: Ben de! Bugün nasılsın?
+  - speaker: Ali
+    en: I'm fine, thanks. See you later!
+    tr: İyiyim, teşekkürler. Sonra görüşürüz!
+  - speaker: Emma
+    en: Bye, Ali!
+    tr: Hoşça kal, Ali!
+questions:
+  - prompt_tr: Emma nereli?
+    options: [Londra, İzmir, Ankara]
+    answer: 0
+  - prompt_tr: Ali ne iş yapıyor?
+    options: [Öğretmen, Öğrenci, Doktor]
+    answer: 1
+  - prompt_tr: Ali bugün nasıl?
+    options: [Yorgun, Üzgün, İyi]
+    answer: 2

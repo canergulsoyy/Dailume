@@ -1,0 +1,41 @@
+id: d004
+title_tr: Ailemi tanıtıyorum
+scene: İki arkadaş bir aile fotoğrafına bakıyor
+level: preA1
+category: cat-family-people
+status: draft
+lines:
+  - speaker: Leyla
+    en: Look, this is a picture of my family.
+    tr: Bak, bu ailemin bir fotoğrafı.
+  - speaker: Tom
+    en: Nice! Who is this man?
+    tr: Güzel! Bu adam kim?
+  - speaker: Leyla
+    en: That's my father. He is a doctor.
+    tr: O babam. Doktor.
+  - speaker: Tom
+    en: And the woman next to him?
+    tr: Ya yanındaki kadın?
+  - speaker: Leyla
+    en: That's my mother. She is a teacher.
+    tr: O annem. Öğretmen.
+  - speaker: Tom
+    en: Do you have brothers or sisters?
+    tr: Erkek ya da kız kardeşin var mı?
+  - speaker: Leyla
+    en: Yes, one brother. He is ten years old.
+    tr: Evet, bir erkek kardeşim var. On yaşında.
+  - speaker: Tom
+    en: You have a happy family.
+    tr: Mutlu bir ailen var.
+questions:
+  - prompt_tr: Leyla'nın babası ne iş yapıyor?
+    options: [Öğretmen, Doktor, Aşçı]
+    answer: 1
+  - prompt_tr: Leyla'nın kaç kardeşi var?
+    options: [Bir, İki, Hiç]
+    answer: 0
+  - prompt_tr: Kardeşi kaç yaşında?
+    options: [Sekiz, On iki, On]
+    answer: 2

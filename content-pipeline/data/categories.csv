@@ -1,0 +1,21 @@
+id,slug,name_tr,icon,color,order,level_min
+cat-greetings,greetings,Selamlaşma ve tanışma,hand-left-outline,#0B63B6,1,preA1
+cat-numbers-time,numbers-time,Sayılar ve zaman,time-outline,#6A4BB8,2,preA1
+cat-family-people,family-people,Aile ve insanlar,people-outline,#B0263F,3,preA1
+cat-home-objects,home-objects,Ev ve eşyalar,home-outline,#1D7348,4,preA1
+cat-food-drink,food-drink,Yemek ve içecek,restaurant-outline,#B8481A,5,preA1
+cat-restaurant-cafe,restaurant-cafe,Restoran ve kafe,cafe-outline,#8A5A00,6,A1
+cat-shopping,shopping,Alışveriş,cart-outline,#0B63B6,7,A1
+cat-clothes,clothes,Giyim,shirt-outline,#6A4BB8,8,A1
+cat-city-directions,city-directions,Şehir ve yön tarifi,map-outline,#1D7348,9,A1
+cat-transport-travel,transport-travel,Ulaşım ve seyahat,bus-outline,#B8481A,10,A1
+cat-airport-hotel,airport-hotel,Havalimanı ve otel,airplane-outline,#0B63B6,11,A2
+cat-health-doctor,health-doctor,Sağlık ve doktor,medkit-outline,#B0263F,12,A2
+cat-feelings,feelings,Duygular,happy-outline,#6A4BB8,13,A1
+cat-work-office,work-office,İş ve ofis,briefcase-outline,#3A4450,14,A2
+cat-school-education,school-education,Okul ve eğitim,school-outline,#1D7348,15,A1
+cat-weather-nature,weather-nature,Hava durumu ve doğa,partly-sunny-outline,#0B63B6,16,A1
+cat-hobbies-sports,hobbies-sports,Hobiler ve spor,football-outline,#B8481A,17,A1
+cat-tech-phone,tech-phone,Teknoloji ve telefon,phone-portrait-outline,#3A4450,18,A2
+cat-basic-verbs,basic-verbs,Temel fiiller,flash-outline,#B0263F,19,preA1
+cat-common-phrases,common-phrases,Sık kullanılan kalıplar,chatbubbles-outline,#8A5A00,20,preA1

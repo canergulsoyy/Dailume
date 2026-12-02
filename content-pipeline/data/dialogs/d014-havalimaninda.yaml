@@ -1,0 +1,41 @@
+id: d014
+title_tr: "Havalimanında check-in"
+scene: "Bir yolcu uçuş için bagaj veriyor"
+level: A2
+category: cat-airport-hotel
+status: draft
+lines:
+  - speaker: "Görevli"
+    en: "Good morning. Where are you flying to today?"
+    tr: "Günaydın. Bugün nereye uçuyorsunuz?"
+  - speaker: "Zeynep"
+    en: "To London. Here's my passport."
+    tr: "Londra'ya. Buyurun pasaportum."
+  - speaker: "Görevli"
+    en: "Do you have any bags to check in?"
+    tr: "Teslim edeceğiniz bavulunuz var mı?"
+  - speaker: "Zeynep"
+    en: "Just this suitcase. I'll keep my backpack as hand luggage."
+    tr: "Sadece bu valiz. Sırt çantamı el bagajı olarak tutacağım."
+  - speaker: "Görevli"
+    en: "Please put it on the scale. It's twenty-two kilos, that's fine."
+    tr: "Lütfen teraziye koyun. Yirmi iki kilo, sorun yok."
+  - speaker: "Zeynep"
+    en: "Could I have an aisle seat, please?"
+    tr: "Koridor tarafı alabilir miyim lütfen?"
+  - speaker: "Görevli"
+    en: "Sure. Here's your boarding pass. Boarding starts at ten forty at gate twelve."
+    tr: "Tabii. İşte biniş kartınız. Biniş on kırkta, on ikinci kapıda başlıyor."
+  - speaker: "Zeynep"
+    en: "Thank you!"
+    tr: "Teşekkürler!"
+questions:
+  - prompt_tr: "Zeynep nereye uçuyor?"
+    options: ["Paris'e", "Londra'ya", "Roma'ya"]
+    answer: 1
+  - prompt_tr: "Valiz kaç kilo?"
+    options: ["On iki", "Yirmi iki", "Otuz"]
+    answer: 1
+  - prompt_tr: "Biniş hangi kapıda?"
+    options: ["On iki", "Yirmi", "Dört"]
+    answer: 0

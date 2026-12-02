@@ -1,0 +1,41 @@
+id: d008
+title_tr: "Yol sormak"
+scene: "Bir turist sokakta müzeye nasıl gideceğini soruyor"
+level: A1
+category: cat-city-directions
+status: draft
+lines:
+  - speaker: "Turist"
+    en: "Excuse me, where is the city museum?"
+    tr: "Affedersiniz, şehir müzesi nerede?"
+  - speaker: "Ece"
+    en: "Go straight and turn left at the bank."
+    tr: "Düz gidin ve bankanın oradan sola dönün."
+  - speaker: "Turist"
+    en: "Is it far from here?"
+    tr: "Buradan uzak mı?"
+  - speaker: "Ece"
+    en: "No, it's about five minutes on foot."
+    tr: "Hayır, yürüyerek yaklaşık beş dakika."
+  - speaker: "Turist"
+    en: "Is it next to the park?"
+    tr: "Parkın yanında mı?"
+  - speaker: "Ece"
+    en: "Yes, it's opposite the park, near a big bridge."
+    tr: "Evet, parkın karşısında, büyük bir köprünün yakınında."
+  - speaker: "Turist"
+    en: "Thank you very much!"
+    tr: "Çok teşekkür ederim!"
+  - speaker: "Ece"
+    en: "You're welcome. Have a nice day!"
+    tr: "Rica ederim. İyi günler!"
+questions:
+  - prompt_tr: "Turist nereye gitmek istiyor?"
+    options: ["Müzeye", "Bankaya", "Parka"]
+    answer: 0
+  - prompt_tr: "Bankanın oradan hangi yöne dönmeli?"
+    options: ["Sağa", "Sola", "Geri"]
+    answer: 1
+  - prompt_tr: "Müze yürüyerek kaç dakika?"
+    options: ["Beş", "On beş", "Otuz"]
+    answer: 0

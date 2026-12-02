@@ -1,0 +1,41 @@
+id: d005
+title_tr: Yeni ev
+scene: Bir arkadaş yeni taşınılan evi geziyor
+level: preA1
+category: cat-home-objects
+status: draft
+lines:
+  - speaker: Mert
+    en: Welcome to my new home!
+    tr: Yeni evime hoş geldin!
+  - speaker: Anna
+    en: Thank you! It's very nice.
+    tr: Teşekkürler! Çok güzel.
+  - speaker: Mert
+    en: This is the kitchen. It's small but clean.
+    tr: Burası mutfak. Küçük ama temiz.
+  - speaker: Anna
+    en: I like the big window.
+    tr: Büyük pencereyi sevdim.
+  - speaker: Mert
+    en: And this is my room. The walls are blue.
+    tr: Bu da benim odam. Duvarlar mavi.
+  - speaker: Anna
+    en: Where is the bathroom?
+    tr: Banyo nerede?
+  - speaker: Mert
+    en: Next to the kitchen. Do you want tea?
+    tr: Mutfağın yanında. Çay ister misin?
+  - speaker: Anna
+    en: Yes, please!
+    tr: Evet, lütfen!
+questions:
+  - prompt_tr: Mutfak nasıl?
+    options: [Büyük ve eski, Küçük ama temiz, Kirli]
+    answer: 1
+  - prompt_tr: Mert'in odasının duvarları ne renk?
+    options: [Mavi, Beyaz, Yeşil]
+    answer: 0
+  - prompt_tr: Banyo nerede?
+    options: [Odanın yanında, Bahçede, Mutfağın yanında]
+    answer: 2

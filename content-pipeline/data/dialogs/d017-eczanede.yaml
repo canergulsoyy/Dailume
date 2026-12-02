@@ -1,0 +1,41 @@
+id: d017
+title_tr: "Eczanede"
+scene: "Bir müşteri öksürük için ilaç alıyor"
+level: A2
+category: cat-health-doctor
+status: draft
+lines:
+  - speaker: "Eczacı"
+    en: "Hello, how can I help you?"
+    tr: "Merhaba, nasıl yardımcı olabilirim?"
+  - speaker: "Ali"
+    en: "I have a bad cough. Do you have something for it?"
+    tr: "Kötü bir öksürüğüm var. Bunun için bir şeyiniz var mı?"
+  - speaker: "Eczacı"
+    en: "Is it a dry cough?"
+    tr: "Kuru öksürük mü?"
+  - speaker: "Ali"
+    en: "Yes, and it's worse at night."
+    tr: "Evet, ve geceleri daha kötü."
+  - speaker: "Eczacı"
+    en: "This syrup is good. Take one spoon three times a day."
+    tr: "Bu şurup iyidir. Günde üç kez bir kaşık alın."
+  - speaker: "Ali"
+    en: "Can I take it with my allergy pills?"
+    tr: "Alerji haplarımla birlikte alabilir miyim?"
+  - speaker: "Eczacı"
+    en: "Yes, that's OK. But if it doesn't get better, see a doctor."
+    tr: "Evet, sorun yok. Ama iyileşmezse doktora görünün."
+  - speaker: "Ali"
+    en: "Thank you very much."
+    tr: "Çok teşekkür ederim."
+questions:
+  - prompt_tr: "Ali'nin sorunu ne?"
+    options: ["Baş ağrısı", "Öksürük", "Diş ağrısı"]
+    answer: 1
+  - prompt_tr: "Öksürük ne zaman daha kötü?"
+    options: ["Sabahları", "Geceleri", "Yemekten sonra"]
+    answer: 1
+  - prompt_tr: "Şurup günde kaç kez alınacak?"
+    options: ["Bir", "İki", "Üç"]
+    answer: 2

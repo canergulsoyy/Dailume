@@ -1,0 +1,41 @@
+id: d010
+title_tr: "Markette alışveriş"
+scene: "Bir müşteri markette ürün arıyor"
+level: A1
+category: cat-shopping
+status: draft
+lines:
+  - speaker: "Can"
+    en: "Excuse me, where can I find the milk?"
+    tr: "Affedersiniz, sütü nerede bulabilirim?"
+  - speaker: "Görevli"
+    en: "It's in the fridge at the end of aisle four."
+    tr: "Dördüncü reyonun sonundaki dolapta."
+  - speaker: "Can"
+    en: "Thanks. And do you have fresh bread?"
+    tr: "Teşekkürler. Taze ekmeğiniz var mı?"
+  - speaker: "Görevli"
+    en: "Yes, the bakery is next to the entrance."
+    tr: "Evet, fırın bölümü girişin yanında."
+  - speaker: "Kasiyer"
+    en: "That's twelve euros and fifty cents."
+    tr: "On iki euro elli sent."
+  - speaker: "Can"
+    en: "Can I pay by card?"
+    tr: "Kartla ödeyebilir miyim?"
+  - speaker: "Kasiyer"
+    en: "Of course. Do you need a bag?"
+    tr: "Tabii ki. Poşet ister misiniz?"
+  - speaker: "Can"
+    en: "No, thank you. I have one."
+    tr: "Hayır, teşekkürler. Bende var."
+questions:
+  - prompt_tr: "Süt nerede?"
+    options: ["Dördüncü reyonda", "Kasada", "Fırının yanında"]
+    answer: 0
+  - prompt_tr: "Fırın bölümü nerede?"
+    options: ["Arka tarafta", "Girişin yanında", "İkinci katta"]
+    answer: 1
+  - prompt_tr: "Can nasıl ödüyor?"
+    options: ["Nakit", "Kartla", "Ödemiyor"]
+    answer: 1

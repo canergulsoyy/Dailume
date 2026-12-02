@@ -1,0 +1,44 @@
+id: d006
+title_tr: "Otelde check-in"
+scene: "Resepsiyonda rezervasyonlu bir odaya giriş yapılıyor"
+level: A2
+category: cat-airport-hotel
+status: draft
+lines:
+  - speaker: "Resepsiyonist"
+    en: "Good evening. Welcome to the Sea View Hotel."
+    tr: "İyi akşamlar. Sea View Otel'e hoş geldiniz."
+  - speaker: "Deniz"
+    en: "Hi, I have a reservation for two nights. My name is Deniz Kaya."
+    tr: "Merhaba, iki gecelik rezervasyonum var. Adım Deniz Kaya."
+  - speaker: "Resepsiyonist"
+    en: "Let me check. Yes, a double room with a sea view."
+    tr: "Kontrol edeyim. Evet, deniz manzaralı bir çift kişilik oda."
+  - speaker: "Resepsiyonist"
+    en: "Could I see your passport, please?"
+    tr: "Pasaportunuzu görebilir miyim lütfen?"
+  - speaker: "Deniz"
+    en: "Here you are. Is breakfast included?"
+    tr: "Buyurun. Kahvaltı dahil mi?"
+  - speaker: "Resepsiyonist"
+    en: "Yes, it's served from seven to ten in the restaurant."
+    tr: "Evet, restoranda yediden ona kadar servis ediliyor."
+  - speaker: "Resepsiyonist"
+    en: "Your room is 304, on the third floor. Here is your key card."
+    tr: "Odanız 304, üçüncü katta. Buyurun anahtar kartınız."
+  - speaker: "Deniz"
+    en: "Thank you. What time is check-out?"
+    tr: "Teşekkürler. Çıkış saati kaçta?"
+  - speaker: "Resepsiyonist"
+    en: "Check-out is at twelve o'clock."
+    tr: "Çıkış saat on ikide."
+questions:
+  - prompt_tr: "Deniz kaç gece kalacak?"
+    options: ["Bir", "İki", "Üç"]
+    answer: 1
+  - prompt_tr: "Kahvaltı saat kaçta bitiyor?"
+    options: ["Dokuzda", "Onda", "On birde"]
+    answer: 1
+  - prompt_tr: "Oda hangi katta?"
+    options: ["Üçüncü", "Dördüncü", "Birinci"]
+    answer: 0

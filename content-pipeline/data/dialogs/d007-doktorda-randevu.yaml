@@ -1,0 +1,44 @@
+id: d007
+title_tr: "Doktorda"
+scene: "Hasta doktora şikâyetini anlatıyor"
+level: A2
+category: cat-health-doctor
+status: draft
+lines:
+  - speaker: "Doktor"
+    en: "Good morning. What seems to be the problem?"
+    tr: "Günaydın. Sorun nedir?"
+  - speaker: "Selin"
+    en: "I've had a headache and a sore throat for three days."
+    tr: "Üç gündür baş ağrım ve boğaz ağrım var."
+  - speaker: "Doktor"
+    en: "Do you have a fever?"
+    tr: "Ateşiniz var mı?"
+  - speaker: "Selin"
+    en: "Yes, last night it was thirty-eight degrees."
+    tr: "Evet, dün gece otuz sekiz dereceydi."
+  - speaker: "Doktor"
+    en: "Let me look at your throat. Open your mouth, please."
+    tr: "Boğazınıza bakayım. Ağzınızı açın lütfen."
+  - speaker: "Doktor"
+    en: "It's a bad cold. Drink a lot of water and rest."
+    tr: "Kötü bir soğuk algınlığı. Bol su için ve dinlenin."
+  - speaker: "Doktor"
+    en: "Take this medicine twice a day after meals."
+    tr: "Bu ilacı günde iki kez yemekten sonra alın."
+  - speaker: "Selin"
+    en: "Thank you, doctor. Should I come back?"
+    tr: "Teşekkürler doktor. Tekrar gelmeli miyim?"
+  - speaker: "Doktor"
+    en: "Only if you don't feel better in five days."
+    tr: "Sadece beş gün içinde iyileşmezseniz."
+questions:
+  - prompt_tr: "Selin'in şikâyeti ne kadar zamandır var?"
+    options: ["Bir gün", "Üç gün", "Bir hafta"]
+    answer: 1
+  - prompt_tr: "Doktor ne tavsiye ediyor?"
+    options: ["Spor yapmayı", "Bol su içip dinlenmeyi", "Hemen ameliyatı"]
+    answer: 1
+  - prompt_tr: "İlaç günde kaç kez alınacak?"
+    options: ["Bir", "İki", "Üç"]
+    answer: 1

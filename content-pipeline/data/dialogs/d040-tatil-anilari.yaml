@@ -1,0 +1,41 @@
+id: d040
+title_tr: "Tatil nasıldı?"
+scene: "İki iş arkadaşı tatilden döndükten sonra konuşuyor"
+level: A2
+category: cat-transport-travel
+status: draft
+lines:
+  - speaker: "Nora"
+    en: "Welcome back! How was your holiday?"
+    tr: "Tekrar hoş geldin! Tatilin nasıldı?"
+  - speaker: "Barış"
+    en: "It was amazing. We went to Cappadocia."
+    tr: "Harikaydı. Kapadokya'ya gittik."
+  - speaker: "Nora"
+    en: "Did you go on a balloon ride?"
+    tr: "Balon turuna çıktınız mı?"
+  - speaker: "Barış"
+    en: "Yes! We got up at four in the morning. It was cold, but the view was beautiful."
+    tr: "Evet! Sabah dörtte kalktık. Soğuktu ama manzara çok güzeldi."
+  - speaker: "Nora"
+    en: "Where did you stay?"
+    tr: "Nerede kaldınız?"
+  - speaker: "Barış"
+    en: "In a small cave hotel. The owners were very friendly."
+    tr: "Küçük bir mağara otelde. Sahipleri çok güler yüzlüydü."
+  - speaker: "Nora"
+    en: "I'd love to go there too."
+    tr: "Ben de oraya gitmeyi çok isterim."
+  - speaker: "Barış"
+    en: "You should! Go in spring, it's not too hot."
+    tr: "Gitmelisin! İlkbaharda git, çok sıcak olmuyor."
+questions:
+  - prompt_tr: "Barış tatilde nereye gitti?"
+    options: ["Bodrum", "Kapadokya", "Trabzon"]
+    answer: 1
+  - prompt_tr: "Balon turu için saat kaçta kalktılar?"
+    options: ["Dörtte", "Altıda", "Sekizde"]
+    answer: 0
+  - prompt_tr: "Barış hangi mevsimi öneriyor?"
+    options: ["Yaz", "Kış", "İlkbahar"]
+    answer: 2

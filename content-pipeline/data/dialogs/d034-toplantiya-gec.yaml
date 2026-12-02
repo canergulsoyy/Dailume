@@ -1,0 +1,41 @@
+id: d034
+title_tr: "Toplantıya geç kalmak"
+scene: "Bir çalışan müdürünü arayıp geç kalacağını söylüyor"
+level: A2
+category: cat-work-office
+status: draft
+lines:
+  - speaker: "Burcu"
+    en: "Hello, Mr. Smith? It's Burcu."
+    tr: "Alo, Bay Smith? Ben Burcu."
+  - speaker: "Bay Smith"
+    en: "Hi Burcu. Is everything OK?"
+    tr: "Merhaba Burcu. Her şey yolunda mı?"
+  - speaker: "Burcu"
+    en: "I'm sorry, but I'll be late for the meeting. My train is delayed."
+    tr: "Özür dilerim ama toplantıya geç kalacağım. Trenim rötar yaptı."
+  - speaker: "Bay Smith"
+    en: "How late will you be?"
+    tr: "Ne kadar geç kalacaksın?"
+  - speaker: "Burcu"
+    en: "About thirty minutes."
+    tr: "Yaklaşık otuz dakika."
+  - speaker: "Bay Smith"
+    en: "No problem. We'll start with the other topics."
+    tr: "Sorun değil. Diğer konularla başlarız."
+  - speaker: "Burcu"
+    en: "Thank you. I'll send you the report now."
+    tr: "Teşekkürler. Raporu şimdi size gönderiyorum."
+  - speaker: "Bay Smith"
+    en: "Great. See you soon."
+    tr: "Harika. Yakında görüşürüz."
+questions:
+  - prompt_tr: "Burcu neden geç kalıyor?"
+    options: ["Trafik var", "Treni rötar yaptı", "Hasta"]
+    answer: 1
+  - prompt_tr: "Ne kadar geç kalacak?"
+    options: ["On dakika", "Otuz dakika", "Bir saat"]
+    answer: 1
+  - prompt_tr: "Burcu ne gönderiyor?"
+    options: ["Raporu", "Fotoğrafı", "Faturayı"]
+    answer: 0

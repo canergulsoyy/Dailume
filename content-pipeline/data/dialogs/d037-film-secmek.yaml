@@ -1,0 +1,38 @@
+id: d037
+title_tr: "Hangi film?"
+scene: "İki arkadaş sinemada film seçiyor"
+level: A1
+category: cat-hobbies-sports
+status: draft
+lines:
+  - speaker: "Jake"
+    en: "Which film do you want to see?"
+    tr: "Hangi filmi izlemek istiyorsun?"
+  - speaker: "Zehra"
+    en: "I don't like horror films. What about a comedy?"
+    tr: "Korku filmlerini sevmiyorum. Komediye ne dersin?"
+  - speaker: "Jake"
+    en: "OK. There's a new comedy at seven fifteen."
+    tr: "Tamam. Yedi on beşte yeni bir komedi var."
+  - speaker: "Zehra"
+    en: "Perfect. Let's buy the tickets."
+    tr: "Mükemmel. Biletleri alalım."
+  - speaker: "Jake"
+    en: "Do you want popcorn?"
+    tr: "Patlamış mısır ister misin?"
+  - speaker: "Zehra"
+    en: "Yes, and a cola, please."
+    tr: "Evet, bir de kola lütfen."
+  - speaker: "Jake"
+    en: "OK, I'll get them. You find our seats."
+    tr: "Tamam, ben alırım. Sen yerlerimizi bul."
+questions:
+  - prompt_tr: "Zehra hangi filmleri sevmiyor?"
+    options: ["Komedi", "Korku", "Animasyon"]
+    answer: 1
+  - prompt_tr: "Film saat kaçta?"
+    options: ["7.15", "7.45", "8.15"]
+    answer: 0
+  - prompt_tr: "Zehra ne içmek istiyor?"
+    options: ["Su", "Kola", "Çay"]
+    answer: 1

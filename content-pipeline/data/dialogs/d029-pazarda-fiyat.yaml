@@ -1,0 +1,41 @@
+id: d029
+title_tr: "Pazarda"
+scene: "Bir müşteri pazarda meyve alıyor"
+level: A1
+category: cat-shopping
+status: draft
+lines:
+  - speaker: "Satıcı"
+    en: "Fresh strawberries! Fresh peaches!"
+    tr: "Taze çilekler! Taze şeftaliler!"
+  - speaker: "Leyla"
+    en: "How much are the strawberries?"
+    tr: "Çilekler ne kadar?"
+  - speaker: "Satıcı"
+    en: "Three euros a kilo."
+    tr: "Kilosu üç euro."
+  - speaker: "Leyla"
+    en: "And the peaches?"
+    tr: "Ya şeftaliler?"
+  - speaker: "Satıcı"
+    en: "Two euros a kilo. They're very sweet today."
+    tr: "Kilosu iki euro. Bugün çok tatlılar."
+  - speaker: "Leyla"
+    en: "OK. One kilo of strawberries and two kilos of peaches, please."
+    tr: "Tamam. Bir kilo çilek ve iki kilo şeftali lütfen."
+  - speaker: "Satıcı"
+    en: "That's seven euros."
+    tr: "Yedi euro."
+  - speaker: "Leyla"
+    en: "Here you are. Thank you!"
+    tr: "Buyurun. Teşekkürler!"
+questions:
+  - prompt_tr: "Çileğin kilosu kaç euro?"
+    options: ["İki", "Üç", "Yedi"]
+    answer: 1
+  - prompt_tr: "Leyla kaç kilo şeftali alıyor?"
+    options: ["Bir", "İki", "Üç"]
+    answer: 1
+  - prompt_tr: "Toplam ne kadar?"
+    options: ["Beş", "Yedi", "Dokuz"]
+    answer: 1

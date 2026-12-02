@@ -1,0 +1,38 @@
+id: d033
+title_tr: "Otobüs durağında"
+scene: "Bir yolcu hangi otobüsün merkeze gittiğini soruyor"
+level: A1
+category: cat-transport-travel
+status: draft
+lines:
+  - speaker: "Yolcu"
+    en: "Excuse me, does this bus go to the city center?"
+    tr: "Affedersiniz, bu otobüs şehir merkezine gidiyor mu?"
+  - speaker: "Kadın"
+    en: "No, you need bus number twelve."
+    tr: "Hayır, on iki numaralı otobüse binmeniz gerekiyor."
+  - speaker: "Yolcu"
+    en: "How often does it come?"
+    tr: "Ne sıklıkla geliyor?"
+  - speaker: "Kadın"
+    en: "Every fifteen minutes."
+    tr: "Her on beş dakikada bir."
+  - speaker: "Yolcu"
+    en: "Can I buy a ticket on the bus?"
+    tr: "Bileti otobüste alabilir miyim?"
+  - speaker: "Kadın"
+    en: "No, you need a card. You can buy one at that kiosk."
+    tr: "Hayır, karta ihtiyacınız var. Şu büfeden alabilirsiniz."
+  - speaker: "Yolcu"
+    en: "Thank you so much!"
+    tr: "Çok teşekkür ederim!"
+questions:
+  - prompt_tr: "Merkeze hangi otobüs gidiyor?"
+    options: ["İki", "On iki", "Yirmi"]
+    answer: 1
+  - prompt_tr: "Otobüs ne sıklıkla geliyor?"
+    options: ["Beş dakikada bir", "On beş dakikada bir", "Saatte bir"]
+    answer: 1
+  - prompt_tr: "Kart nereden alınır?"
+    options: ["Büfeden", "Otobüsten", "İnternetten"]
+    answer: 0

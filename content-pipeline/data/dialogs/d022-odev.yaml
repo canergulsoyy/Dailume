@@ -1,0 +1,38 @@
+id: d022
+title_tr: "Ödev hakkında"
+scene: "İki öğrenci ödev teslim tarihini konuşuyor"
+level: A2
+category: cat-school-education
+status: draft
+lines:
+  - speaker: "Can"
+    en: "Have you finished the history essay?"
+    tr: "Tarih ödevini bitirdin mi?"
+  - speaker: "Mia"
+    en: "Not yet. When is the deadline?"
+    tr: "Henüz değil. Son teslim tarihi ne zaman?"
+  - speaker: "Can"
+    en: "It's on Friday, but the teacher said we can send it by email."
+    tr: "Cuma, ama öğretmen e-postayla gönderebileceğimizi söyledi."
+  - speaker: "Mia"
+    en: "Good. I still need to find more information."
+    tr: "İyi. Hâlâ daha fazla bilgi bulmam gerekiyor."
+  - speaker: "Can"
+    en: "The library has some useful books about it."
+    tr: "Kütüphanede bu konuda faydalı kitaplar var."
+  - speaker: "Mia"
+    en: "Can we go together after class?"
+    tr: "Dersten sonra birlikte gidebilir miyiz?"
+  - speaker: "Can"
+    en: "Sure. Let's meet at the entrance at three."
+    tr: "Tabii. Saat üçte girişte buluşalım."
+questions:
+  - prompt_tr: "Ödev hangi derse ait?"
+    options: ["Tarih", "Matematik", "Fizik"]
+    answer: 0
+  - prompt_tr: "Son teslim günü ne?"
+    options: ["Pazartesi", "Cuma", "Pazar"]
+    answer: 1
+  - prompt_tr: "Nerede buluşacaklar?"
+    options: ["Kafede", "Kütüphane girişinde", "Sınıfta"]
+    answer: 1

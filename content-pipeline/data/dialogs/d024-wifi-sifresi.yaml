@@ -1,0 +1,38 @@
+id: d024
+title_tr: "Wi-Fi şifresi"
+scene: "Bir müşteri kafede internete bağlanmaya çalışıyor"
+level: A2
+category: cat-tech-phone
+status: draft
+lines:
+  - speaker: "Müşteri"
+    en: "Excuse me, do you have Wi-Fi here?"
+    tr: "Affedersiniz, burada Wi-Fi var mı?"
+  - speaker: "Garson"
+    en: "Yes. The password is on your receipt."
+    tr: "Evet. Şifre fişinizin üzerinde."
+  - speaker: "Müşteri"
+    en: "I tried, but it doesn't connect."
+    tr: "Denedim ama bağlanmıyor."
+  - speaker: "Garson"
+    en: "Let me see. Oh, you need to use capital letters."
+    tr: "Bakayım. Ah, büyük harf kullanmanız gerekiyor."
+  - speaker: "Müşteri"
+    en: "It works now, thanks! Is there a socket near here? My battery is low."
+    tr: "Şimdi çalışıyor, teşekkürler! Yakınlarda priz var mı? Şarjım az."
+  - speaker: "Garson"
+    en: "Yes, under the table by the window."
+    tr: "Evet, pencere kenarındaki masanın altında."
+  - speaker: "Müşteri"
+    en: "Perfect. Can I have another coffee, please?"
+    tr: "Mükemmel. Bir kahve daha alabilir miyim lütfen?"
+questions:
+  - prompt_tr: "Wi-Fi şifresi nerede yazıyor?"
+    options: ["Duvarda", "Fişin üzerinde", "Menüde"]
+    answer: 1
+  - prompt_tr: "Neden bağlanmıyordu?"
+    options: ["Büyük harf kullanılmamıştı", "İnternet yoktu", "Telefon kapalıydı"]
+    answer: 0
+  - prompt_tr: "Priz nerede?"
+    options: ["Kapının yanında", "Pencere kenarındaki masanın altında", "Mutfakta"]
+    answer: 1

@@ -1,0 +1,41 @@
+id: d002
+title_tr: Kafede sipariş vermek
+scene: Bir kafede garsona sipariş veriliyor
+level: preA1
+category: cat-restaurant-cafe
+status: draft
+lines:
+  - speaker: Garson
+    en: Good morning! What would you like?
+    tr: Günaydın! Ne alırsınız?
+  - speaker: Zeynep
+    en: Good morning. A coffee, please.
+    tr: Günaydın. Bir kahve lütfen.
+  - speaker: Garson
+    en: Milk and sugar?
+    tr: Süt ve şeker?
+  - speaker: Zeynep
+    en: Milk, please. No sugar.
+    tr: Süt lütfen. Şeker olmasın.
+  - speaker: Garson
+    en: Okay. Anything to eat?
+    tr: Tamam. Yiyecek bir şey?
+  - speaker: Zeynep
+    en: Yes, a cheese sandwich, please.
+    tr: Evet, bir peynirli sandviç lütfen.
+  - speaker: Garson
+    en: Here you are. That's eight lira.
+    tr: Buyurun. Sekiz lira.
+  - speaker: Zeynep
+    en: Thank you very much.
+    tr: Çok teşekkür ederim.
+questions:
+  - prompt_tr: Zeynep ne içiyor?
+    options: [Çay, Kahve, Meyve suyu]
+    answer: 1
+  - prompt_tr: Kahvesine ne istiyor?
+    options: [Yalnızca süt, Süt ve şeker, Yalnızca şeker]
+    answer: 0
+  - prompt_tr: Hesap ne kadar?
+    options: [Beş lira, On lira, Sekiz lira]
+    answer: 2

@@ -1,0 +1,41 @@
+id: d039
+title_tr: "Odada sorun var"
+scene: "Bir otel misafiri resepsiyonu arayıp şikâyet ediyor"
+level: A2
+category: cat-airport-hotel
+status: draft
+lines:
+  - speaker: "Resepsiyon"
+    en: "Reception, how can I help you?"
+    tr: "Resepsiyon, nasıl yardımcı olabilirim?"
+  - speaker: "Misafir"
+    en: "Hi, I'm in room 215. The air conditioner isn't working."
+    tr: "Merhaba, 215 numaralı odadayım. Klima çalışmıyor."
+  - speaker: "Resepsiyon"
+    en: "I'm very sorry. I'll send someone to fix it."
+    tr: "Çok özür dilerim. Tamir için birini göndereceğim."
+  - speaker: "Misafir"
+    en: "Also, there are no towels in the bathroom."
+    tr: "Ayrıca banyoda havlu yok."
+  - speaker: "Resepsiyon"
+    en: "We'll bring some immediately."
+    tr: "Hemen getireceğiz."
+  - speaker: "Misafir"
+    en: "If you can't fix it, can I change rooms?"
+    tr: "Tamir edemezseniz oda değiştirebilir miyim?"
+  - speaker: "Resepsiyon"
+    en: "Of course. We have a room available on the fifth floor."
+    tr: "Tabii ki. Beşinci katta boş bir odamız var."
+  - speaker: "Misafir"
+    en: "Thank you."
+    tr: "Teşekkürler."
+questions:
+  - prompt_tr: "Odada ne çalışmıyor?"
+    options: ["Televizyon", "Klima", "Duş"]
+    answer: 1
+  - prompt_tr: "Banyoda ne eksik?"
+    options: ["Sabun", "Havlu", "Şampuan"]
+    answer: 1
+  - prompt_tr: "Boş oda hangi katta?"
+    options: ["İkinci", "Üçüncü", "Beşinci"]
+    answer: 2

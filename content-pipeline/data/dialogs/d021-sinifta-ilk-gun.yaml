@@ -1,0 +1,38 @@
+id: d021
+title_tr: "Sınıfta ilk gün"
+scene: "Yeni bir öğrenci sınıfta öğretmeniyle tanışıyor"
+level: A1
+category: cat-school-education
+status: draft
+lines:
+  - speaker: "Öğretmen"
+    en: "Good morning, everyone. We have a new student today."
+    tr: "Herkese günaydın. Bugün yeni bir öğrencimiz var."
+  - speaker: "Öğretmen"
+    en: "What's your name?"
+    tr: "Adın ne?"
+  - speaker: "Defne"
+    en: "My name is Defne. I'm from Antalya."
+    tr: "Adım Defne. Antalyalıyım."
+  - speaker: "Öğretmen"
+    en: "Welcome, Defne. Please sit next to Lucas."
+    tr: "Hoş geldin Defne. Lütfen Lucas'ın yanına otur."
+  - speaker: "Lucas"
+    en: "Hi! Do you need a pencil?"
+    tr: "Selam! Kaleme ihtiyacın var mı?"
+  - speaker: "Defne"
+    en: "Yes, please. Thank you!"
+    tr: "Evet, lütfen. Teşekkürler!"
+  - speaker: "Öğretmen"
+    en: "Now, open your books at page ten."
+    tr: "Şimdi kitaplarınızı onuncu sayfada açın."
+questions:
+  - prompt_tr: "Defne nereli?"
+    options: ["İstanbul", "Antalya", "İzmir"]
+    answer: 1
+  - prompt_tr: "Defne kimin yanına oturuyor?"
+    options: ["Lucas", "Öğretmen", "Ayşe"]
+    answer: 0
+  - prompt_tr: "Kitaplar hangi sayfada açılıyor?"
+    options: ["Bir", "On", "Yüz"]
+    answer: 1

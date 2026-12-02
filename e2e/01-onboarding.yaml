@@ -1,0 +1,23 @@
+# Onboarding: hedef, seviye, günlük hedef, bildirim, widget rehberi, ilk oturum (PLAN 5.12)
+appId: com.dailume.app
+---
+- launchApp:
+    clearState: true
+- assertVisible: "İngilizce, gün boyu yanında"
+- tapOn: "Atla"
+- assertVisible: "İngilizceyi ne için öğreniyorsun?"
+- tapOn: "Seyahat.*"
+- tapOn: "Devam"
+- assertVisible: "Seviyen ne?"
+- tapOn: "Pre-A1 · Başlangıç öncesi"
+- tapOn: "Devam"
+- assertVisible: "Günde kaç yeni kelime?"
+- tapOn: "5 kelime.*"
+- tapOn: "Devam"
+- assertVisible: "Gün içinde hatırlatalım mı?"
+- tapOn: "Şimdi değil"
+- assertVisible: "Widget'ı ana ekrana ekle"
+- tapOn: "Atla"
+- assertVisible: "İlk 5 kelimen hazır"
+- tapOn: "İlk oturumu başlat"
+- assertVisible: "Öğrendim"

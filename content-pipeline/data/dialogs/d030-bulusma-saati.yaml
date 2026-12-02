@@ -1,0 +1,35 @@
+id: d030
+title_tr: "Ne zaman buluşalım?"
+scene: "İki arkadaş buluşmak için gün ve saat belirliyor"
+level: preA1
+category: cat-numbers-time
+status: draft
+lines:
+  - speaker: "Ayşe"
+    en: "Can we meet tomorrow?"
+    tr: "Yarın buluşabilir miyiz?"
+  - speaker: "Tom"
+    en: "Tomorrow is Monday. I work."
+    tr: "Yarın pazartesi. Çalışıyorum."
+  - speaker: "Ayşe"
+    en: "What about Tuesday?"
+    tr: "Peki salı?"
+  - speaker: "Tom"
+    en: "Yes, Tuesday is good. What time?"
+    tr: "Evet, salı iyi. Saat kaçta?"
+  - speaker: "Ayşe"
+    en: "At six o'clock?"
+    tr: "Saat altıda?"
+  - speaker: "Tom"
+    en: "OK. See you on Tuesday at six!"
+    tr: "Tamam. Salı altıda görüşürüz!"
+questions:
+  - prompt_tr: "Tom pazartesi ne yapıyor?"
+    options: ["Çalışıyor", "Uyuyor", "Seyahat ediyor"]
+    answer: 0
+  - prompt_tr: "Hangi gün buluşacaklar?"
+    options: ["Pazartesi", "Salı", "Çarşamba"]
+    answer: 1
+  - prompt_tr: "Saat kaçta buluşacaklar?"
+    options: ["Beşte", "Altıda", "Yedide"]
+    answer: 1

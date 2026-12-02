@@ -1,0 +1,38 @@
+id: d003
+title_tr: Saat kaç?
+scene: Otobüs durağında saat soruluyor
+level: preA1
+category: cat-numbers-time
+status: draft
+lines:
+  - speaker: Can
+    en: Excuse me, what time is it?
+    tr: Affedersiniz, saat kaç?
+  - speaker: Sarah
+    en: It's half past eight.
+    tr: Sekiz buçuk.
+  - speaker: Can
+    en: Oh no, I'm late! When is the next bus?
+    tr: Eyvah, geç kaldım! Sonraki otobüs ne zaman?
+  - speaker: Sarah
+    en: In ten minutes.
+    tr: On dakika sonra.
+  - speaker: Can
+    en: Thank you. Is it a long trip to the center?
+    tr: Teşekkürler. Merkeze yolculuk uzun mu?
+  - speaker: Sarah
+    en: No, only twenty minutes.
+    tr: Hayır, sadece yirmi dakika.
+  - speaker: Can
+    en: Great. Have a nice day!
+    tr: Harika. İyi günler!
+questions:
+  - prompt_tr: Saat kaç?
+    options: [Sekiz, Sekiz buçuk, Dokuz]
+    answer: 1
+  - prompt_tr: Sonraki otobüs ne zaman geliyor?
+    options: [On dakika sonra, Yirmi dakika sonra, Bir saat sonra]
+    answer: 0
+  - prompt_tr: Merkeze yolculuk ne kadar sürüyor?
+    options: [On dakika, Bir saat, Yirmi dakika]
+    answer: 2

@@ -1,0 +1,41 @@
+id: d036
+title_tr: "Diş ağrısı"
+scene: "Bir hasta diş hekiminden acil randevu istiyor"
+level: A2
+category: cat-health-doctor
+status: draft
+lines:
+  - speaker: "Sekreter"
+    en: "Good morning, City Dental Clinic."
+    tr: "Günaydın, City Diş Kliniği."
+  - speaker: "Hasta"
+    en: "Hello. I have a terrible toothache. Can I see the dentist today?"
+    tr: "Merhaba. Korkunç bir diş ağrım var. Bugün diş hekimini görebilir miyim?"
+  - speaker: "Sekreter"
+    en: "Let me check. Can you come at two thirty?"
+    tr: "Bakayım. İki buçukta gelebilir misiniz?"
+  - speaker: "Hasta"
+    en: "Yes, I can. Is it an emergency appointment?"
+    tr: "Evet, gelebilirim. Acil randevu mu oluyor?"
+  - speaker: "Sekreter"
+    en: "Yes. Are you a patient here?"
+    tr: "Evet. Burada kayıtlı hasta mısınız?"
+  - speaker: "Hasta"
+    en: "No, this is my first visit."
+    tr: "Hayır, bu ilk ziyaretim."
+  - speaker: "Sekreter"
+    en: "Then please come ten minutes early to fill in a form."
+    tr: "O zaman form doldurmak için lütfen on dakika erken gelin."
+  - speaker: "Hasta"
+    en: "OK. Thank you very much."
+    tr: "Tamam. Çok teşekkür ederim."
+questions:
+  - prompt_tr: "Hastanın sorunu ne?"
+    options: ["Baş ağrısı", "Diş ağrısı", "Kulak ağrısı"]
+    answer: 1
+  - prompt_tr: "Randevu saat kaçta?"
+    options: ["2.00", "2.30", "3.30"]
+    answer: 1
+  - prompt_tr: "Hasta neden erken gelmeli?"
+    options: ["Ödeme yapmak için", "Form doldurmak için", "Sıra almak için"]
+    answer: 1

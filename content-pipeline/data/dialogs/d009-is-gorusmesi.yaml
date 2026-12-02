@@ -1,0 +1,44 @@
+id: d009
+title_tr: "İş görüşmesinde tanışma"
+scene: "Bir aday iş görüşmesinde kendini tanıtıyor"
+level: A2
+category: cat-work-office
+status: draft
+lines:
+  - speaker: "Müdür"
+    en: "Thank you for coming. Please, have a seat."
+    tr: "Geldiğiniz için teşekkürler. Lütfen oturun."
+  - speaker: "Kerem"
+    en: "Thank you. It's nice to meet you."
+    tr: "Teşekkür ederim. Tanıştığımıza memnun oldum."
+  - speaker: "Müdür"
+    en: "Can you tell me a little about yourself?"
+    tr: "Bana biraz kendinizden bahseder misiniz?"
+  - speaker: "Kerem"
+    en: "I'm an engineer. I've worked for a software company for four years."
+    tr: "Mühendisim. Dört yıldır bir yazılım şirketinde çalışıyorum."
+  - speaker: "Müdür"
+    en: "Why do you want to work with us?"
+    tr: "Neden bizimle çalışmak istiyorsunuz?"
+  - speaker: "Kerem"
+    en: "I want to improve my skills and work in an international team."
+    tr: "Becerilerimi geliştirmek ve uluslararası bir ekipte çalışmak istiyorum."
+  - speaker: "Müdür"
+    en: "Do you speak any other languages?"
+    tr: "Başka dil konuşuyor musunuz?"
+  - speaker: "Kerem"
+    en: "Yes, English and a little German."
+    tr: "Evet, İngilizce ve biraz Almanca."
+  - speaker: "Müdür"
+    en: "Great. We'll call you next week."
+    tr: "Harika. Sizi gelecek hafta arayacağız."
+questions:
+  - prompt_tr: "Kerem'in mesleği ne?"
+    options: ["Öğretmen", "Mühendis", "Doktor"]
+    answer: 1
+  - prompt_tr: "Kerem kaç yıldır çalışıyor?"
+    options: ["İki", "Dört", "On"]
+    answer: 1
+  - prompt_tr: "Şirket Kerem'i ne zaman arayacak?"
+    options: ["Yarın", "Gelecek hafta", "Gelecek ay"]
+    answer: 1

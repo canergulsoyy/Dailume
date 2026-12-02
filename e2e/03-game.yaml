@@ -1,0 +1,17 @@
+# Bir oyun: Hızlı alıştırma (5 soru) -> sonuç ekranı
+appId: com.dailume.app
+---
+- launchApp
+- tapOn: "Alıştır"
+- tapOn: "Hızlı alıştırma.*"
+- repeat:
+    times: 5
+    commands:
+      # Şıkların bulunduğu alana dokun (cevap doğru/yanlış olabilir)
+      - tapOn:
+          point: "50%,62%"
+      - tapOn:
+          text: "Sonraki|Bitir"
+          optional: true
+- assertVisible: "Oyun bitti"
+- tapOn: "Bitir"

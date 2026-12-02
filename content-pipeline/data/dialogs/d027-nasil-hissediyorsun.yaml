@@ -1,0 +1,38 @@
+id: d027
+title_tr: "Bugün nasılsın?"
+scene: "İki arkadaş kafede duyguları hakkında konuşuyor"
+level: A1
+category: cat-feelings
+status: draft
+lines:
+  - speaker: "Ece"
+    en: "You look tired. Are you OK?"
+    tr: "Yorgun görünüyorsun. İyi misin?"
+  - speaker: "Max"
+    en: "I'm a bit stressed. I have an exam tomorrow."
+    tr: "Biraz stresliyim. Yarın sınavım var."
+  - speaker: "Ece"
+    en: "Don't worry. You studied a lot."
+    tr: "Endişelenme. Çok çalıştın."
+  - speaker: "Max"
+    en: "Thanks. How about you? You look happy."
+    tr: "Teşekkürler. Ya sen? Mutlu görünüyorsun."
+  - speaker: "Ece"
+    en: "I am! I got a new job today."
+    tr: "Öyleyim! Bugün yeni bir iş buldum."
+  - speaker: "Max"
+    en: "That's great news! I'm so happy for you."
+    tr: "Bu harika bir haber! Senin adına çok mutlu oldum."
+  - speaker: "Ece"
+    en: "Thank you! Good luck with your exam."
+    tr: "Teşekkür ederim! Sınavında bol şans."
+questions:
+  - prompt_tr: "Max neden stresli?"
+    options: ["İşini kaybetti", "Yarın sınavı var", "Hasta"]
+    answer: 1
+  - prompt_tr: "Ece neden mutlu?"
+    options: ["Yeni bir iş buldu", "Tatile gidiyor", "Sınavı geçti"]
+    answer: 0
+  - prompt_tr: "Ece Max'e ne diliyor?"
+    options: ["İyi yolculuklar", "Bol şans", "Geçmiş olsun"]
+    answer: 1

@@ -1,0 +1,41 @@
+id: d013
+title_tr: "Tren bileti almak"
+scene: "Bir yolcu istasyonda gidiş-dönüş bilet alıyor"
+level: A2
+category: cat-transport-travel
+status: draft
+lines:
+  - speaker: "Yolcu"
+    en: "Hello, I'd like a return ticket to Ankara, please."
+    tr: "Merhaba, Ankara'ya gidiş-dönüş bir bilet istiyorum lütfen."
+  - speaker: "Görevli"
+    en: "When would you like to travel?"
+    tr: "Ne zaman seyahat etmek istersiniz?"
+  - speaker: "Yolcu"
+    en: "Tomorrow morning, and back on Sunday."
+    tr: "Yarın sabah, dönüş de pazar günü."
+  - speaker: "Görevli"
+    en: "There's a train at eight fifteen. It arrives at noon."
+    tr: "Sekizi çeyrek geçe bir tren var. Öğlen varıyor."
+  - speaker: "Yolcu"
+    en: "Great. Can I have a window seat?"
+    tr: "Harika. Cam kenarı alabilir miyim?"
+  - speaker: "Görevli"
+    en: "Yes. That's sixty liras in total."
+    tr: "Evet. Toplam altmış lira."
+  - speaker: "Yolcu"
+    en: "Which platform does it leave from?"
+    tr: "Hangi perondan kalkıyor?"
+  - speaker: "Görevli"
+    en: "Platform three. Please arrive ten minutes early."
+    tr: "Üçüncü peron. Lütfen on dakika erken gelin."
+questions:
+  - prompt_tr: "Yolcu nereye gidiyor?"
+    options: ["İzmir'e", "Ankara'ya", "Bursa'ya"]
+    answer: 1
+  - prompt_tr: "Tren saat kaçta kalkıyor?"
+    options: ["8.15", "9.00", "12.00"]
+    answer: 0
+  - prompt_tr: "Tren hangi perondan kalkıyor?"
+    options: ["Birinci", "Üçüncü", "Beşinci"]
+    answer: 1

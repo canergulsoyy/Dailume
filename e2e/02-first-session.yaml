@@ -1,0 +1,13 @@
+# İlk oturum: kelime kartı -> Öğrendim -> Bugün ekranı hedef halkası (onboarding sonrası)
+appId: com.dailume.app
+---
+- launchApp
+- assertVisible: "Günün kelimeleri"
+- tapOn:
+    text: "hello.*"
+    optional: true
+- assertVisible: "Okunuş.*"
+- tapOn: "ABD"
+- tapOn: "Öğrendim"
+- back
+- assertVisible: "Günlük hedef|Bugünkü hedef tamam!"

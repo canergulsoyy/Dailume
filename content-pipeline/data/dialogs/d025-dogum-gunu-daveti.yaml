@@ -1,0 +1,38 @@
+id: d025
+title_tr: "Doğum günü daveti"
+scene: "Bir arkadaş doğum günü partisine davet ediyor"
+level: A1
+category: cat-family-people
+status: draft
+lines:
+  - speaker: "Ada"
+    en: "Hi Ben! It's my birthday on Friday."
+    tr: "Selam Ben! Cuma benim doğum günüm."
+  - speaker: "Ben"
+    en: "Happy early birthday! Are you having a party?"
+    tr: "Şimdiden doğum günün kutlu olsun! Parti yapıyor musun?"
+  - speaker: "Ada"
+    en: "Yes, at my house at seven. Can you come?"
+    tr: "Evet, saat yedide evimde. Gelebilir misin?"
+  - speaker: "Ben"
+    en: "Of course! Who's coming?"
+    tr: "Tabii ki! Kimler geliyor?"
+  - speaker: "Ada"
+    en: "My family and some friends from work."
+    tr: "Ailem ve iş yerinden birkaç arkadaş."
+  - speaker: "Ben"
+    en: "Great. Can I bring anything?"
+    tr: "Harika. Bir şey getireyim mi?"
+  - speaker: "Ada"
+    en: "Just bring yourself! My mother is making a cake."
+    tr: "Sadece kendini getir! Annem pasta yapıyor."
+questions:
+  - prompt_tr: "Ada'nın doğum günü hangi gün?"
+    options: ["Cuma", "Cumartesi", "Pazar"]
+    answer: 0
+  - prompt_tr: "Parti nerede?"
+    options: ["Restoranda", "Ada'nın evinde", "Parkta"]
+    answer: 1
+  - prompt_tr: "Pastayı kim yapıyor?"
+    options: ["Ben", "Ada", "Ada'nın annesi"]
+    answer: 2

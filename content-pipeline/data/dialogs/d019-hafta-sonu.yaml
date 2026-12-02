@@ -1,0 +1,41 @@
+id: d019
+title_tr: "Hafta sonu planları"
+scene: "İki arkadaş hafta sonu ne yapacaklarını konuşuyor"
+level: A1
+category: cat-hobbies-sports
+status: draft
+lines:
+  - speaker: "Burak"
+    en: "What are you doing this weekend?"
+    tr: "Bu hafta sonu ne yapıyorsun?"
+  - speaker: "Lisa"
+    en: "On Saturday I'm playing tennis with my sister."
+    tr: "Cumartesi kız kardeşimle tenis oynuyorum."
+  - speaker: "Burak"
+    en: "Nice! Do you play every week?"
+    tr: "Güzel! Her hafta oynuyor musun?"
+  - speaker: "Lisa"
+    en: "Yes, I love it. What about you?"
+    tr: "Evet, çok seviyorum. Ya sen?"
+  - speaker: "Burak"
+    en: "I'm going to a concert on Sunday evening."
+    tr: "Pazar akşamı bir konsere gidiyorum."
+  - speaker: "Lisa"
+    en: "Which band?"
+    tr: "Hangi grup?"
+  - speaker: "Burak"
+    en: "A local rock band. Do you want to come?"
+    tr: "Yerel bir rock grubu. Gelmek ister misin?"
+  - speaker: "Lisa"
+    en: "Sure, why not!"
+    tr: "Tabii, neden olmasın!"
+questions:
+  - prompt_tr: "Lisa cumartesi ne yapıyor?"
+    options: ["Tenis oynuyor", "Yüzüyor", "Ders çalışıyor"]
+    answer: 0
+  - prompt_tr: "Burak pazar günü nereye gidiyor?"
+    options: ["Maça", "Konsere", "Sinemaya"]
+    answer: 1
+  - prompt_tr: "Lisa davete ne diyor?"
+    options: ["Hayır", "Belki", "Evet"]
+    answer: 2

@@ -1,0 +1,41 @@
+id: d023
+title_tr: "Spor salonuna kayıt"
+scene: "Bir kişi spor salonuna üye olmak istiyor"
+level: A2
+category: cat-hobbies-sports
+status: draft
+lines:
+  - speaker: "Görevli"
+    en: "Hi there! Are you interested in joining the gym?"
+    tr: "Merhaba! Spor salonuna katılmak ister misiniz?"
+  - speaker: "Onur"
+    en: "Yes. How much is the monthly membership?"
+    tr: "Evet. Aylık üyelik ne kadar?"
+  - speaker: "Görevli"
+    en: "It's thirty euros a month, or three hundred for a year."
+    tr: "Aylık otuz euro, yıllık üç yüz."
+  - speaker: "Onur"
+    en: "Are classes like yoga included?"
+    tr: "Yoga gibi dersler dahil mi?"
+  - speaker: "Görevli"
+    en: "Yes, all group classes are included."
+    tr: "Evet, tüm grup dersleri dahil."
+  - speaker: "Onur"
+    en: "What are your opening hours?"
+    tr: "Çalışma saatleriniz neler?"
+  - speaker: "Görevli"
+    en: "We're open from six a.m. to eleven p.m. every day."
+    tr: "Her gün sabah altıdan gece on bire kadar açığız."
+  - speaker: "Onur"
+    en: "Great, I'll take the monthly one first."
+    tr: "Harika, önce aylık olanı alayım."
+questions:
+  - prompt_tr: "Aylık üyelik kaç euro?"
+    options: ["Otuz", "Üç yüz", "On"]
+    answer: 0
+  - prompt_tr: "Grup dersleri dahil mi?"
+    options: ["Evet", "Hayır", "Sadece hafta sonu"]
+    answer: 0
+  - prompt_tr: "Onur hangi üyeliği seçiyor?"
+    options: ["Yıllık", "Aylık", "Haftalık"]
+    answer: 1

@@ -1,0 +1,41 @@
+id: d038
+title_tr: "Hediye almak"
+scene: "Bir müşteri annesine hediye arıyor"
+level: A2
+category: cat-shopping
+status: draft
+lines:
+  - speaker: "Satıcı"
+    en: "Hi, are you looking for anything special?"
+    tr: "Merhaba, özel bir şey mi arıyorsunuz?"
+  - speaker: "Oğuz"
+    en: "Yes, a present for my mother. It's her birthday tomorrow."
+    tr: "Evet, annem için bir hediye. Yarın doğum günü."
+  - speaker: "Satıcı"
+    en: "What does she like?"
+    tr: "Neleri sever?"
+  - speaker: "Oğuz"
+    en: "She likes gardening and reading."
+    tr: "Bahçeyle uğraşmayı ve okumayı sever."
+  - speaker: "Satıcı"
+    en: "How about this book about flowers? It's very popular."
+    tr: "Çiçekler hakkındaki bu kitaba ne dersiniz? Çok popüler."
+  - speaker: "Oğuz"
+    en: "That's a good idea. Can you wrap it as a gift?"
+    tr: "İyi fikir. Hediye paketi yapabilir misiniz?"
+  - speaker: "Satıcı"
+    en: "Of course. If she doesn't like it, she can exchange it within thirty days."
+    tr: "Tabii ki. Beğenmezse otuz gün içinde değiştirebilir."
+  - speaker: "Oğuz"
+    en: "Great, thank you!"
+    tr: "Harika, teşekkürler!"
+questions:
+  - prompt_tr: "Hediye kimin için?"
+    options: ["Kız kardeşi", "Annesi", "Arkadaşı"]
+    answer: 1
+  - prompt_tr: "Oğuz ne alıyor?"
+    options: ["Bir kitap", "Bir çiçek", "Bir eşarp"]
+    answer: 0
+  - prompt_tr: "Hediye kaç gün içinde değiştirilebilir?"
+    options: ["On", "Otuz", "Altmış"]
+    answer: 1

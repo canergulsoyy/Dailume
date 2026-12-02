@@ -1,0 +1,41 @@
+id: d011
+title_tr: "Mağazada kıyafet"
+scene: "Bir müşteri mağazada ceket deniyor"
+level: A1
+category: cat-clothes
+status: draft
+lines:
+  - speaker: "Satıcı"
+    en: "Hello! Can I help you?"
+    tr: "Merhaba! Yardımcı olabilir miyim?"
+  - speaker: "Aylin"
+    en: "Yes, I'm looking for a black jacket."
+    tr: "Evet, siyah bir ceket arıyorum."
+  - speaker: "Satıcı"
+    en: "What size are you?"
+    tr: "Bedeniniz ne?"
+  - speaker: "Aylin"
+    en: "Medium, I think."
+    tr: "Sanırım medium."
+  - speaker: "Satıcı"
+    en: "Here you are. The fitting room is over there."
+    tr: "Buyurun. Deneme kabini şurada."
+  - speaker: "Aylin"
+    en: "It's a little small. Do you have a large?"
+    tr: "Biraz küçük. Large var mı?"
+  - speaker: "Satıcı"
+    en: "Yes, here. It's on sale today, only forty euros."
+    tr: "Evet, buyurun. Bugün indirimde, sadece kırk euro."
+  - speaker: "Aylin"
+    en: "Perfect, I'll take it!"
+    tr: "Mükemmel, alıyorum!"
+questions:
+  - prompt_tr: "Aylin ne arıyor?"
+    options: ["Mavi bir elbise", "Siyah bir ceket", "Beyaz ayakkabı"]
+    answer: 1
+  - prompt_tr: "İlk denediği beden nasıl?"
+    options: ["Biraz küçük", "Çok büyük", "Tam oldu"]
+    answer: 0
+  - prompt_tr: "Ceket kaç euro?"
+    options: ["Dört", "Kırk", "Dört yüz"]
+    answer: 1

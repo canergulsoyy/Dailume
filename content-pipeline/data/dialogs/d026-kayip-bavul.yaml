@@ -1,0 +1,41 @@
+id: d026
+title_tr: "Bavulum kayıp"
+scene: "Bir yolcu havalimanında kayıp bavulunu bildiriyor"
+level: A2
+category: cat-airport-hotel
+status: draft
+lines:
+  - speaker: "Yolcu"
+    en: "Excuse me, my suitcase didn't arrive."
+    tr: "Affedersiniz, valizim gelmedi."
+  - speaker: "Görevli"
+    en: "I'm sorry about that. Which flight were you on?"
+    tr: "Bunun için üzgünüm. Hangi uçuştaydınız?"
+  - speaker: "Yolcu"
+    en: "TK1985 from Istanbul."
+    tr: "İstanbul'dan TK1985."
+  - speaker: "Görevli"
+    en: "Can you describe your suitcase?"
+    tr: "Valizinizi tarif edebilir misiniz?"
+  - speaker: "Yolcu"
+    en: "It's a large red suitcase with a black handle."
+    tr: "Siyah saplı büyük kırmızı bir valiz."
+  - speaker: "Görevli"
+    en: "Please fill in this form. We'll deliver it to your hotel when we find it."
+    tr: "Lütfen bu formu doldurun. Bulduğumuzda otelinize teslim edeceğiz."
+  - speaker: "Yolcu"
+    en: "How long will it take?"
+    tr: "Ne kadar sürer?"
+  - speaker: "Görevli"
+    en: "Usually one or two days."
+    tr: "Genellikle bir ya da iki gün."
+questions:
+  - prompt_tr: "Yolcunun sorunu ne?"
+    options: ["Uçağı kaçırdı", "Valizi gelmedi", "Pasaportunu kaybetti"]
+    answer: 1
+  - prompt_tr: "Valiz ne renk?"
+    options: ["Siyah", "Kırmızı", "Mavi"]
+    answer: 1
+  - prompt_tr: "Valiz nereye teslim edilecek?"
+    options: ["Otele", "Eve", "Havalimanına"]
+    answer: 0

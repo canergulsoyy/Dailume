@@ -1,0 +1,38 @@
+id: d018
+title_tr: "Hava nasıl?"
+scene: "İki arkadaş hava durumu hakkında konuşuyor"
+level: A1
+category: cat-weather-nature
+status: draft
+lines:
+  - speaker: "Ela"
+    en: "What's the weather like today?"
+    tr: "Bugün hava nasıl?"
+  - speaker: "Tom"
+    en: "It's cold and cloudy. I think it will rain."
+    tr: "Soğuk ve bulutlu. Sanırım yağmur yağacak."
+  - speaker: "Ela"
+    en: "Oh no! I wanted to go to the beach."
+    tr: "Eyvah! Sahile gitmek istiyordum."
+  - speaker: "Tom"
+    en: "The weather will be sunny on Sunday."
+    tr: "Pazar günü hava güneşli olacak."
+  - speaker: "Ela"
+    en: "Great! How hot will it be?"
+    tr: "Harika! Ne kadar sıcak olacak?"
+  - speaker: "Tom"
+    en: "About twenty-five degrees."
+    tr: "Yaklaşık yirmi beş derece."
+  - speaker: "Ela"
+    en: "Perfect. Let's go to the beach on Sunday!"
+    tr: "Mükemmel. Pazar günü sahile gidelim!"
+questions:
+  - prompt_tr: "Bugün hava nasıl?"
+    options: ["Güneşli", "Soğuk ve bulutlu", "Karlı"]
+    answer: 1
+  - prompt_tr: "Ela nereye gitmek istiyor?"
+    options: ["Sahile", "Sinemaya", "Dağa"]
+    answer: 0
+  - prompt_tr: "Pazar günü kaç derece olacak?"
+    options: ["Beş", "Yirmi beş", "Otuz beş"]
+    answer: 1

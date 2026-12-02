@@ -1,0 +1,41 @@
+id: d020
+title_tr: "Telefonda toplantı ayarlamak"
+scene: "İki iş arkadaşı telefonda toplantı saati belirliyor"
+level: A2
+category: cat-work-office
+status: draft
+lines:
+  - speaker: "Sarah"
+    en: "Hi Murat, it's Sarah from the marketing department."
+    tr: "Merhaba Murat, ben pazarlama bölümünden Sarah."
+  - speaker: "Murat"
+    en: "Hi Sarah. How can I help?"
+    tr: "Merhaba Sarah. Nasıl yardımcı olabilirim?"
+  - speaker: "Sarah"
+    en: "We need to discuss the new project. Are you free on Tuesday?"
+    tr: "Yeni projeyi konuşmamız gerekiyor. Salı günü müsait misin?"
+  - speaker: "Murat"
+    en: "I'm afraid I have meetings all day on Tuesday."
+    tr: "Maalesef salı bütün gün toplantılarım var."
+  - speaker: "Sarah"
+    en: "How about Wednesday morning?"
+    tr: "Çarşamba sabaha ne dersin?"
+  - speaker: "Murat"
+    en: "Wednesday at ten works for me."
+    tr: "Çarşamba onda bana uyar."
+  - speaker: "Sarah"
+    en: "Great. I'll send you an email with the details."
+    tr: "Harika. Ayrıntıları e-postayla gönderirim."
+  - speaker: "Murat"
+    en: "Perfect. See you on Wednesday."
+    tr: "Mükemmel. Çarşamba görüşürüz."
+questions:
+  - prompt_tr: "Sarah hangi bölümde?"
+    options: ["Satış", "Pazarlama", "Muhasebe"]
+    answer: 1
+  - prompt_tr: "Murat salı neden müsait değil?"
+    options: ["Tatilde", "Hasta", "Toplantıları var"]
+    answer: 2
+  - prompt_tr: "Toplantı ne zaman?"
+    options: ["Salı onda", "Çarşamba onda", "Perşembe öğlen"]
+    answer: 1

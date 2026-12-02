@@ -1,0 +1,13 @@
+# Ayar değişikliği: koyu tema + vurgu rengi + günlük bildirim sayısı
+appId: com.dailume.app
+---
+- launchApp
+- tapOn: "Profil"
+- tapOn: "Ayarlar"
+- tapOn: "Görünüm"
+- tapOn: "Koyu"
+- tapOn: "Orman"
+- back
+- tapOn: "Bildirimler"
+- tapOn: "Günlük bildirim sayısı azalt"
+- assertVisible: "3"

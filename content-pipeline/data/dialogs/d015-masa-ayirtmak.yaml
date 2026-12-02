@@ -1,0 +1,41 @@
+id: d015
+title_tr: "Restoranda masa ayırtmak"
+scene: "Telefonla akşam yemeği için masa ayırtılıyor"
+level: A2
+category: cat-restaurant-cafe
+status: draft
+lines:
+  - speaker: "Restoran"
+    en: "Good afternoon, Blue Fish Restaurant. How can I help?"
+    tr: "Tünaydın, Blue Fish Restoran. Nasıl yardımcı olabilirim?"
+  - speaker: "Emre"
+    en: "Hi, I'd like to book a table for four people."
+    tr: "Merhaba, dört kişilik bir masa ayırtmak istiyorum."
+  - speaker: "Restoran"
+    en: "For which day?"
+    tr: "Hangi gün için?"
+  - speaker: "Emre"
+    en: "This Saturday at eight p.m."
+    tr: "Bu cumartesi akşam sekizde."
+  - speaker: "Restoran"
+    en: "I'm sorry, we're fully booked at eight. Is half past eight OK?"
+    tr: "Üzgünüm, sekizde tamamen doluyuz. Sekiz buçuk olur mu?"
+  - speaker: "Emre"
+    en: "Yes, that's fine. Can we sit on the terrace?"
+    tr: "Evet, olur. Terasta oturabilir miyiz?"
+  - speaker: "Restoran"
+    en: "Of course. Can I have your name and phone number?"
+    tr: "Tabii ki. Adınızı ve telefon numaranızı alabilir miyim?"
+  - speaker: "Emre"
+    en: "Emre Demir, five-five-five, one-two-three, four-five-six."
+    tr: "Emre Demir, beş-beş-beş, bir-iki-üç, dört-beş-altı."
+questions:
+  - prompt_tr: "Masa kaç kişilik?"
+    options: ["İki", "Dört", "Altı"]
+    answer: 1
+  - prompt_tr: "Rezervasyon saat kaçta?"
+    options: ["Sekiz", "Sekiz buçuk", "Dokuz"]
+    answer: 1
+  - prompt_tr: "Emre nerede oturmak istiyor?"
+    options: ["İçeride", "Terasta", "Barda"]
+    answer: 1

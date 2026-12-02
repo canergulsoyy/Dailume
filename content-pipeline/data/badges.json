@@ -1,0 +1,15 @@
+[
+  { "id": "b-first-step", "slug": "first-step", "name_tr": "İlk Adım", "description_tr": "İlk 5 kelimeyi öğren", "icon": "footsteps-outline", "rule": { "type": "words_learned", "count": 5 } },
+  { "id": "b-streak-3", "slug": "streak-3", "name_tr": "Ateş Başladı", "description_tr": "3 günlük seri yap", "icon": "flame-outline", "rule": { "type": "streak", "days": 3 } },
+  { "id": "b-streak-7", "slug": "streak-7", "name_tr": "Haftalık", "description_tr": "7 günlük seri yap", "icon": "flame", "rule": { "type": "streak", "days": 7 } },
+  { "id": "b-streak-30", "slug": "streak-30", "name_tr": "Aylık", "description_tr": "30 günlük seri yap", "icon": "bonfire-outline", "rule": { "type": "streak", "days": 30 } },
+  { "id": "b-hunter-100", "slug": "word-hunter-100", "name_tr": "Kelime Avcısı I", "description_tr": "100 kelime öğren", "icon": "ribbon-outline", "rule": { "type": "words_learned", "count": 100 } },
+  { "id": "b-hunter-500", "slug": "word-hunter-500", "name_tr": "Kelime Avcısı II", "description_tr": "500 kelime öğren", "icon": "medal-outline", "rule": { "type": "words_learned", "count": 500 } },
+  { "id": "b-hunter-1000", "slug": "word-hunter-1000", "name_tr": "Kelime Avcısı III", "description_tr": "1.000 kelime öğren", "icon": "trophy-outline", "rule": { "type": "words_learned", "count": 1000 } },
+  { "id": "b-ears", "slug": "good-ears", "name_tr": "Kulak Dolgunu", "description_tr": "25 diyalog dinle", "icon": "headset-outline", "rule": { "type": "dialogs_completed", "count": 25 } },
+  { "id": "b-lightning", "slug": "lightning", "name_tr": "Şimşek", "description_tr": "Eşleştirmeyi 30 saniyenin altında hatasız bitir", "icon": "flash-outline", "rule": { "type": "match_fast", "maxSeconds": 30 } },
+  { "id": "b-category-master", "slug": "category-master", "name_tr": "Kategori Ustası", "description_tr": "Bir kategorinin tüm kelimelerini öğren", "icon": "grid-outline", "rule": { "type": "category_mastered" } },
+  { "id": "b-early-bird", "slug": "early-bird", "name_tr": "Erkenci", "description_tr": "Saat 08:00'den önce alıştırma yap", "icon": "sunny-outline", "rule": { "type": "practice_time", "before": "08:00" } },
+  { "id": "b-night-owl", "slug": "night-owl", "name_tr": "Gece Kuşu", "description_tr": "Saat 23:00'ten sonra alıştırma yap", "icon": "moon-outline", "rule": { "type": "practice_time", "after": "23:00" } },
+  { "id": "b-level-up", "slug": "level-up", "name_tr": "Seviye Atladın", "description_tr": "Bir CEFR seviyesindeki kelimelerin %80'ini öğren", "icon": "trending-up-outline", "rule": { "type": "level_mastered", "ratio": 0.8 } }
+]

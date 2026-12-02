@@ -1,0 +1,38 @@
+id: d035
+title_tr: "Yeni komşu"
+scene: "Yeni taşınan biri komşusuyla tanışıyor"
+level: A1
+category: cat-family-people
+status: draft
+lines:
+  - speaker: "Mehmet"
+    en: "Hello! I'm your new neighbor. I live in flat five."
+    tr: "Merhaba! Yeni komşunuzum. Beş numaralı dairede oturuyorum."
+  - speaker: "Julia"
+    en: "Oh, welcome! I'm Julia from flat six."
+    tr: "Ah, hoş geldiniz! Ben altı numaralı daireden Julia."
+  - speaker: "Mehmet"
+    en: "Nice to meet you. Do you live with your family?"
+    tr: "Tanıştığıma memnun oldum. Ailenizle mi yaşıyorsunuz?"
+  - speaker: "Julia"
+    en: "Yes, with my husband and two children. And you?"
+    tr: "Evet, eşim ve iki çocuğumla. Ya siz?"
+  - speaker: "Mehmet"
+    en: "I live alone, with my cat."
+    tr: "Yalnız yaşıyorum, kedimle."
+  - speaker: "Julia"
+    en: "How nice! If you need anything, just knock on the door."
+    tr: "Ne güzel! Bir şeye ihtiyacınız olursa kapıyı çalmanız yeterli."
+  - speaker: "Mehmet"
+    en: "Thank you, that's very kind."
+    tr: "Teşekkürler, çok naziksiniz."
+questions:
+  - prompt_tr: "Mehmet hangi dairede oturuyor?"
+    options: ["Beş", "Altı", "İki"]
+    answer: 0
+  - prompt_tr: "Julia'nın kaç çocuğu var?"
+    options: ["Bir", "İki", "Üç"]
+    answer: 1
+  - prompt_tr: "Mehmet kiminle yaşıyor?"
+    options: ["Ailesiyle", "Kedisiyle", "Arkadaşıyla"]
+    answer: 1

@@ -1,0 +1,2302 @@
+id,headword,pos,level,category,ipa_us,ipa_uk,meaning_tr,meaning_en,example_en,example_tr,notes_tr,status
+,hello,interjection,preA1,cat-greetings,həˈloʊ,həˈləʊ,merhaba,"a word you say when you meet someone","Hello, my name is Ali.","Merhaba, benim adım Ali.","Telefonu açarken de ""Hello?"" denir.",draft
+,hi,interjection,preA1,cat-greetings,haɪ,haɪ,selam,"an informal greeting","Hi, how are you?","Selam, nasılsın?",,draft
+,goodbye,interjection,preA1,cat-greetings,ɡʊdˈbaɪ,ɡʊdˈbaɪ,hoşça kal,"a word you say when you leave","Goodbye, see you tomorrow.","Hoşça kal, yarın görüşürüz.",,draft
+,bye,interjection,preA1,cat-greetings,baɪ,baɪ,güle güle,"an informal goodbye","Bye, Mom!","Hoşça kal, anne!",,draft
+,please,adverb,preA1,cat-greetings,pliːz,pliːz,lütfen,"a polite word for asking","A glass of water, please.","Bir bardak su lütfen.","İstek cümlesinin başında veya sonunda kullanılır: ""Please sit down."" / ""Water, please.""",draft
+,thank you,phrase,preA1,cat-greetings,θæŋk juː,θæŋk juː,teşekkür ederim,"words to show you are grateful","Thank you for the tea.","Çay için teşekkür ederim.","Teşekkür edilen şey ""for"" ile gelir: thank you for the tea.",draft
+,thanks,interjection,preA1,cat-greetings,θæŋks,θæŋks,teşekkürler,"an informal way to say thank you","Thanks for your help.","Yardımın için teşekkürler.",,draft
+,sorry,adjective,preA1,cat-greetings,ˈsɑɹi,ˈsɒri,özür dilerim; üzgünüm,"a word to say you feel bad about something","Sorry, I am late.","Özür dilerim, geciktim.","Duyamadığında ""Sorry?"" demek ""Efendim?"" anlamına gelir.",draft
+,yes,adverb,preA1,cat-greetings,jɛs,jɛs,evet,"a word to agree","Yes, I am a student.","Evet, ben bir öğrenciyim.",,draft
+,no,adverb,preA1,cat-greetings,noʊ,nəʊ,hayır,"a word to disagree","No, thank you.","Hayır, teşekkür ederim.",,draft
+,okay,adjective,preA1,cat-greetings,ˌoʊˈkeɪ,ˌəʊˈkeɪ,tamam,"all right","Okay, let's go.","Tamam, hadi gidelim.","Yazıda ""OK"" olarak da görülür.",draft
+,name,noun,preA1,cat-greetings,neɪm,neɪm,isim; ad,"the word people call you","What is your name?","Adın ne?",,draft
+,my,determiner,preA1,cat-greetings,maɪ,maɪ,benim,"belonging to me","This is my bag.","Bu benim çantam.",,draft
+,your,determiner,preA1,cat-greetings,jɔɹ,jɔː,senin; sizin,"belonging to you","Is this your phone?","Bu senin telefonun mu?","""you're"" (you are) ile karıştırma; okunuşları benzerdir.",draft
+,good,adjective,preA1,cat-greetings,ɡʊd,ɡʊd,iyi,"nice or of high quality","This is a good book.","Bu iyi bir kitap.",,draft
+,good morning,phrase,preA1,cat-greetings,ɡʊd ˈmɔɹnɪŋ,ɡʊd ˈmɔːnɪŋ,günaydın,"a greeting in the morning","Good morning, teacher!","Günaydın, öğretmenim!",,draft
+,good night,phrase,preA1,cat-greetings,ɡʊd naɪt,ɡʊd naɪt,iyi geceler,"words you say before sleep","Good night, sleep well.","İyi geceler, iyi uykular.","Selamlaşmak için değil, ayrılırken veya yatarken söylenir; akşam selamı ""Good evening"".",draft
+,night,noun,preA1,cat-greetings,naɪt,naɪt,gece,"the time when it is dark","I read at night.","Geceleri okurum.",,draft
+,evening,noun,preA1,cat-greetings,ˈiːvnɪŋ,ˈiːvnɪŋ,akşam,"the end of the day","See you this evening.","Bu akşam görüşürüz.",,draft
+,welcome,interjection,preA1,cat-greetings,ˈwɛlkəm,ˈwɛlkəm,hoş geldin,"a word to greet a guest","Welcome to our home!","Evimize hoş geldin!","""You're welcome"" ise ""rica ederim"" demektir.",draft
+,excuse me,phrase,preA1,cat-greetings,ɪkˈskjuːz miː,ɪkˈskjuːz miː,affedersiniz,"polite words to get attention","Excuse me, where is the bank?","Affedersiniz, banka nerede?",,draft
+,friend,noun,preA1,cat-greetings,fɹɛnd,frɛnd,arkadaş,"a person you like and know well","She is my best friend.","O benim en iyi arkadaşım.",,draft
+,nice,adjective,preA1,cat-greetings,naɪs,naɪs,hoş; güzel,"pleasant","What a nice day!","Ne güzel bir gün!",,draft
+,meet,verb,preA1,cat-greetings,miːt,miːt,tanışmak; buluşmak,"to see someone for the first time or by plan","Let's meet at five.","Saat beşte buluşalım.",,draft
+,nice to meet you,phrase,preA1,cat-greetings,naɪs tə miːt juː,naɪs tə miːt juː,tanıştığıma memnun oldum,"a polite thing to say when you meet someone","Hi Ayşe, nice to meet you.","Merhaba Ayşe, tanıştığıma memnun oldum.","Karşılık olarak ""Nice to meet you, too."" denir.",draft
+,how are you,phrase,preA1,cat-greetings,haʊ ɑɹ juː,haʊ ɑː juː,nasılsın,"a question about someone's health or mood","Hello! How are you today?","Merhaba! Bugün nasılsın?","Kısa cevap: ""I'm fine, thanks. And you?""",draft
+,fine,adjective,preA1,cat-greetings,faɪn,faɪn,iyi,"well; okay","I'm fine, thanks.","İyiyim, teşekkürler.",,draft
+,how,adverb,preA1,cat-greetings,haʊ,haʊ,nasıl,"in what way","How do you say this in English?","Bunu İngilizce nasıl söylersin?",,draft
+,what,pronoun,preA1,cat-greetings,wʌt,wɒt,ne,"used to ask about a thing","What is this?","Bu ne?",,draft
+,where,adverb,preA1,cat-greetings,wɛɹ,weə,nerede; nereye,"in or to what place","Where are you from?","Nerelisin?",,draft
+,from,preposition,preA1,cat-greetings,fɹʌm,frɒm,-den; -dan,"showing where someone or something starts","I am from Turkey.","Ben Türkiye'denim.",,draft
+,I,pronoun,preA1,cat-greetings,aɪ,aɪ,ben,"the person speaking","I am happy.","Ben mutluyum.","Cümlenin neresinde olursa olsun her zaman büyük harfle yazılır.",draft
+,you,pronoun,preA1,cat-greetings,juː,juː,sen; siz,"the person you are talking to","You are my friend.","Sen benim arkadaşımsın.","Hem tekil (sen) hem çoğul/resmi (siz) için aynıdır.",draft
+,he,pronoun,preA1,cat-greetings,hiː,hiː,o (erkek),"a man or boy","He is a doctor.","O bir doktor.",,draft
+,she,pronoun,preA1,cat-greetings,ʃiː,ʃiː,o (kadın),"a woman or girl","She is my sister.","O benim kız kardeşim.",,draft
+,we,pronoun,preA1,cat-greetings,wiː,wiː,biz,"me and other people","We live in Izmir.","Biz İzmir'de yaşıyoruz.",,draft
+,they,pronoun,preA1,cat-greetings,ðeɪ,ðeɪ,onlar,"other people or things","They are at home.","Onlar evde.",,draft
+,see you,phrase,preA1,cat-greetings,siː juː,siː juː,görüşürüz,"an informal goodbye","See you on Monday!","Pazartesi görüşürüz!",,draft
+,later,adverb,preA1,cat-greetings,ˈleɪtɚ,ˈleɪtə,sonra,"after now","Call me later.","Beni sonra ara.",,draft
+,zero,number,preA1,cat-numbers-time,ˈzɪɹoʊ,ˈzɪərəʊ,sıfır,"the number 0","My room number is zero five.","Oda numaram sıfır beş.","Telefon numaralarında sık sık ""oh"" diye okunur.",draft
+,one,number,preA1,cat-numbers-time,wʌn,wʌn,bir,"the number 1","I have one brother.","Bir erkek kardeşim var.",,draft
+,two,number,preA1,cat-numbers-time,tuː,tuː,iki,"the number 2","Two coffees, please.","İki kahve lütfen.","""to"" ve ""too"" ile aynı okunur.",draft
+,three,number,preA1,cat-numbers-time,θɹiː,θriː,üç,"the number 3","I have three cats.","Üç kedim var.","""th"" sesi için dilin ucu dişlerin arasına gelir; ""tri"" değil.",draft
+,four,number,preA1,cat-numbers-time,fɔɹ,fɔː,dört,"the number 4","The shop opens at four.","Dükkan dörtte açılır.",,draft
+,five,number,preA1,cat-numbers-time,faɪv,faɪv,beş,"the number 5","I work five days a week.","Haftada beş gün çalışırım.",,draft
+,six,number,preA1,cat-numbers-time,sɪks,sɪks,altı,"the number 6","I get up at six.","Altıda kalkarım.",,draft
+,seven,number,preA1,cat-numbers-time,ˈsɛvən,ˈsɛvən,yedi,"the number 7","A week has seven days.","Bir haftada yedi gün var.",,draft
+,eight,number,preA1,cat-numbers-time,eɪt,eɪt,sekiz,"the number 8","School starts at eight.","Okul sekizde başlar.",,draft
+,nine,number,preA1,cat-numbers-time,naɪn,naɪn,dokuz,"the number 9","She is nine years old.","O dokuz yaşında.",,draft
+,ten,number,preA1,cat-numbers-time,tɛn,tɛn,on,"the number 10","Wait ten minutes, please.","Lütfen on dakika bekle.",,draft
+,eleven,number,preA1,cat-numbers-time,ɪˈlɛvən,ɪˈlɛvən,on bir,"the number 11","The film starts at eleven.","Film on birde başlıyor.",,draft
+,twelve,number,preA1,cat-numbers-time,twɛlv,twɛlv,on iki,"the number 12","A year has twelve months.","Bir yılda on iki ay var.",,draft
+,twenty,number,preA1,cat-numbers-time,ˈtwɛnti,ˈtwɛnti,yirmi,"the number 20","I am twenty years old.","Yirmi yaşındayım.",,draft
+,thirty,number,preA1,cat-numbers-time,ˈθɝti,ˈθɜːti,otuz,"the number 30","The bus comes in thirty minutes.","Otobüs otuz dakika içinde gelir.","""thirteen"" (13) ile karıştırma: vurgu thirteen'de sondadır.",draft
+,hundred,number,preA1,cat-numbers-time,ˈhʌndɹəd,ˈhʌndrəd,yüz (sayı),"the number 100","It costs one hundred lira.","Yüz lira tutuyor.",,draft
+,thousand,number,preA1,cat-numbers-time,ˈθaʊzənd,ˈθaʊzənd,bin,"the number 1000","There are a thousand people here.","Burada bin kişi var.",,draft
+,first,adjective,preA1,cat-numbers-time,fɝst,fɜːst,ilk; birinci,"coming before all others","This is my first day.","Bu benim ilk günüm.",,draft
+,number,noun,preA1,cat-numbers-time,ˈnʌmbɚ,ˈnʌmbə,sayı; numara,"a word or sign like 1 or 2","What is your phone number?","Telefon numaran ne?",,draft
+,time,noun,preA1,cat-numbers-time,taɪm,taɪm,zaman; saat,"minutes and hours","What time is it?","Saat kaç?","Saati sormak için ""What time is it?"" kalıbı kullanılır.",draft
+,hour,noun,preA1,cat-numbers-time,ˈaʊɚ,ˈaʊə,saat (süre),"60 minutes","The lesson is one hour.","Ders bir saat.","""h"" okunmaz; bu yüzden ""an hour"" denir.",draft
+,minute,noun,preA1,cat-numbers-time,ˈmɪnɪt,ˈmɪnɪt,dakika,"60 seconds","Wait a minute!","Bir dakika bekle!",,draft
+,day,noun,preA1,cat-numbers-time,deɪ,deɪ,gün,"24 hours","Have a nice day!","İyi günler!",,draft
+,week,noun,preA1,cat-numbers-time,wiːk,wiːk,hafta,"seven days","I see her every week.","Onu her hafta görürüm.",,draft
+,month,noun,preA1,cat-numbers-time,mʌnθ,mʌnθ,ay,"about 30 days","My birthday is next month.","Doğum günüm gelecek ay.",,draft
+,year,noun,preA1,cat-numbers-time,jɪɹ,jɪə,yıl,"twelve months","Happy new year!","Mutlu yıllar!",,draft
+,today,adverb,preA1,cat-numbers-time,təˈdeɪ,təˈdeɪ,bugün,"this day","Today is Monday.","Bugün pazartesi.",,draft
+,tomorrow,adverb,preA1,cat-numbers-time,təˈmɑɹoʊ,təˈmɒrəʊ,yarın,"the day after today","See you tomorrow.","Yarın görüşürüz.",,draft
+,yesterday,adverb,preA1,cat-numbers-time,ˈjɛstɚdeɪ,ˈjɛstədeɪ,dün,"the day before today","I was at home yesterday.","Dün evdeydim.",,draft
+,now,adverb,preA1,cat-numbers-time,naʊ,naʊ,şimdi,"at this time","I am busy now.","Şimdi meşgulüm.",,draft
+,Monday,noun,preA1,cat-numbers-time,ˈmʌndeɪ,ˈmʌndeɪ,pazartesi,"the day after Sunday","I start work on Monday.","Pazartesi işe başlıyorum.","Gün adları büyük harfle yazılır ve ""on"" ile kullanılır: on Monday.",draft
+,Tuesday,noun,preA1,cat-numbers-time,ˈtuːzdeɪ,ˈtjuːzdeɪ,salı,"the day after Monday","We have English on Tuesday.","Salı günü İngilizce dersimiz var.",,draft
+,Wednesday,noun,preA1,cat-numbers-time,ˈwɛnzdeɪ,ˈwɛnzdeɪ,çarşamba,"the day after Tuesday","The shop is closed on Wednesday.","Dükkan çarşamba kapalı.","Yazılışındaki ilk ""d"" okunmaz.",draft
+,Thursday,noun,preA1,cat-numbers-time,ˈθɝzdeɪ,ˈθɜːzdeɪ,perşembe,"the day after Wednesday","I play football on Thursday.","Perşembe futbol oynarım.",,draft
+,Friday,noun,preA1,cat-numbers-time,ˈfɹaɪdeɪ,ˈfraɪdeɪ,cuma,"the day after Thursday","Friday is my favorite day.","Cuma en sevdiğim gün.",,draft
+,Saturday,noun,preA1,cat-numbers-time,ˈsætɚdeɪ,ˈsætədeɪ,cumartesi,"the day after Friday","We go shopping on Saturday.","Cumartesi alışverişe gideriz.",,draft
+,Sunday,noun,preA1,cat-numbers-time,ˈsʌndeɪ,ˈsʌndeɪ,pazar,"the day after Saturday","I sleep late on Sunday.","Pazar günü geç uyurum.",,draft
+,afternoon,noun,preA1,cat-numbers-time,ˌæftɚˈnuːn,ˌɑːftəˈnuːn,öğleden sonra,"the time between noon and evening","Good afternoon!","Tünaydın!",,draft
+,clock,noun,preA1,cat-numbers-time,klɑk,klɒk,saat (duvar saati),"a thing that shows the time","The clock is on the wall.","Saat duvarda.","Kola takılan saat ""watch"" olur.",draft
+,early,adverb,preA1,cat-numbers-time,ˈɝli,ˈɜːli,erken,"before the usual time","I get up early.","Erken kalkarım.",,draft
+,late,adjective,preA1,cat-numbers-time,leɪt,leɪt,geç,"after the usual time","Don't be late!","Geç kalma!",,draft
+,birthday,noun,preA1,cat-numbers-time,ˈbɝθdeɪ,ˈbɜːθdeɪ,doğum günü,"the day you were born","Happy birthday!","Doğum günün kutlu olsun!",,draft
+,weekend,noun,preA1,cat-numbers-time,ˈwiːkɛnd,ˌwiːkˈɛnd,hafta sonu,"Saturday and Sunday","What do you do at the weekend?","Hafta sonu ne yaparsın?","Amerikan İngilizcesinde ""on the weekend"", İngiliz İngilizcesinde ""at the weekend"".",draft
+,always,adverb,preA1,cat-numbers-time,ˈɔlweɪz,ˈɔːlweɪz,her zaman,"at all times","I always drink tea.","Her zaman çay içerim.",,draft
+,never,adverb,preA1,cat-numbers-time,ˈnɛvɚ,ˈnɛvə,asla; hiç,"at no time","I never eat meat.","Asla et yemem.",,draft
+,sometimes,adverb,preA1,cat-numbers-time,ˈsʌmtaɪmz,ˈsʌmtaɪmz,bazen,"at some times","Sometimes I walk to work.","Bazen işe yürürüm.",,draft
+,again,adverb,preA1,cat-numbers-time,əˈɡɛn,əˈɡɛn,tekrar,"one more time","Say it again, please.","Lütfen tekrar söyle.",,draft
+,half,noun,preA1,cat-numbers-time,hæf,hɑːf,yarım; buçuk,"one of two equal parts","It's half past two.","Saat iki buçuk.","""l"" okunmaz.",draft
+,o'clock,adverb,preA1,cat-numbers-time,əˈklɑk,əˈklɒk,saat (tam),"used to say the exact hour","It's three o'clock.","Saat üç.",,draft
+,family,noun,preA1,cat-family-people,ˈfæməli,ˈfæməli,aile,"parents and children","I love my family.","Ailemi seviyorum.",,draft
+,mother,noun,preA1,cat-family-people,ˈmʌðɚ,ˈmʌðə,anne,"a female parent","My mother is a teacher.","Annem öğretmen.",,draft
+,father,noun,preA1,cat-family-people,ˈfɑðɚ,ˈfɑːðə,baba,"a male parent","My father works in a bank.","Babam bir bankada çalışıyor.",,draft
+,mom,noun,preA1,cat-family-people,mɑm,mɒm,anne (günlük dil),"an informal word for mother","Mom, I'm home!","Anne, eve geldim!","İngiltere'de ""mum"" yazılır.",draft
+,dad,noun,preA1,cat-family-people,dæd,dæd,baba (günlük dil),"an informal word for father","My dad cooks dinner.","Babam akşam yemeğini pişirir.",,draft
+,brother,noun,preA1,cat-family-people,ˈbɹʌðɚ,ˈbrʌðə,erkek kardeş,"a boy or man with the same parents","My brother is ten.","Erkek kardeşim on yaşında.","Büyük/küçük ayrımı için ""older brother"" / ""younger brother"".",draft
+,sister,noun,preA1,cat-family-people,ˈsɪstɚ,ˈsɪstə,kız kardeş,"a girl or woman with the same parents","I have two sisters.","İki kız kardeşim var.",,draft
+,son,noun,preA1,cat-family-people,sʌn,sʌn,oğul,"a male child","Their son is a doctor.","Oğulları doktor.","""sun"" (güneş) ile aynı okunur.",draft
+,daughter,noun,preA1,cat-family-people,ˈdɔtɚ,ˈdɔːtə,kız evlat,"a female child","She has one daughter.","Onun bir kızı var.","""gh"" okunmaz.",draft
+,baby,noun,preA1,cat-family-people,ˈbeɪbi,ˈbeɪbi,bebek,"a very young child","The baby is sleeping.","Bebek uyuyor.",,draft
+,child,noun,preA1,cat-family-people,tʃaɪld,tʃaɪld,çocuk,"a young person","Every child likes games.","Her çocuk oyunları sever.","Çoğulu düzensizdir: children.",draft
+,children,noun,preA1,cat-family-people,ˈtʃɪldɹən,ˈtʃɪldrən,çocuklar,"more than one child","The children are in the garden.","Çocuklar bahçede.",,draft
+,parents,noun,preA1,cat-family-people,ˈpɛɹənts,ˈpeərənts,anne baba; ebeveynler,"mother and father","My parents live in Ankara.","Annem ve babam Ankara'da yaşıyor.","""Akraba"" anlamına gelmez; akraba ""relative"" olur.",draft
+,grandmother,noun,preA1,cat-family-people,ˈɡɹænˌmʌðɚ,ˈɡrænˌmʌðə,büyükanne; nine,"the mother of your parent","My grandmother makes great soup.","Büyükannem harika çorba yapar.",,draft
+,grandfather,noun,preA1,cat-family-people,ˈɡɹænˌfɑðɚ,ˈɡrænˌfɑːðə,büyükbaba; dede,"the father of your parent","My grandfather is eighty.","Dedem seksen yaşında.",,draft
+,husband,noun,preA1,cat-family-people,ˈhʌzbənd,ˈhʌzbənd,koca; eş,"the man you are married to","Her husband is very kind.","Kocası çok nazik.",,draft
+,wife,noun,preA1,cat-family-people,waɪf,waɪf,karı; eş,"the woman you are married to","This is my wife, Elif.","Bu eşim, Elif.",,draft
+,man,noun,preA1,cat-family-people,mæn,mæn,adam; erkek,"an adult male","That man is my teacher.","O adam benim öğretmenim.","Çoğulu: men.",draft
+,woman,noun,preA1,cat-family-people,ˈwʊmən,ˈwʊmən,kadın,"an adult female","The woman is reading a book.","Kadın kitap okuyor.","Çoğulu: women (VİM-in diye okunur).",draft
+,boy,noun,preA1,cat-family-people,bɔɪ,bɔɪ,erkek çocuk,"a young male","The boy is playing football.","Çocuk futbol oynuyor.",,draft
+,girl,noun,preA1,cat-family-people,ɡɝl,ɡɜːl,kız,"a young female","The girl has a red bag.","Kızın kırmızı bir çantası var.",,draft
+,people,noun,preA1,cat-family-people,ˈpiːpəl,ˈpiːpəl,insanlar,"more than one person","Many people live here.","Burada çok insan yaşıyor.","""person"" kelimesinin çoğulu gibi kullanılır; fiil çoğul olur: people are.",draft
+,person,noun,preA1,cat-family-people,ˈpɝsən,ˈpɜːsən,kişi; insan,"a man, woman or child","She is a nice person.","O iyi bir insan.",,draft
+,uncle,noun,preA1,cat-family-people,ˈʌŋkəl,ˈʌŋkəl,amca; dayı; enişte,"the brother of your parent","My uncle lives in Germany.","Amcam Almanya'da yaşıyor.","İngilizcede amca, dayı ve enişte ayrımı yoktur.",draft
+,aunt,noun,preA1,cat-family-people,ænt,ɑːnt,teyze; hala; yenge,"the sister of your parent","My aunt has three children.","Teyzemin üç çocuğu var.","İngilizcede teyze, hala ve yenge ayrımı yoktur.",draft
+,cousin,noun,preA1,cat-family-people,ˈkʌzən,ˈkʌzən,kuzen,"the child of your aunt or uncle","My cousin is my best friend.","Kuzenim en iyi arkadaşım.",,draft
+,old,adjective,preA1,cat-family-people,oʊld,əʊld,yaşlı; eski,"having lived many years","My dog is very old.","Köpeğim çok yaşlı.","Yaş söylerken: ""I am 30 years old.""",draft
+,young,adjective,preA1,cat-family-people,jʌŋ,jʌŋ,genç,"not old","My mother looks young.","Annem genç görünüyor.",,draft
+,tall,adjective,preA1,cat-family-people,tɔl,tɔːl,uzun boylu,"big from head to foot","My brother is very tall.","Erkek kardeşim çok uzun boylu.","İnsanlar için ""tall"", nesneler için çoğunlukla ""long"" kullanılır.",draft
+,short,adjective,preA1,cat-family-people,ʃɔɹt,ʃɔːt,kısa,"not tall or not long","My grandmother is short.","Büyükannem kısa boylu.",,draft
+,happy,adjective,preA1,cat-family-people,ˈhæpi,ˈhæpi,mutlu,"feeling good","I am happy today.","Bugün mutluyum.",,draft
+,love,verb,preA1,cat-family-people,lʌv,lʌv,sevmek,"to like someone very much","I love my children.","Çocuklarımı seviyorum.",,draft
+,live,verb,preA1,cat-family-people,lɪv,lɪv,yaşamak; oturmak,"to have your home somewhere","Where do you live?","Nerede yaşıyorsun?",,draft
+,age,noun,preA1,cat-family-people,eɪdʒ,eɪdʒ,yaş,"how old you are","What is your age?","Yaşın kaç?","Günlük dilde daha çok ""How old are you?"" sorulur.",draft
+,married,adjective,preA1,cat-family-people,ˈmɛɹid,ˈmærid,evli,"having a husband or wife","Are you married?","Evli misin?",,draft
+,teacher,noun,preA1,cat-family-people,ˈtiːtʃɚ,ˈtiːtʃə,öğretmen,"a person who teaches","Our teacher is from London.","Öğretmenimiz Londralı.",,draft
+,student,noun,preA1,cat-family-people,ˈstuːdənt,ˈstjuːdənt,öğrenci,"a person who studies","I am a university student.","Üniversite öğrencisiyim.",,draft
+,house,noun,preA1,cat-home-objects,haʊs,haʊs,ev (bina),"a building where people live","Our house is near the sea.","Evimiz denize yakın.",,draft
+,home,noun,preA1,cat-home-objects,hoʊm,həʊm,ev; yuva,"the place where you live","I am at home.","Evdeyim.","""Eve gitmek"" go home'dur; ""to"" kullanılmaz.",draft
+,room,noun,preA1,cat-home-objects,ɹuːm,ruːm,oda,"a part of a house","My room is small.","Odam küçük.",,draft
+,door,noun,preA1,cat-home-objects,dɔɹ,dɔː,kapı,"you open it to go in","Please close the door.","Lütfen kapıyı kapat.",,draft
+,window,noun,preA1,cat-home-objects,ˈwɪndoʊ,ˈwɪndəʊ,pencere,"glass in a wall","Open the window, please.","Pencereyi aç lütfen.",,draft
+,table,noun,preA1,cat-home-objects,ˈteɪbəl,ˈteɪbəl,masa,"furniture with a flat top","The keys are on the table.","Anahtarlar masanın üstünde.",,draft
+,chair,noun,preA1,cat-home-objects,tʃɛɹ,tʃeə,sandalye,"a seat for one person","Sit on this chair.","Bu sandalyeye otur.",,draft
+,bed,noun,preA1,cat-home-objects,bɛd,bɛd,yatak,"you sleep in it","I go to bed at eleven.","On birde yatarım.",,draft
+,kitchen,noun,preA1,cat-home-objects,ˈkɪtʃən,ˈkɪtʃɪn,mutfak,"the room where you cook","Mom is in the kitchen.","Annem mutfakta.",,draft
+,bathroom,noun,preA1,cat-home-objects,ˈbæθɹuːm,ˈbɑːθruːm,banyo,"the room with a shower or bath","Where is the bathroom?","Banyo nerede?","Amerika'da tuvalet için de kibarca ""bathroom"" denir.",draft
+,key,noun,preA1,cat-home-objects,kiː,kiː,anahtar,"it opens a door","I can't find my key.","Anahtarımı bulamıyorum.",,draft
+,phone,noun,preA1,cat-home-objects,foʊn,fəʊn,telefon,"you call people with it","My phone is new.","Telefonum yeni.",,draft
+,book,noun,preA1,cat-home-objects,bʊk,bʊk,kitap,"pages with words to read","This book is very good.","Bu kitap çok iyi.",,draft
+,bag,noun,preA1,cat-home-objects,bæɡ,bæɡ,çanta,"you carry things in it","My bag is heavy.","Çantam ağır.",,draft
+,pen,noun,preA1,cat-home-objects,pɛn,pɛn,tükenmez kalem,"you write with it","Can I use your pen?","Kalemini kullanabilir miyim?","Kurşun kalem ""pencil"" olur.",draft
+,box,noun,preA1,cat-home-objects,bɑks,bɒks,kutu,"a container with four sides","The box is empty.","Kutu boş.",,draft
+,lamp,noun,preA1,cat-home-objects,læmp,læmp,lamba,"it gives light","Turn on the lamp.","Lambayı aç.",,draft
+,car,noun,preA1,cat-home-objects,kɑɹ,kɑː,araba,"a vehicle with four wheels","His car is red.","Onun arabası kırmızı.",,draft
+,sofa,noun,preA1,cat-home-objects,ˈsoʊfə,ˈsəʊfə,kanepe,"a long soft seat","The cat is on the sofa.","Kedi kanepede.",,draft
+,floor,noun,preA1,cat-home-objects,flɔɹ,flɔː,yer; zemin; kat,"the part of a room you walk on","The bag is on the floor.","Çanta yerde.",,draft
+,wall,noun,preA1,cat-home-objects,wɔl,wɔːl,duvar,"the side of a room","There is a picture on the wall.","Duvarda bir resim var.",,draft
+,picture,noun,preA1,cat-home-objects,ˈpɪktʃɚ,ˈpɪktʃə,resim; fotoğraf,"a drawing or photo","Look at this picture!","Şu resme bak!",,draft
+,computer,noun,preA1,cat-home-objects,kəmˈpjuːtɚ,kəmˈpjuːtə,bilgisayar,"an electronic machine","I work on my computer.","Bilgisayarımda çalışırım.",,draft
+,desk,noun,preA1,cat-home-objects,dɛsk,dɛsk,çalışma masası,"a table for working","My laptop is on the desk.","Dizüstü bilgisayarım masada.",,draft
+,garden,noun,preA1,cat-home-objects,ˈɡɑɹdən,ˈɡɑːdən,bahçe,"land with plants near a house","We have a small garden.","Küçük bir bahçemiz var.",,draft
+,small,adjective,preA1,cat-home-objects,smɔl,smɔːl,küçük,"not big","I live in a small flat.","Küçük bir dairede yaşıyorum.",,draft
+,big,adjective,preA1,cat-home-objects,bɪɡ,bɪɡ,büyük,"large","They have a big house.","Büyük bir evleri var.",,draft
+,new,adjective,preA1,cat-home-objects,nuː,njuː,yeni,"not old","I have a new phone.","Yeni bir telefonum var.",,draft
+,clean,adjective,preA1,cat-home-objects,kliːn,kliːn,temiz,"not dirty","The kitchen is clean.","Mutfak temiz.",,draft
+,open,verb,preA1,cat-home-objects,ˈoʊpən,ˈəʊpən,açmak,"to make something not closed","Can you open the door?","Kapıyı açabilir misin?",,draft
+,close,verb,preA1,cat-home-objects,kloʊz,kləʊz,kapatmak,"to shut","Close your book, please.","Kitabını kapat lütfen.","Fiil olarak ""z"" sesiyle okunur; ""yakın"" anlamındaki close ""s"" sesiyle okunur.",draft
+,color,noun,preA1,cat-home-objects,ˈkʌlɚ,ˈkʌlə,renk,"red, blue and green are colors","What color is your car?","Araban ne renk?","İngiltere'de ""colour"" yazılır.",draft
+,red,adjective,preA1,cat-home-objects,ɹɛd,rɛd,kırmızı,"the color of blood","I like red apples.","Kırmızı elmaları severim.",,draft
+,blue,adjective,preA1,cat-home-objects,bluː,bluː,mavi,"the color of the sky","The sea is blue.","Deniz mavi.",,draft
+,green,adjective,preA1,cat-home-objects,ɡɹiːn,ɡriːn,yeşil,"the color of grass","The door is green.","Kapı yeşil.",,draft
+,yellow,adjective,preA1,cat-home-objects,ˈjɛloʊ,ˈjɛləʊ,sarı,"the color of a lemon","She has a yellow dress.","Sarı bir elbisesi var.",,draft
+,black,adjective,preA1,cat-home-objects,blæk,blæk,siyah,"the darkest color","My cat is black.","Kedim siyah.",,draft
+,white,adjective,preA1,cat-home-objects,waɪt,waɪt,beyaz,"the color of snow","The walls are white.","Duvarlar beyaz.",,draft
+,brown,adjective,preA1,cat-home-objects,bɹaʊn,braʊn,kahverengi,"the color of coffee","He has brown eyes.","Onun kahverengi gözleri var.",,draft
+,gray,adjective,preA1,cat-home-objects,ɡɹeɪ,ɡreɪ,gri,"between black and white","The sky is gray today.","Bugün gökyüzü gri.","İngiltere'de ""grey"" yazılır.",draft
+,pink,adjective,preA1,cat-home-objects,pɪŋk,pɪŋk,pembe,"light red","The baby's room is pink.","Bebeğin odası pembe.",,draft
+orange-color,orange,adjective,preA1,cat-home-objects,ˈɔɹɪndʒ,ˈɒrɪndʒ,turuncu,"the color of an orange","I have an orange bag.","Turuncu bir çantam var.","Aynı kelime meyve olarak ""portakal"" anlamına da gelir.",draft
+,food,noun,preA1,cat-food-drink,fuːd,fuːd,yemek; yiyecek,"things you eat","The food is delicious.","Yemek çok lezzetli.",,draft
+,water,noun,preA1,cat-food-drink,ˈwɔtɚ,ˈwɔːtə,su,"a clear drink","Can I have some water?","Biraz su alabilir miyim?","Sayılamaz: ""a water"" değil ""a glass of water"".",draft
+,tea,noun,preA1,cat-food-drink,tiː,tiː,çay,"a hot drink made with leaves","Turkish people love tea.","Türkler çayı çok sever.",,draft
+,coffee,noun,preA1,cat-food-drink,ˈkɔfi,ˈkɒfi,kahve,"a dark hot drink","I drink coffee every morning.","Her sabah kahve içerim.",,draft
+,milk,noun,preA1,cat-food-drink,mɪlk,mɪlk,süt,"a white drink from cows","The baby drinks milk.","Bebek süt içer.",,draft
+,bread,noun,preA1,cat-food-drink,bɹɛd,brɛd,ekmek,"food made from flour","We eat bread with every meal.","Her yemekte ekmek yeriz.","Sayılamaz: ""a bread"" değil ""a loaf of bread"" veya ""some bread"".",draft
+,egg,noun,preA1,cat-food-drink,ɛɡ,ɛɡ,yumurta,"food from a chicken","I eat two eggs for breakfast.","Kahvaltıda iki yumurta yerim.",,draft
+,cheese,noun,preA1,cat-food-drink,tʃiːz,tʃiːz,peynir,"food made from milk","I like white cheese.","Beyaz peyniri severim.",,draft
+,apple,noun,preA1,cat-food-drink,ˈæpəl,ˈæpəl,elma,"a round red or green fruit","An apple a day is good for you.","Günde bir elma sağlığa iyi gelir.",,draft
+,banana,noun,preA1,cat-food-drink,bəˈnænə,bəˈnɑːnə,muz,"a long yellow fruit","Monkeys love bananas.","Maymunlar muzu çok sever.",,draft
+,orange,noun,preA1,cat-food-drink,ˈɔɹɪndʒ,ˈɒrɪndʒ,portakal,"a round orange fruit","I want an orange.","Bir portakal istiyorum.",,draft
+,rice,noun,preA1,cat-food-drink,ɹaɪs,raɪs,pirinç; pilav,"small white grains you cook","We eat rice with chicken.","Pilavı tavukla yeriz.",,draft
+,meat,noun,preA1,cat-food-drink,miːt,miːt,et,"food from animals","I don't eat meat.","Et yemem.","""meet"" (buluşmak) ile aynı okunur.",draft
+,chicken,noun,preA1,cat-food-drink,ˈtʃɪkən,ˈtʃɪkɪn,tavuk,"a bird; its meat","Chicken soup is my favorite.","Tavuk çorbası en sevdiğim.",,draft
+,fish,noun,preA1,cat-food-drink,fɪʃ,fɪʃ,balık,"an animal that lives in water","We eat fish on Fridays.","Cumaları balık yeriz.",,draft
+,soup,noun,preA1,cat-food-drink,suːp,suːp,çorba,"hot liquid food","This soup is very hot.","Bu çorba çok sıcak.","Çorba için ""drink"" değil ""eat"" ya da ""have"" kullanılır.",draft
+,salad,noun,preA1,cat-food-drink,ˈsæləd,ˈsæləd,salata,"cold mixed vegetables","I'll have a salad, please.","Bir salata alayım lütfen.",,draft
+,sugar,noun,preA1,cat-food-drink,ˈʃʊɡɚ,ˈʃʊɡə,şeker,"something sweet you put in drinks","No sugar, please.","Şekersiz lütfen.","Yazılışı ""s"" ile başlasa da ""ş"" sesiyle okunur.",draft
+,salt,noun,preA1,cat-food-drink,sɔlt,sɔːlt,tuz,"white grains that taste salty","Pass me the salt, please.","Tuzu uzatır mısın lütfen?",,draft
+,juice,noun,preA1,cat-food-drink,dʒuːs,dʒuːs,meyve suyu,"a drink made from fruit","A glass of orange juice, please.","Bir bardak portakal suyu lütfen.",,draft
+,cake,noun,preA1,cat-food-drink,keɪk,keɪk,pasta; kek,"a sweet baked food","Mom made a birthday cake.","Annem doğum günü pastası yaptı.",,draft
+,breakfast,noun,preA1,cat-food-drink,ˈbɹɛkfəst,ˈbrɛkfəst,kahvaltı,"the morning meal","Breakfast is ready!","Kahvaltı hazır!",,draft
+,lunch,noun,preA1,cat-food-drink,lʌntʃ,lʌntʃ,öğle yemeği,"the meal in the middle of the day","Let's have lunch together.","Birlikte öğle yemeği yiyelim.",,draft
+,dinner,noun,preA1,cat-food-drink,ˈdɪnɚ,ˈdɪnə,akşam yemeği,"the evening meal","Dinner is at seven.","Akşam yemeği yedide.",,draft
+,eat,verb,preA1,cat-food-drink,iːt,iːt,yemek; yemek yemek,"to put food in your mouth","What do you want to eat?","Ne yemek istersin?",,draft
+,drink,verb,preA1,cat-food-drink,dɹɪŋk,drɪŋk,içmek,"to take liquid into your mouth","I drink a lot of water.","Çok su içerim.",,draft
+,cook,verb,preA1,cat-food-drink,kʊk,kʊk,pişirmek; yemek yapmak,"to make food hot and ready","My father cooks very well.","Babam çok iyi yemek yapar.","İsim olarak ""aşçı"" demektir; ""cooker"" ise ocaktır.",draft
+,hungry,adjective,preA1,cat-food-drink,ˈhʌŋɡɹi,ˈhʌŋɡri,aç,"wanting food","I'm very hungry.","Çok açım.",,draft
+,thirsty,adjective,preA1,cat-food-drink,ˈθɝsti,ˈθɜːsti,susamış,"wanting a drink","Are you thirsty?","Susadın mı?",,draft
+,delicious,adjective,preA1,cat-food-drink,dɪˈlɪʃəs,dɪˈlɪʃəs,lezzetli,"tasting very good","This cake is delicious.","Bu pasta çok lezzetli.",,draft
+,hot,adjective,preA1,cat-food-drink,hɑt,hɒt,sıcak; acı,"very warm; spicy","Be careful, the tea is hot.","Dikkat et, çay sıcak.","Yemek için ""acı"" anlamına da gelir; netlik için ""spicy"" kullanılır.",draft
+,cold,adjective,preA1,cat-food-drink,koʊld,kəʊld,soğuk,"not warm","I want a cold drink.","Soğuk bir içecek istiyorum.",,draft
+,plate,noun,preA1,cat-food-drink,pleɪt,pleɪt,tabak,"a flat dish for food","Put the bread on the plate.","Ekmeği tabağa koy.",,draft
+,glass,noun,preA1,cat-food-drink,ɡlæs,ɡlɑːs,bardak; cam,"a cup made of glass","A glass of milk, please.","Bir bardak süt lütfen.","Çoğulu ""glasses"" aynı zamanda gözlük demektir.",draft
+,cup,noun,preA1,cat-food-drink,kʌp,kʌp,fincan,"a small container for drinks","A cup of coffee, please.","Bir fincan kahve lütfen.",,draft
+,fork,noun,preA1,cat-food-drink,fɔɹk,fɔːk,çatal,"you eat with it","I need a fork.","Bir çatala ihtiyacım var.",,draft
+,spoon,noun,preA1,cat-food-drink,spuːn,spuːn,kaşık,"you eat soup with it","Give me a spoon, please.","Bana bir kaşık ver lütfen.",,draft
+,knife,noun,preA1,cat-food-drink,naɪf,naɪf,bıçak,"you cut with it","This knife is sharp.","Bu bıçak keskin.","Baştaki ""k"" okunmaz.",draft
+,fruit,noun,preA1,cat-food-drink,fɹuːt,fruːt,meyve,"food like apples and bananas","I eat fruit every day.","Her gün meyve yerim.",,draft
+,vegetable,noun,preA1,cat-food-drink,ˈvɛdʒtəbəl,ˈvɛdʒtəbəl,sebze,"a plant you eat","Eat your vegetables!","Sebzelerini ye!","Üç hece okunur: VEC-tı-bıl.",draft
+,want,verb,preA1,cat-food-drink,wɑnt,wɒnt,istemek,"to wish to have","I want a coffee.","Bir kahve istiyorum.","Kibar istekte ""I'd like"" daha uygundur.",draft
+,like,verb,preA1,cat-food-drink,laɪk,laɪk,sevmek; hoşlanmak,"to enjoy","I like chocolate.","Çikolatayı severim.",,draft
+be,be,verb,A1,cat-basic-verbs,,,,,,,,pending
+have,have,verb,A1,cat-basic-verbs,,,,,,,,pending
+do,do,verb,A1,cat-basic-verbs,,,,,,,,pending
+go,go,verb,A1,cat-basic-verbs,,,,,,,,pending
+come,come,verb,A1,cat-basic-verbs,,,,,,,,pending
+get,get,verb,A1,cat-basic-verbs,,,,,,,,pending
+make,make,verb,A1,cat-basic-verbs,,,,,,,,pending
+take,take,verb,A1,cat-basic-verbs,,,,,,,,pending
+give,give,verb,A1,cat-basic-verbs,,,,,,,,pending
+put,put,verb,A1,cat-basic-verbs,,,,,,,,pending
+see,see,verb,A1,cat-basic-verbs,,,,,,,,pending
+look,look,verb,A1,cat-basic-verbs,,,,,,,,pending
+watch,watch,verb,A1,cat-basic-verbs,,,,,,,,pending
+listen,listen,verb,A1,cat-basic-verbs,,,,,,,,pending
+hear,hear,verb,A1,cat-basic-verbs,,,,,,,,pending
+say,say,verb,A1,cat-basic-verbs,,,,,,,,pending
+tell,tell,verb,A1,cat-basic-verbs,,,,,,,,pending
+speak,speak,verb,A1,cat-basic-verbs,,,,,,,,pending
+talk,talk,verb,A1,cat-basic-verbs,,,,,,,,pending
+ask,ask,verb,A1,cat-basic-verbs,,,,,,,,pending
+answer,answer,verb,A1,cat-basic-verbs,,,,,,,,pending
+know,know,verb,A1,cat-basic-verbs,,,,,,,,pending
+think,think,verb,A1,cat-basic-verbs,,,,,,,,pending
+understand,understand,verb,A1,cat-basic-verbs,,,,,,,,pending
+remember,remember,verb,A1,cat-basic-verbs,,,,,,,,pending
+forget,forget,verb,A1,cat-basic-verbs,,,,,,,,pending
+learn,learn,verb,A1,cat-basic-verbs,,,,,,,,pending
+study,study,verb,A1,cat-basic-verbs,,,,,,,,pending
+read,read,verb,A1,cat-basic-verbs,,,,,,,,pending
+write,write,verb,A1,cat-basic-verbs,,,,,,,,pending
+work,work,verb,A1,cat-basic-verbs,,,,,,,,pending
+play,play,verb,A1,cat-basic-verbs,,,,,,,,pending
+run,run,verb,A1,cat-basic-verbs,,,,,,,,pending
+walk,walk,verb,A1,cat-basic-verbs,,,,,,,,pending
+sit,sit,verb,A1,cat-basic-verbs,,,,,,,,pending
+stand,stand,verb,A1,cat-basic-verbs,,,,,,,,pending
+sleep,sleep,verb,A1,cat-basic-verbs,,,,,,,,pending
+wake-up,wake up,verb,A1,cat-basic-verbs,,,,,,,,pending
+get-up,get up,verb,A1,cat-basic-verbs,,,,,,,,pending
+wash,wash,verb,A1,cat-basic-verbs,,,,,,,,pending
+clean-verb,clean,verb,A1,cat-basic-verbs,,,,,,,,pending
+buy,buy,verb,A1,cat-basic-verbs,,,,,,,,pending
+sell,sell,verb,A1,cat-basic-verbs,,,,,,,,pending
+pay,pay,verb,A1,cat-basic-verbs,,,,,,,,pending
+start,start,verb,A1,cat-basic-verbs,,,,,,,,pending
+stop,stop,verb,A1,cat-basic-verbs,,,,,,,,pending
+finish,finish,verb,A1,cat-basic-verbs,,,,,,,,pending
+begin,begin,verb,A1,cat-basic-verbs,,,,,,,,pending
+help,help,verb,A1,cat-basic-verbs,,,,,,,,pending
+need,need,verb,A1,cat-basic-verbs,,,,,,,,pending
+try,try,verb,A1,cat-basic-verbs,,,,,,,,pending
+use,use,verb,A1,cat-basic-verbs,,,,,,,,pending
+find,find,verb,A1,cat-basic-verbs,,,,,,,,pending
+lose,lose,verb,A1,cat-basic-verbs,,,,,,,,pending
+bring,bring,verb,A1,cat-basic-verbs,,,,,,,,pending
+carry,carry,verb,A1,cat-basic-verbs,,,,,,,,pending
+send,send,verb,A1,cat-basic-verbs,,,,,,,,pending
+call,call,verb,A1,cat-basic-verbs,,,,,,,,pending
+wait,wait,verb,A1,cat-basic-verbs,,,,,,,,pending
+stay,stay,verb,A1,cat-basic-verbs,,,,,,,,pending
+leave,leave,verb,A1,cat-basic-verbs,,,,,,,,pending
+arrive,arrive,verb,A1,cat-basic-verbs,,,,,,,,pending
+return,return,verb,A1,cat-basic-verbs,,,,,,,,pending
+visit,visit,verb,A1,cat-basic-verbs,,,,,,,,pending
+feel,feel,verb,A1,cat-basic-verbs,,,,,,,,pending
+hate,hate,verb,A1,cat-basic-verbs,,,,,,,,pending
+prefer,prefer,verb,A1,cat-basic-verbs,,,,,,,,pending
+choose,choose,verb,A1,cat-basic-verbs,,,,,,,,pending
+change,change,verb,A1,cat-basic-verbs,,,,,,,,pending
+move,move,verb,A1,cat-basic-verbs,,,,,,,,pending
+turn,turn,verb,A1,cat-basic-verbs,,,,,,,,pending
+show,show,verb,A1,cat-basic-verbs,,,,,,,,pending
+teach,teach,verb,A1,cat-basic-verbs,,,,,,,,pending
+draw,draw,verb,A1,cat-basic-verbs,,,,,,,,pending
+sing,sing,verb,A1,cat-basic-verbs,,,,,,,,pending
+dance,dance,verb,A1,cat-basic-verbs,,,,,,,,pending
+swim,swim,verb,A1,cat-basic-verbs,,,,,,,,pending
+drive,drive,verb,A1,cat-basic-verbs,,,,,,,,pending
+ride,ride,verb,A1,cat-basic-verbs,,,,,,,,pending
+fly,fly,verb,A1,cat-basic-verbs,,,,,,,,pending
+travel,travel,verb,A1,cat-basic-verbs,,,,,,,,pending
+fall,fall,verb,A1,cat-basic-verbs,,,,,,,,pending
+laugh,laugh,verb,A1,cat-basic-verbs,,,,,,,,pending
+cry,cry,verb,A1,cat-basic-verbs,,,,,,,,pending
+smile,smile,verb,A1,cat-basic-verbs,,,,,,,,pending
+die,die,verb,A1,cat-basic-verbs,,,,,,,,pending
+grow,grow,verb,A1,cat-basic-verbs,,,,,,,,pending
+cut,cut,verb,A1,cat-basic-verbs,,,,,,,,pending
+break,break,verb,A1,cat-basic-verbs,,,,,,,,pending
+fix,fix,verb,A1,cat-basic-verbs,,,,,,,,pending
+build,build,verb,A1,cat-basic-verbs,,,,,,,,pending
+catch,catch,verb,A1,cat-basic-verbs,,,,,,,,pending
+throw,throw,verb,A1,cat-basic-verbs,,,,,,,,pending
+hold,hold,verb,A1,cat-basic-verbs,,,,,,,,pending
+keep,keep,verb,A1,cat-basic-verbs,,,,,,,,pending
+let,let,verb,A1,cat-basic-verbs,,,,,,,,pending
+can,can,verb,A1,cat-basic-verbs,,,,,,,,pending
+must,must,verb,A1,cat-basic-verbs,,,,,,,,pending
+should,should,verb,A1,cat-basic-verbs,,,,,,,,pending
+sit-down,sit down,verb,A1,cat-basic-verbs,,,,,,,,pending
+stand-up,stand up,verb,A1,cat-basic-verbs,,,,,,,,pending
+go-out,go out,verb,A1,cat-basic-verbs,,,,,,,,pending
+come-back,come back,verb,A1,cat-basic-verbs,,,,,,,,pending
+look-for,look for,verb,A1,cat-basic-verbs,,,,,,,,pending
+put-on,put on,verb,A1,cat-basic-verbs,,,,,,,,pending
+take-off,take off,verb,A1,cat-basic-verbs,,,,,,,,pending
+turn-on,turn on,verb,A1,cat-basic-verbs,,,,,,,,pending
+turn-off,turn off,verb,A1,cat-basic-verbs,,,,,,,,pending
+of-course,of course,phrase,A1,cat-common-phrases,,,,,,,,pending
+no-problem,no problem,phrase,A1,cat-common-phrases,,,,,,,,pending
+youre-welcome,you're welcome,phrase,A1,cat-common-phrases,,,,,,,,pending
+i-dont-know,I don't know,phrase,A1,cat-common-phrases,,,,,,,,pending
+never-mind,never mind,phrase,A1,cat-common-phrases,,,,,,,,pending
+have-a-nice-day,have a nice day,phrase,A1,cat-common-phrases,,,,,,,,pending
+good-luck,good luck,phrase,A1,cat-common-phrases,,,,,,,,pending
+well-done,well done,phrase,A1,cat-common-phrases,,,,,,,,pending
+lets-go,let's go,phrase,A1,cat-common-phrases,,,,,,,,pending
+just-a-moment,just a moment,phrase,A1,cat-common-phrases,,,,,,,,pending
+im-not-sure,I'm not sure,phrase,A1,cat-common-phrases,,,,,,,,pending
+i-agree,I agree,phrase,A1,cat-common-phrases,,,,,,,,pending
+me-too,me too,phrase,A1,cat-common-phrases,,,,,,,,pending
+all-right,all right,phrase,A1,cat-common-phrases,,,,,,,,pending
+how-much-is-it,how much is it,phrase,A1,cat-common-phrases,,,,,,,,pending
+whats-your-name,what's your name,phrase,A1,cat-common-phrases,,,,,,,,pending
+how-old-are-you,how old are you,phrase,A1,cat-common-phrases,,,,,,,,pending
+take-care,take care,phrase,A1,cat-common-phrases,,,,,,,,pending
+dont-worry,don't worry,phrase,A1,cat-common-phrases,,,,,,,,pending
+be-careful,be careful,phrase,A1,cat-common-phrases,,,,,,,,pending
+hurry-up,hurry up,phrase,A1,cat-common-phrases,,,,,,,,pending
+come-on,come on,phrase,A1,cat-common-phrases,,,,,,,,pending
+what-happened,what happened,phrase,A1,cat-common-phrases,,,,,,,,pending
+i-dont-understand,I don't understand,phrase,A1,cat-common-phrases,,,,,,,,pending
+can-you-repeat-that,can you repeat that,phrase,A1,cat-common-phrases,,,,,,,,pending
+speak-slowly-please,speak slowly please,phrase,A1,cat-common-phrases,,,,,,,,pending
+how-do-you-spell-it,how do you spell it,phrase,A1,cat-common-phrases,,,,,,,,pending
+what-does-it-mean,what does it mean,phrase,A1,cat-common-phrases,,,,,,,,pending
+see-you-soon,see you soon,phrase,A1,cat-common-phrases,,,,,,,,pending
+good-afternoon,good afternoon,phrase,A1,cat-common-phrases,,,,,,,,pending
+good-evening,good evening,phrase,A1,cat-common-phrases,,,,,,,,pending
+very,very,adverb,A1,cat-common-phrases,,,,,,,,pending
+also,also,adverb,A1,cat-common-phrases,,,,,,,,pending
+too,too,adverb,A1,cat-common-phrases,,,,,,,,pending
+here,here,adverb,A1,cat-common-phrases,,,,,,,,pending
+there,there,adverb,A1,cat-common-phrases,,,,,,,,pending
+only,only,adverb,A1,cat-common-phrases,,,,,,,,pending
+just,just,adverb,A1,cat-common-phrases,,,,,,,,pending
+still,still,adverb,A1,cat-common-phrases,,,,,,,,pending
+already,already,adverb,A1,cat-common-phrases,,,,,,,,pending
+often,often,adverb,A1,cat-common-phrases,,,,,,,,pending
+usually,usually,adverb,A1,cat-common-phrases,,,,,,,,pending
+really,really,adverb,A1,cat-common-phrases,,,,,,,,pending
+maybe,maybe,adverb,A1,cat-common-phrases,,,,,,,,pending
+together,together,adverb,A1,cat-common-phrases,,,,,,,,pending
+alone,alone,adverb,A1,cat-common-phrases,,,,,,,,pending
+soon,soon,adverb,A1,cat-common-phrases,,,,,,,,pending
+quickly,quickly,adverb,A1,cat-common-phrases,,,,,,,,pending
+slowly,slowly,adverb,A1,cat-common-phrases,,,,,,,,pending
+well,well,adverb,A1,cat-common-phrases,,,,,,,,pending
+almost,almost,adverb,A1,cat-common-phrases,,,,,,,,pending
+ago,ago,adverb,A1,cat-common-phrases,,,,,,,,pending
+away,away,adverb,A1,cat-common-phrases,,,,,,,,pending
+back,back,adverb,A1,cat-common-phrases,,,,,,,,pending
+down,down,adverb,A1,cat-common-phrases,,,,,,,,pending
+up,up,adverb,A1,cat-common-phrases,,,,,,,,pending
+out,out,adverb,A1,cat-common-phrases,,,,,,,,pending
+in,in,adverb,A1,cat-common-phrases,,,,,,,,pending
+inside,inside,adverb,A1,cat-common-phrases,,,,,,,,pending
+outside,outside,adverb,A1,cat-common-phrases,,,,,,,,pending
+in-preposition,in,preposition,A1,cat-common-phrases,,,,,,,,pending
+on,on,preposition,A1,cat-common-phrases,,,,,,,,pending
+under,under,preposition,A1,cat-common-phrases,,,,,,,,pending
+near,near,preposition,A1,cat-common-phrases,,,,,,,,pending
+next-to,next to,preposition,A1,cat-common-phrases,,,,,,,,pending
+behind,behind,preposition,A1,cat-common-phrases,,,,,,,,pending
+in-front-of,in front of,preposition,A1,cat-common-phrases,,,,,,,,pending
+between,between,preposition,A1,cat-common-phrases,,,,,,,,pending
+with,with,preposition,A1,cat-common-phrases,,,,,,,,pending
+without,without,preposition,A1,cat-common-phrases,,,,,,,,pending
+for,for,preposition,A1,cat-common-phrases,,,,,,,,pending
+to,to,preposition,A1,cat-common-phrases,,,,,,,,pending
+at,at,preposition,A1,cat-common-phrases,,,,,,,,pending
+about,about,preposition,A1,cat-common-phrases,,,,,,,,pending
+after,after,preposition,A1,cat-common-phrases,,,,,,,,pending
+before,before,preposition,A1,cat-common-phrases,,,,,,,,pending
+during,during,preposition,A1,cat-common-phrases,,,,,,,,pending
+into,into,preposition,A1,cat-common-phrases,,,,,,,,pending
+over,over,preposition,A1,cat-common-phrases,,,,,,,,pending
+through,through,preposition,A1,cat-common-phrases,,,,,,,,pending
+and,and,conjunction,A1,cat-common-phrases,,,,,,,,pending
+but,but,conjunction,A1,cat-common-phrases,,,,,,,,pending
+or,or,conjunction,A1,cat-common-phrases,,,,,,,,pending
+because,because,conjunction,A1,cat-common-phrases,,,,,,,,pending
+so,so,conjunction,A1,cat-common-phrases,,,,,,,,pending
+if,if,conjunction,A1,cat-common-phrases,,,,,,,,pending
+when,when,conjunction,A1,cat-common-phrases,,,,,,,,pending
+than,than,conjunction,A1,cat-common-phrases,,,,,,,,pending
+a,a,determiner,A1,cat-common-phrases,,,,,,,,pending
+an,an,determiner,A1,cat-common-phrases,,,,,,,,pending
+the,the,determiner,A1,cat-common-phrases,,,,,,,,pending
+this,this,determiner,A1,cat-common-phrases,,,,,,,,pending
+that,that,determiner,A1,cat-common-phrases,,,,,,,,pending
+these,these,determiner,A1,cat-common-phrases,,,,,,,,pending
+those,those,determiner,A1,cat-common-phrases,,,,,,,,pending
+some,some,determiner,A1,cat-common-phrases,,,,,,,,pending
+any,any,determiner,A1,cat-common-phrases,,,,,,,,pending
+every,every,determiner,A1,cat-common-phrases,,,,,,,,pending
+all,all,determiner,A1,cat-common-phrases,,,,,,,,pending
+many,many,determiner,A1,cat-common-phrases,,,,,,,,pending
+much,much,determiner,A1,cat-common-phrases,,,,,,,,pending
+no-determiner,no,determiner,A1,cat-common-phrases,,,,,,,,pending
+other,other,determiner,A1,cat-common-phrases,,,,,,,,pending
+another,another,determiner,A1,cat-common-phrases,,,,,,,,pending
+each,each,determiner,A1,cat-common-phrases,,,,,,,,pending
+me,me,pronoun,A1,cat-common-phrases,,,,,,,,pending
+him,him,pronoun,A1,cat-common-phrases,,,,,,,,pending
+her,her,pronoun,A1,cat-common-phrases,,,,,,,,pending
+us,us,pronoun,A1,cat-common-phrases,,,,,,,,pending
+them,them,pronoun,A1,cat-common-phrases,,,,,,,,pending
+it,it,pronoun,A1,cat-common-phrases,,,,,,,,pending
+its,its,pronoun,A1,cat-common-phrases,,,,,,,,pending
+his,his,pronoun,A1,cat-common-phrases,,,,,,,,pending
+our,our,pronoun,A1,cat-common-phrases,,,,,,,,pending
+their,their,pronoun,A1,cat-common-phrases,,,,,,,,pending
+mine,mine,pronoun,A1,cat-common-phrases,,,,,,,,pending
+yours,yours,pronoun,A1,cat-common-phrases,,,,,,,,pending
+myself,myself,pronoun,A1,cat-common-phrases,,,,,,,,pending
+someone,someone,pronoun,A1,cat-common-phrases,,,,,,,,pending
+something,something,pronoun,A1,cat-common-phrases,,,,,,,,pending
+everyone,everyone,pronoun,A1,cat-common-phrases,,,,,,,,pending
+everything,everything,pronoun,A1,cat-common-phrases,,,,,,,,pending
+nothing,nothing,pronoun,A1,cat-common-phrases,,,,,,,,pending
+nobody,nobody,pronoun,A1,cat-common-phrases,,,,,,,,pending
+who,who,pronoun,A1,cat-common-phrases,,,,,,,,pending
+which,which,pronoun,A1,cat-common-phrases,,,,,,,,pending
+why,why,pronoun,A1,cat-common-phrases,,,,,,,,pending
+when-pronoun,when,pronoun,A1,cat-common-phrases,,,,,,,,pending
+whose,whose,pronoun,A1,cat-common-phrases,,,,,,,,pending
+thirteen,thirteen,number,A1,cat-numbers-time,,,,,,,,pending
+fourteen,fourteen,number,A1,cat-numbers-time,,,,,,,,pending
+fifteen,fifteen,number,A1,cat-numbers-time,,,,,,,,pending
+sixteen,sixteen,number,A1,cat-numbers-time,,,,,,,,pending
+seventeen,seventeen,number,A1,cat-numbers-time,,,,,,,,pending
+eighteen,eighteen,number,A1,cat-numbers-time,,,,,,,,pending
+nineteen,nineteen,number,A1,cat-numbers-time,,,,,,,,pending
+forty,forty,number,A1,cat-numbers-time,,,,,,,,pending
+fifty,fifty,number,A1,cat-numbers-time,,,,,,,,pending
+sixty,sixty,number,A1,cat-numbers-time,,,,,,,,pending
+seventy,seventy,number,A1,cat-numbers-time,,,,,,,,pending
+eighty,eighty,number,A1,cat-numbers-time,,,,,,,,pending
+ninety,ninety,number,A1,cat-numbers-time,,,,,,,,pending
+million,million,number,A1,cat-numbers-time,,,,,,,,pending
+second,second,number,A1,cat-numbers-time,,,,,,,,pending
+third,third,number,A1,cat-numbers-time,,,,,,,,pending
+last,last,number,A1,cat-numbers-time,,,,,,,,pending
+january,January,noun,A1,cat-numbers-time,,,,,,,,pending
+february,February,noun,A1,cat-numbers-time,,,,,,,,pending
+march,March,noun,A1,cat-numbers-time,,,,,,,,pending
+april,April,noun,A1,cat-numbers-time,,,,,,,,pending
+may,May,noun,A1,cat-numbers-time,,,,,,,,pending
+june,June,noun,A1,cat-numbers-time,,,,,,,,pending
+july,July,noun,A1,cat-numbers-time,,,,,,,,pending
+august,August,noun,A1,cat-numbers-time,,,,,,,,pending
+september,September,noun,A1,cat-numbers-time,,,,,,,,pending
+october,October,noun,A1,cat-numbers-time,,,,,,,,pending
+november,November,noun,A1,cat-numbers-time,,,,,,,,pending
+december,December,noun,A1,cat-numbers-time,,,,,,,,pending
+spring,spring,noun,A1,cat-numbers-time,,,,,,,,pending
+summer,summer,noun,A1,cat-numbers-time,,,,,,,,pending
+autumn,autumn,noun,A1,cat-numbers-time,,,,,,,,pending
+winter,winter,noun,A1,cat-numbers-time,,,,,,,,pending
+season,season,noun,A1,cat-numbers-time,,,,,,,,pending
+morning,morning,noun,A1,cat-numbers-time,,,,,,,,pending
+noon,noon,noun,A1,cat-numbers-time,,,,,,,,pending
+midnight,midnight,noun,A1,cat-numbers-time,,,,,,,,pending
+date,date,noun,A1,cat-numbers-time,,,,,,,,pending
+calendar,calendar,noun,A1,cat-numbers-time,,,,,,,,pending
+holiday,holiday,noun,A1,cat-numbers-time,,,,,,,,pending
+moment,moment,noun,A1,cat-numbers-time,,,,,,,,pending
+century,century,noun,A1,cat-numbers-time,,,,,,,,pending
+past,past,noun,A1,cat-numbers-time,,,,,,,,pending
+future,future,noun,A1,cat-numbers-time,,,,,,,,pending
+quarter,quarter,noun,A1,cat-numbers-time,,,,,,,,pending
+tonight,tonight,adverb,A1,cat-numbers-time,,,,,,,,pending
+late-adverb,late,adverb,A1,cat-numbers-time,,,,,,,,pending
+every-day,every day,adverb,A1,cat-numbers-time,,,,,,,,pending
+rarely,rarely,adverb,A1,cat-numbers-time,,,,,,,,pending
+then,then,adverb,A1,cat-numbers-time,,,,,,,,pending
+next,next,adverb,A1,cat-numbers-time,,,,,,,,pending
+grandparents,grandparents,noun,A1,cat-family-people,,,,,,,,pending
+grandchild,grandchild,noun,A1,cat-family-people,,,,,,,,pending
+nephew,nephew,noun,A1,cat-family-people,,,,,,,,pending
+niece,niece,noun,A1,cat-family-people,,,,,,,,pending
+relative,relative,noun,A1,cat-family-people,,,,,,,,pending
+neighbor,neighbor,noun,A1,cat-family-people,,,,,,,,pending
+guest,guest,noun,A1,cat-family-people,,,,,,,,pending
+adult,adult,noun,A1,cat-family-people,,,,,,,,pending
+teenager,teenager,noun,A1,cat-family-people,,,,,,,,pending
+king,king,noun,A1,cat-family-people,,,,,,,,pending
+queen,queen,noun,A1,cat-family-people,,,,,,,,pending
+boyfriend,boyfriend,noun,A1,cat-family-people,,,,,,,,pending
+girlfriend,girlfriend,noun,A1,cat-family-people,,,,,,,,pending
+partner,partner,noun,A1,cat-family-people,,,,,,,,pending
+twin,twin,noun,A1,cat-family-people,,,,,,,,pending
+lady,lady,noun,A1,cat-family-people,,,,,,,,pending
+gentleman,gentleman,noun,A1,cat-family-people,,,,,,,,pending
+kid,kid,noun,A1,cat-family-people,,,,,,,,pending
+beautiful,beautiful,adjective,A1,cat-family-people,,,,,,,,pending
+pretty,pretty,adjective,A1,cat-family-people,,,,,,,,pending
+handsome,handsome,adjective,A1,cat-family-people,,,,,,,,pending
+ugly,ugly,adjective,A1,cat-family-people,,,,,,,,pending
+fat,fat,adjective,A1,cat-family-people,,,,,,,,pending
+thin,thin,adjective,A1,cat-family-people,,,,,,,,pending
+strong,strong,adjective,A1,cat-family-people,,,,,,,,pending
+weak,weak,adjective,A1,cat-family-people,,,,,,,,pending
+kind,kind,adjective,A1,cat-family-people,,,,,,,,pending
+friendly,friendly,adjective,A1,cat-family-people,,,,,,,,pending
+funny,funny,adjective,A1,cat-family-people,,,,,,,,pending
+polite,polite,adjective,A1,cat-family-people,,,,,,,,pending
+rude,rude,adjective,A1,cat-family-people,,,,,,,,pending
+clever,clever,adjective,A1,cat-family-people,,,,,,,,pending
+smart,smart,adjective,A1,cat-family-people,,,,,,,,pending
+stupid,stupid,adjective,A1,cat-family-people,,,,,,,,pending
+lazy,lazy,adjective,A1,cat-family-people,,,,,,,,pending
+busy,busy,adjective,A1,cat-family-people,,,,,,,,pending
+single,single,adjective,A1,cat-family-people,,,,,,,,pending
+blond,blond,adjective,A1,cat-family-people,,,,,,,,pending
+curly,curly,adjective,A1,cat-family-people,,,,,,,,pending
+quiet,quiet,adjective,A1,cat-family-people,,,,,,,,pending
+loud,loud,adjective,A1,cat-family-people,,,,,,,,pending
+shy,shy,adjective,A1,cat-family-people,,,,,,,,pending
+apartment,apartment,noun,A1,cat-home-objects,,,,,,,,pending
+flat,flat,noun,A1,cat-home-objects,,,,,,,,pending
+building,building,noun,A1,cat-home-objects,,,,,,,,pending
+bedroom,bedroom,noun,A1,cat-home-objects,,,,,,,,pending
+living-room,living room,noun,A1,cat-home-objects,,,,,,,,pending
+garage,garage,noun,A1,cat-home-objects,,,,,,,,pending
+stairs,stairs,noun,A1,cat-home-objects,,,,,,,,pending
+roof,roof,noun,A1,cat-home-objects,,,,,,,,pending
+ceiling,ceiling,noun,A1,cat-home-objects,,,,,,,,pending
+carpet,carpet,noun,A1,cat-home-objects,,,,,,,,pending
+curtain,curtain,noun,A1,cat-home-objects,,,,,,,,pending
+mirror,mirror,noun,A1,cat-home-objects,,,,,,,,pending
+shelf,shelf,noun,A1,cat-home-objects,,,,,,,,pending
+cupboard,cupboard,noun,A1,cat-home-objects,,,,,,,,pending
+drawer,drawer,noun,A1,cat-home-objects,,,,,,,,pending
+fridge,fridge,noun,A1,cat-home-objects,,,,,,,,pending
+oven,oven,noun,A1,cat-home-objects,,,,,,,,pending
+sink,sink,noun,A1,cat-home-objects,,,,,,,,pending
+toilet,toilet,noun,A1,cat-home-objects,,,,,,,,pending
+shower,shower,noun,A1,cat-home-objects,,,,,,,,pending
+bath,bath,noun,A1,cat-home-objects,,,,,,,,pending
+towel,towel,noun,A1,cat-home-objects,,,,,,,,pending
+soap,soap,noun,A1,cat-home-objects,,,,,,,,pending
+toothbrush,toothbrush,noun,A1,cat-home-objects,,,,,,,,pending
+pillow,pillow,noun,A1,cat-home-objects,,,,,,,,pending
+blanket,blanket,noun,A1,cat-home-objects,,,,,,,,pending
+sheet,sheet,noun,A1,cat-home-objects,,,,,,,,pending
+watch-noun,watch,noun,A1,cat-home-objects,,,,,,,,pending
+umbrella,umbrella,noun,A1,cat-home-objects,,,,,,,,pending
+wallet,wallet,noun,A1,cat-home-objects,,,,,,,,pending
+glasses,glasses,noun,A1,cat-home-objects,,,,,,,,pending
+camera,camera,noun,A1,cat-home-objects,,,,,,,,pending
+radio,radio,noun,A1,cat-home-objects,,,,,,,,pending
+television,television,noun,A1,cat-home-objects,,,,,,,,pending
+light,light,noun,A1,cat-home-objects,,,,,,,,pending
+candle,candle,noun,A1,cat-home-objects,,,,,,,,pending
+plant,plant,noun,A1,cat-home-objects,,,,,,,,pending
+flower,flower,noun,A1,cat-home-objects,,,,,,,,pending
+gate,gate,noun,A1,cat-home-objects,,,,,,,,pending
+fence,fence,noun,A1,cat-home-objects,,,,,,,,pending
+address,address,noun,A1,cat-home-objects,,,,,,,,pending
+large,large,adjective,A1,cat-home-objects,,,,,,,,pending
+little,little,adjective,A1,cat-home-objects,,,,,,,,pending
+long,long,adjective,A1,cat-home-objects,,,,,,,,pending
+wide,wide,adjective,A1,cat-home-objects,,,,,,,,pending
+narrow,narrow,adjective,A1,cat-home-objects,,,,,,,,pending
+heavy,heavy,adjective,A1,cat-home-objects,,,,,,,,pending
+light-adjective,light,adjective,A1,cat-home-objects,,,,,,,,pending
+dark,dark,adjective,A1,cat-home-objects,,,,,,,,pending
+bright,bright,adjective,A1,cat-home-objects,,,,,,,,pending
+empty,empty,adjective,A1,cat-home-objects,,,,,,,,pending
+full,full,adjective,A1,cat-home-objects,,,,,,,,pending
+dirty,dirty,adjective,A1,cat-home-objects,,,,,,,,pending
+comfortable,comfortable,adjective,A1,cat-home-objects,,,,,,,,pending
+modern,modern,adjective,A1,cat-home-objects,,,,,,,,pending
+cheap,cheap,adjective,A1,cat-home-objects,,,,,,,,pending
+expensive,expensive,adjective,A1,cat-home-objects,,,,,,,,pending
+round,round,adjective,A1,cat-home-objects,,,,,,,,pending
+square,square,adjective,A1,cat-home-objects,,,,,,,,pending
+soft,soft,adjective,A1,cat-home-objects,,,,,,,,pending
+hard,hard,adjective,A1,cat-home-objects,,,,,,,,pending
+warm,warm,adjective,A1,cat-home-objects,,,,,,,,pending
+cool,cool,adjective,A1,cat-home-objects,,,,,,,,pending
+noisy,noisy,adjective,A1,cat-home-objects,,,,,,,,pending
+potato,potato,noun,A1,cat-food-drink,,,,,,,,pending
+tomato,tomato,noun,A1,cat-food-drink,,,,,,,,pending
+onion,onion,noun,A1,cat-food-drink,,,,,,,,pending
+garlic,garlic,noun,A1,cat-food-drink,,,,,,,,pending
+carrot,carrot,noun,A1,cat-food-drink,,,,,,,,pending
+cucumber,cucumber,noun,A1,cat-food-drink,,,,,,,,pending
+pepper,pepper,noun,A1,cat-food-drink,,,,,,,,pending
+lettuce,lettuce,noun,A1,cat-food-drink,,,,,,,,pending
+bean,bean,noun,A1,cat-food-drink,,,,,,,,pending
+pea,pea,noun,A1,cat-food-drink,,,,,,,,pending
+corn,corn,noun,A1,cat-food-drink,,,,,,,,pending
+mushroom,mushroom,noun,A1,cat-food-drink,,,,,,,,pending
+lemon,lemon,noun,A1,cat-food-drink,,,,,,,,pending
+strawberry,strawberry,noun,A1,cat-food-drink,,,,,,,,pending
+grape,grape,noun,A1,cat-food-drink,,,,,,,,pending
+cherry,cherry,noun,A1,cat-food-drink,,,,,,,,pending
+peach,peach,noun,A1,cat-food-drink,,,,,,,,pending
+pear,pear,noun,A1,cat-food-drink,,,,,,,,pending
+watermelon,watermelon,noun,A1,cat-food-drink,,,,,,,,pending
+melon,melon,noun,A1,cat-food-drink,,,,,,,,pending
+olive,olive,noun,A1,cat-food-drink,,,,,,,,pending
+butter,butter,noun,A1,cat-food-drink,,,,,,,,pending
+oil,oil,noun,A1,cat-food-drink,,,,,,,,pending
+honey,honey,noun,A1,cat-food-drink,,,,,,,,pending
+jam,jam,noun,A1,cat-food-drink,,,,,,,,pending
+yogurt,yogurt,noun,A1,cat-food-drink,,,,,,,,pending
+cream,cream,noun,A1,cat-food-drink,,,,,,,,pending
+chocolate,chocolate,noun,A1,cat-food-drink,,,,,,,,pending
+biscuit,biscuit,noun,A1,cat-food-drink,,,,,,,,pending
+cookie,cookie,noun,A1,cat-food-drink,,,,,,,,pending
+sandwich,sandwich,noun,A1,cat-food-drink,,,,,,,,pending
+pizza,pizza,noun,A1,cat-food-drink,,,,,,,,pending
+pasta,pasta,noun,A1,cat-food-drink,,,,,,,,pending
+noodles,noodles,noun,A1,cat-food-drink,,,,,,,,pending
+steak,steak,noun,A1,cat-food-drink,,,,,,,,pending
+beef,beef,noun,A1,cat-food-drink,,,,,,,,pending
+lamb,lamb,noun,A1,cat-food-drink,,,,,,,,pending
+pork,pork,noun,A1,cat-food-drink,,,,,,,,pending
+sausage,sausage,noun,A1,cat-food-drink,,,,,,,,pending
+ham,ham,noun,A1,cat-food-drink,,,,,,,,pending
+flour,flour,noun,A1,cat-food-drink,,,,,,,,pending
+sauce,sauce,noun,A1,cat-food-drink,,,,,,,,pending
+snack,snack,noun,A1,cat-food-drink,,,,,,,,pending
+dessert,dessert,noun,A1,cat-food-drink,,,,,,,,pending
+ice-cream,ice cream,noun,A1,cat-food-drink,,,,,,,,pending
+meal,meal,noun,A1,cat-food-drink,,,,,,,,pending
+wine,wine,noun,A1,cat-food-drink,,,,,,,,pending
+beer,beer,noun,A1,cat-food-drink,,,,,,,,pending
+lemonade,lemonade,noun,A1,cat-food-drink,,,,,,,,pending
+bottle,bottle,noun,A1,cat-food-drink,,,,,,,,pending
+can-noun,can,noun,A1,cat-food-drink,,,,,,,,pending
+bowl,bowl,noun,A1,cat-food-drink,,,,,,,,pending
+pan,pan,noun,A1,cat-food-drink,,,,,,,,pending
+pot,pot,noun,A1,cat-food-drink,,,,,,,,pending
+kettle,kettle,noun,A1,cat-food-drink,,,,,,,,pending
+sweet,sweet,adjective,A1,cat-food-drink,,,,,,,,pending
+sour,sour,adjective,A1,cat-food-drink,,,,,,,,pending
+salty,salty,adjective,A1,cat-food-drink,,,,,,,,pending
+bitter,bitter,adjective,A1,cat-food-drink,,,,,,,,pending
+spicy,spicy,adjective,A1,cat-food-drink,,,,,,,,pending
+fresh,fresh,adjective,A1,cat-food-drink,,,,,,,,pending
+ripe,ripe,adjective,A1,cat-food-drink,,,,,,,,pending
+raw,raw,adjective,A1,cat-food-drink,,,,,,,,pending
+cooked,cooked,adjective,A1,cat-food-drink,,,,,,,,pending
+tasty,tasty,adjective,A1,cat-food-drink,,,,,,,,pending
+healthy,healthy,adjective,A1,cat-food-drink,,,,,,,,pending
+boil,boil,verb,A1,cat-food-drink,,,,,,,,pending
+fry,fry,verb,A1,cat-food-drink,,,,,,,,pending
+bake,bake,verb,A1,cat-food-drink,,,,,,,,pending
+taste,taste,verb,A1,cat-food-drink,,,,,,,,pending
+smell,smell,verb,A1,cat-food-drink,,,,,,,,pending
+order,order,verb,A1,cat-food-drink,,,,,,,,pending
+share,share,verb,A1,cat-food-drink,,,,,,,,pending
+pour,pour,verb,A1,cat-food-drink,,,,,,,,pending
+mix,mix,verb,A1,cat-food-drink,,,,,,,,pending
+restaurant,restaurant,noun,A1,cat-restaurant-cafe,,,,,,,,pending
+cafe,cafe,noun,A1,cat-restaurant-cafe,,,,,,,,pending
+waiter,waiter,noun,A1,cat-restaurant-cafe,,,,,,,,pending
+waitress,waitress,noun,A1,cat-restaurant-cafe,,,,,,,,pending
+menu,menu,noun,A1,cat-restaurant-cafe,,,,,,,,pending
+bill,bill,noun,A1,cat-restaurant-cafe,,,,,,,,pending
+tip,tip,noun,A1,cat-restaurant-cafe,,,,,,,,pending
+napkin,napkin,noun,A1,cat-restaurant-cafe,,,,,,,,pending
+starter,starter,noun,A1,cat-restaurant-cafe,,,,,,,,pending
+main-course,main course,noun,A1,cat-restaurant-cafe,,,,,,,,pending
+drink-noun,drink,noun,A1,cat-restaurant-cafe,,,,,,,,pending
+coffee-shop,coffee shop,noun,A1,cat-restaurant-cafe,,,,,,,,pending
+bakery,bakery,noun,A1,cat-restaurant-cafe,,,,,,,,pending
+chef,chef,noun,A1,cat-restaurant-cafe,,,,,,,,pending
+customer,customer,noun,A1,cat-restaurant-cafe,,,,,,,,pending
+receipt,receipt,noun,A1,cat-restaurant-cafe,,,,,,,,pending
+reservation,reservation,noun,A1,cat-restaurant-cafe,,,,,,,,pending
+the-bill-please,the bill please,phrase,A1,cat-restaurant-cafe,,,,,,,,pending
+a-table-for-two,a table for two,phrase,A1,cat-restaurant-cafe,,,,,,,,pending
+can-i-order,can I order,phrase,A1,cat-restaurant-cafe,,,,,,,,pending
+id-like,I'd like,phrase,A1,cat-restaurant-cafe,,,,,,,,pending
+anything-else,anything else,phrase,A1,cat-restaurant-cafe,,,,,,,,pending
+for-here-or-to-go,for here or to go,phrase,A1,cat-restaurant-cafe,,,,,,,,pending
+is-service-included,is service included,phrase,A1,cat-restaurant-cafe,,,,,,,,pending
+enjoy-your-meal,enjoy your meal,phrase,A1,cat-restaurant-cafe,,,,,,,,pending
+shop,shop,noun,A1,cat-shopping,,,,,,,,pending
+store,store,noun,A1,cat-shopping,,,,,,,,pending
+market,market,noun,A1,cat-shopping,,,,,,,,pending
+supermarket,supermarket,noun,A1,cat-shopping,,,,,,,,pending
+price,price,noun,A1,cat-shopping,,,,,,,,pending
+money,money,noun,A1,cat-shopping,,,,,,,,pending
+cash,cash,noun,A1,cat-shopping,,,,,,,,pending
+card,card,noun,A1,cat-shopping,,,,,,,,pending
+change-noun,change,noun,A1,cat-shopping,,,,,,,,pending
+coin,coin,noun,A1,cat-shopping,,,,,,,,pending
+euro,euro,noun,A1,cat-shopping,,,,,,,,pending
+dollar,dollar,noun,A1,cat-shopping,,,,,,,,pending
+lira,lira,noun,A1,cat-shopping,,,,,,,,pending
+size,size,noun,A1,cat-shopping,,,,,,,,pending
+basket,basket,noun,A1,cat-shopping,,,,,,,,pending
+sale,sale,noun,A1,cat-shopping,,,,,,,,pending
+discount,discount,noun,A1,cat-shopping,,,,,,,,pending
+gift,gift,noun,A1,cat-shopping,,,,,,,,pending
+present,present,noun,A1,cat-shopping,,,,,,,,pending
+shopping-list,shopping list,noun,A1,cat-shopping,,,,,,,,pending
+cashier,cashier,noun,A1,cat-shopping,,,,,,,,pending
+mall,mall,noun,A1,cat-shopping,,,,,,,,pending
+cost,cost,verb,A1,cat-shopping,,,,,,,,pending
+spend,spend,verb,A1,cat-shopping,,,,,,,,pending
+try-on,try on,verb,A1,cat-shopping,,,,,,,,pending
+look-at,look at,verb,A1,cat-shopping,,,,,,,,pending
+free,free,adjective,A1,cat-shopping,,,,,,,,pending
+open-adjective,open,adjective,A1,cat-shopping,,,,,,,,pending
+closed,closed,adjective,A1,cat-shopping,,,,,,,,pending
+second-hand,second hand,adjective,A1,cat-shopping,,,,,,,,pending
+clothes,clothes,noun,A1,cat-clothes,,,,,,,,pending
+shirt,shirt,noun,A1,cat-clothes,,,,,,,,pending
+t-shirt,T-shirt,noun,A1,cat-clothes,,,,,,,,pending
+blouse,blouse,noun,A1,cat-clothes,,,,,,,,pending
+dress,dress,noun,A1,cat-clothes,,,,,,,,pending
+skirt,skirt,noun,A1,cat-clothes,,,,,,,,pending
+trousers,trousers,noun,A1,cat-clothes,,,,,,,,pending
+jeans,jeans,noun,A1,cat-clothes,,,,,,,,pending
+shorts,shorts,noun,A1,cat-clothes,,,,,,,,pending
+jacket,jacket,noun,A1,cat-clothes,,,,,,,,pending
+coat,coat,noun,A1,cat-clothes,,,,,,,,pending
+sweater,sweater,noun,A1,cat-clothes,,,,,,,,pending
+suit,suit,noun,A1,cat-clothes,,,,,,,,pending
+tie,tie,noun,A1,cat-clothes,,,,,,,,pending
+hat,hat,noun,A1,cat-clothes,,,,,,,,pending
+cap,cap,noun,A1,cat-clothes,,,,,,,,pending
+scarf,scarf,noun,A1,cat-clothes,,,,,,,,pending
+gloves,gloves,noun,A1,cat-clothes,,,,,,,,pending
+socks,socks,noun,A1,cat-clothes,,,,,,,,pending
+shoes,shoes,noun,A1,cat-clothes,,,,,,,,pending
+boots,boots,noun,A1,cat-clothes,,,,,,,,pending
+sneakers,sneakers,noun,A1,cat-clothes,,,,,,,,pending
+belt,belt,noun,A1,cat-clothes,,,,,,,,pending
+pocket,pocket,noun,A1,cat-clothes,,,,,,,,pending
+button,button,noun,A1,cat-clothes,,,,,,,,pending
+pajamas,pajamas,noun,A1,cat-clothes,,,,,,,,pending
+uniform,uniform,noun,A1,cat-clothes,,,,,,,,pending
+ring,ring,noun,A1,cat-clothes,,,,,,,,pending
+necklace,necklace,noun,A1,cat-clothes,,,,,,,,pending
+earrings,earrings,noun,A1,cat-clothes,,,,,,,,pending
+wear,wear,verb,A1,cat-clothes,,,,,,,,pending
+dress-verb,dress,verb,A1,cat-clothes,,,,,,,,pending
+fit,fit,verb,A1,cat-clothes,,,,,,,,pending
+city,city,noun,A1,cat-city-directions,,,,,,,,pending
+town,town,noun,A1,cat-city-directions,,,,,,,,pending
+village,village,noun,A1,cat-city-directions,,,,,,,,pending
+street,street,noun,A1,cat-city-directions,,,,,,,,pending
+road,road,noun,A1,cat-city-directions,,,,,,,,pending
+avenue,avenue,noun,A1,cat-city-directions,,,,,,,,pending
+square-noun,square,noun,A1,cat-city-directions,,,,,,,,pending
+corner,corner,noun,A1,cat-city-directions,,,,,,,,pending
+bridge,bridge,noun,A1,cat-city-directions,,,,,,,,pending
+park,park,noun,A1,cat-city-directions,,,,,,,,pending
+museum,museum,noun,A1,cat-city-directions,,,,,,,,pending
+library,library,noun,A1,cat-city-directions,,,,,,,,pending
+bank,bank,noun,A1,cat-city-directions,,,,,,,,pending
+post-office,post office,noun,A1,cat-city-directions,,,,,,,,pending
+police-station,police station,noun,A1,cat-city-directions,,,,,,,,pending
+hospital,hospital,noun,A1,cat-city-directions,,,,,,,,pending
+pharmacy,pharmacy,noun,A1,cat-city-directions,,,,,,,,pending
+church,church,noun,A1,cat-city-directions,,,,,,,,pending
+mosque,mosque,noun,A1,cat-city-directions,,,,,,,,pending
+cinema,cinema,noun,A1,cat-city-directions,,,,,,,,pending
+theater,theater,noun,A1,cat-city-directions,,,,,,,,pending
+hotel,hotel,noun,A1,cat-city-directions,,,,,,,,pending
+school,school,noun,A1,cat-city-directions,,,,,,,,pending
+university,university,noun,A1,cat-city-directions,,,,,,,,pending
+office,office,noun,A1,cat-city-directions,,,,,,,,pending
+factory,factory,noun,A1,cat-city-directions,,,,,,,,pending
+center,center,noun,A1,cat-city-directions,,,,,,,,pending
+map,map,noun,A1,cat-city-directions,,,,,,,,pending
+sign,sign,noun,A1,cat-city-directions,,,,,,,,pending
+traffic-lights,traffic lights,noun,A1,cat-city-directions,,,,,,,,pending
+crossing,crossing,noun,A1,cat-city-directions,,,,,,,,pending
+block,block,noun,A1,cat-city-directions,,,,,,,,pending
+tower,tower,noun,A1,cat-city-directions,,,,,,,,pending
+river,river,noun,A1,cat-city-directions,,,,,,,,pending
+sea,sea,noun,A1,cat-city-directions,,,,,,,,pending
+beach,beach,noun,A1,cat-city-directions,,,,,,,,pending
+island,island,noun,A1,cat-city-directions,,,,,,,,pending
+country,country,noun,A1,cat-city-directions,,,,,,,,pending
+capital,capital,noun,A1,cat-city-directions,,,,,,,,pending
+turn-left,turn left,phrase,A1,cat-city-directions,,,,,,,,pending
+turn-right,turn right,phrase,A1,cat-city-directions,,,,,,,,pending
+go-straight,go straight,phrase,A1,cat-city-directions,,,,,,,,pending
+on-the-left,on the left,phrase,A1,cat-city-directions,,,,,,,,pending
+on-the-right,on the right,phrase,A1,cat-city-directions,,,,,,,,pending
+far-from,far from,phrase,A1,cat-city-directions,,,,,,,,pending
+close-to,close to,phrase,A1,cat-city-directions,,,,,,,,pending
+how-far,how far,phrase,A1,cat-city-directions,,,,,,,,pending
+excuse-me-where-is,excuse me where is,phrase,A1,cat-city-directions,,,,,,,,pending
+near-adjective,near,adjective,A1,cat-city-directions,,,,,,,,pending
+far,far,adjective,A1,cat-city-directions,,,,,,,,pending
+crowded,crowded,adjective,A1,cat-city-directions,,,,,,,,pending
+famous,famous,adjective,A1,cat-city-directions,,,,,,,,pending
+bus,bus,noun,A1,cat-transport-travel,,,,,,,,pending
+train,train,noun,A1,cat-transport-travel,,,,,,,,pending
+taxi,taxi,noun,A1,cat-transport-travel,,,,,,,,pending
+bike,bike,noun,A1,cat-transport-travel,,,,,,,,pending
+bicycle,bicycle,noun,A1,cat-transport-travel,,,,,,,,pending
+motorbike,motorbike,noun,A1,cat-transport-travel,,,,,,,,pending
+plane,plane,noun,A1,cat-transport-travel,,,,,,,,pending
+boat,boat,noun,A1,cat-transport-travel,,,,,,,,pending
+ship,ship,noun,A1,cat-transport-travel,,,,,,,,pending
+metro,metro,noun,A1,cat-transport-travel,,,,,,,,pending
+subway,subway,noun,A1,cat-transport-travel,,,,,,,,pending
+tram,tram,noun,A1,cat-transport-travel,,,,,,,,pending
+station,station,noun,A1,cat-transport-travel,,,,,,,,pending
+bus-stop,bus stop,noun,A1,cat-transport-travel,,,,,,,,pending
+airport,airport,noun,A1,cat-transport-travel,,,,,,,,pending
+ticket,ticket,noun,A1,cat-transport-travel,,,,,,,,pending
+passport,passport,noun,A1,cat-transport-travel,,,,,,,,pending
+luggage,luggage,noun,A1,cat-transport-travel,,,,,,,,pending
+suitcase,suitcase,noun,A1,cat-transport-travel,,,,,,,,pending
+trip,trip,noun,A1,cat-transport-travel,,,,,,,,pending
+journey,journey,noun,A1,cat-transport-travel,,,,,,,,pending
+tour,tour,noun,A1,cat-transport-travel,,,,,,,,pending
+tourist,tourist,noun,A1,cat-transport-travel,,,,,,,,pending
+vacation,vacation,noun,A1,cat-transport-travel,,,,,,,,pending
+seat,seat,noun,A1,cat-transport-travel,,,,,,,,pending
+driver,driver,noun,A1,cat-transport-travel,,,,,,,,pending
+passenger,passenger,noun,A1,cat-transport-travel,,,,,,,,pending
+traffic,traffic,noun,A1,cat-transport-travel,,,,,,,,pending
+petrol,petrol,noun,A1,cat-transport-travel,,,,,,,,pending
+miss,miss,verb,A1,cat-transport-travel,,,,,,,,pending
+book-verb,book,verb,A1,cat-transport-travel,,,,,,,,pending
+pack,pack,verb,A1,cat-transport-travel,,,,,,,,pending
+sad,sad,adjective,A1,cat-feelings,,,,,,,,pending
+angry,angry,adjective,A1,cat-feelings,,,,,,,,pending
+tired,tired,adjective,A1,cat-feelings,,,,,,,,pending
+bored,bored,adjective,A1,cat-feelings,,,,,,,,pending
+excited,excited,adjective,A1,cat-feelings,,,,,,,,pending
+afraid,afraid,adjective,A1,cat-feelings,,,,,,,,pending
+scared,scared,adjective,A1,cat-feelings,,,,,,,,pending
+worried,worried,adjective,A1,cat-feelings,,,,,,,,pending
+surprised,surprised,adjective,A1,cat-feelings,,,,,,,,pending
+nervous,nervous,adjective,A1,cat-feelings,,,,,,,,pending
+calm,calm,adjective,A1,cat-feelings,,,,,,,,pending
+sick,sick,adjective,A1,cat-feelings,,,,,,,,pending
+ill,ill,adjective,A1,cat-feelings,,,,,,,,pending
+well-adjective,well,adjective,A1,cat-feelings,,,,,,,,pending
+glad,glad,adjective,A1,cat-feelings,,,,,,,,pending
+lonely,lonely,adjective,A1,cat-feelings,,,,,,,,pending
+proud,proud,adjective,A1,cat-feelings,,,,,,,,pending
+upset,upset,adjective,A1,cat-feelings,,,,,,,,pending
+relaxed,relaxed,adjective,A1,cat-feelings,,,,,,,,pending
+interested,interested,adjective,A1,cat-feelings,,,,,,,,pending
+feeling,feeling,noun,A1,cat-feelings,,,,,,,,pending
+love-noun,love,noun,A1,cat-feelings,,,,,,,,pending
+fun,fun,noun,A1,cat-feelings,,,,,,,,pending
+fear,fear,noun,A1,cat-feelings,,,,,,,,pending
+smile-noun,smile,noun,A1,cat-feelings,,,,,,,,pending
+problem,problem,noun,A1,cat-feelings,,,,,,,,pending
+idea,idea,noun,A1,cat-feelings,,,,,,,,pending
+class,class,noun,A1,cat-school-education,,,,,,,,pending
+classroom,classroom,noun,A1,cat-school-education,,,,,,,,pending
+lesson,lesson,noun,A1,cat-school-education,,,,,,,,pending
+pupil,pupil,noun,A1,cat-school-education,,,,,,,,pending
+homework,homework,noun,A1,cat-school-education,,,,,,,,pending
+exam,exam,noun,A1,cat-school-education,,,,,,,,pending
+test,test,noun,A1,cat-school-education,,,,,,,,pending
+question,question,noun,A1,cat-school-education,,,,,,,,pending
+answer-noun,answer,noun,A1,cat-school-education,,,,,,,,pending
+notebook,notebook,noun,A1,cat-school-education,,,,,,,,pending
+pencil,pencil,noun,A1,cat-school-education,,,,,,,,pending
+eraser,eraser,noun,A1,cat-school-education,,,,,,,,pending
+ruler,ruler,noun,A1,cat-school-education,,,,,,,,pending
+page,page,noun,A1,cat-school-education,,,,,,,,pending
+word,word,noun,A1,cat-school-education,,,,,,,,pending
+sentence,sentence,noun,A1,cat-school-education,,,,,,,,pending
+letter,letter,noun,A1,cat-school-education,,,,,,,,pending
+story,story,noun,A1,cat-school-education,,,,,,,,pending
+board,board,noun,A1,cat-school-education,,,,,,,,pending
+subject,subject,noun,A1,cat-school-education,,,,,,,,pending
+math,math,noun,A1,cat-school-education,,,,,,,,pending
+science,science,noun,A1,cat-school-education,,,,,,,,pending
+history,history,noun,A1,cat-school-education,,,,,,,,pending
+geography,geography,noun,A1,cat-school-education,,,,,,,,pending
+english,English,noun,A1,cat-school-education,,,,,,,,pending
+turkish,Turkish,noun,A1,cat-school-education,,,,,,,,pending
+music,music,noun,A1,cat-school-education,,,,,,,,pending
+art,art,noun,A1,cat-school-education,,,,,,,,pending
+sport,sport,noun,A1,cat-school-education,,,,,,,,pending
+language,language,noun,A1,cat-school-education,,,,,,,,pending
+grade,grade,noun,A1,cat-school-education,,,,,,,,pending
+mistake,mistake,noun,A1,cat-school-education,,,,,,,,pending
+spell,spell,verb,A1,cat-school-education,,,,,,,,pending
+count,count,verb,A1,cat-school-education,,,,,,,,pending
+repeat,repeat,verb,A1,cat-school-education,,,,,,,,pending
+practice,practice,verb,A1,cat-school-education,,,,,,,,pending
+explain,explain,verb,A1,cat-school-education,,,,,,,,pending
+pass,pass,verb,A1,cat-school-education,,,,,,,,pending
+fail,fail,verb,A1,cat-school-education,,,,,,,,pending
+weather,weather,noun,A1,cat-weather-nature,,,,,,,,pending
+sun,sun,noun,A1,cat-weather-nature,,,,,,,,pending
+rain,rain,noun,A1,cat-weather-nature,,,,,,,,pending
+snow,snow,noun,A1,cat-weather-nature,,,,,,,,pending
+wind,wind,noun,A1,cat-weather-nature,,,,,,,,pending
+cloud,cloud,noun,A1,cat-weather-nature,,,,,,,,pending
+fog,fog,noun,A1,cat-weather-nature,,,,,,,,pending
+storm,storm,noun,A1,cat-weather-nature,,,,,,,,pending
+ice,ice,noun,A1,cat-weather-nature,,,,,,,,pending
+sky,sky,noun,A1,cat-weather-nature,,,,,,,,pending
+air,air,noun,A1,cat-weather-nature,,,,,,,,pending
+temperature,temperature,noun,A1,cat-weather-nature,,,,,,,,pending
+degree,degree,noun,A1,cat-weather-nature,,,,,,,,pending
+tree,tree,noun,A1,cat-weather-nature,,,,,,,,pending
+grass,grass,noun,A1,cat-weather-nature,,,,,,,,pending
+leaf,leaf,noun,A1,cat-weather-nature,,,,,,,,pending
+forest,forest,noun,A1,cat-weather-nature,,,,,,,,pending
+mountain,mountain,noun,A1,cat-weather-nature,,,,,,,,pending
+hill,hill,noun,A1,cat-weather-nature,,,,,,,,pending
+lake,lake,noun,A1,cat-weather-nature,,,,,,,,pending
+field,field,noun,A1,cat-weather-nature,,,,,,,,pending
+animal,animal,noun,A1,cat-weather-nature,,,,,,,,pending
+dog,dog,noun,A1,cat-weather-nature,,,,,,,,pending
+cat,cat,noun,A1,cat-weather-nature,,,,,,,,pending
+bird,bird,noun,A1,cat-weather-nature,,,,,,,,pending
+horse,horse,noun,A1,cat-weather-nature,,,,,,,,pending
+cow,cow,noun,A1,cat-weather-nature,,,,,,,,pending
+sheep,sheep,noun,A1,cat-weather-nature,,,,,,,,pending
+mouse,mouse,noun,A1,cat-weather-nature,,,,,,,,pending
+rabbit,rabbit,noun,A1,cat-weather-nature,,,,,,,,pending
+lion,lion,noun,A1,cat-weather-nature,,,,,,,,pending
+monkey,monkey,noun,A1,cat-weather-nature,,,,,,,,pending
+elephant,elephant,noun,A1,cat-weather-nature,,,,,,,,pending
+bear,bear,noun,A1,cat-weather-nature,,,,,,,,pending
+insect,insect,noun,A1,cat-weather-nature,,,,,,,,pending
+world,world,noun,A1,cat-weather-nature,,,,,,,,pending
+earth,earth,noun,A1,cat-weather-nature,,,,,,,,pending
+moon,moon,noun,A1,cat-weather-nature,,,,,,,,pending
+star,star,noun,A1,cat-weather-nature,,,,,,,,pending
+sunny,sunny,adjective,A1,cat-weather-nature,,,,,,,,pending
+rainy,rainy,adjective,A1,cat-weather-nature,,,,,,,,pending
+cloudy,cloudy,adjective,A1,cat-weather-nature,,,,,,,,pending
+windy,windy,adjective,A1,cat-weather-nature,,,,,,,,pending
+snowy,snowy,adjective,A1,cat-weather-nature,,,,,,,,pending
+foggy,foggy,adjective,A1,cat-weather-nature,,,,,,,,pending
+wet,wet,adjective,A1,cat-weather-nature,,,,,,,,pending
+dry,dry,adjective,A1,cat-weather-nature,,,,,,,,pending
+natural,natural,adjective,A1,cat-weather-nature,,,,,,,,pending
+wild,wild,adjective,A1,cat-weather-nature,,,,,,,,pending
+hobby,hobby,noun,A1,cat-hobbies-sports,,,,,,,,pending
+game,game,noun,A1,cat-hobbies-sports,,,,,,,,pending
+football,football,noun,A1,cat-hobbies-sports,,,,,,,,pending
+basketball,basketball,noun,A1,cat-hobbies-sports,,,,,,,,pending
+volleyball,volleyball,noun,A1,cat-hobbies-sports,,,,,,,,pending
+tennis,tennis,noun,A1,cat-hobbies-sports,,,,,,,,pending
+swimming,swimming,noun,A1,cat-hobbies-sports,,,,,,,,pending
+running,running,noun,A1,cat-hobbies-sports,,,,,,,,pending
+cycling,cycling,noun,A1,cat-hobbies-sports,,,,,,,,pending
+song,song,noun,A1,cat-hobbies-sports,,,,,,,,pending
+guitar,guitar,noun,A1,cat-hobbies-sports,,,,,,,,pending
+piano,piano,noun,A1,cat-hobbies-sports,,,,,,,,pending
+film,film,noun,A1,cat-hobbies-sports,,,,,,,,pending
+movie,movie,noun,A1,cat-hobbies-sports,,,,,,,,pending
+photo,photo,noun,A1,cat-hobbies-sports,,,,,,,,pending
+painting,painting,noun,A1,cat-hobbies-sports,,,,,,,,pending
+party,party,noun,A1,cat-hobbies-sports,,,,,,,,pending
+concert,concert,noun,A1,cat-hobbies-sports,,,,,,,,pending
+team,team,noun,A1,cat-hobbies-sports,,,,,,,,pending
+player,player,noun,A1,cat-hobbies-sports,,,,,,,,pending
+ball,ball,noun,A1,cat-hobbies-sports,,,,,,,,pending
+match,match,noun,A1,cat-hobbies-sports,,,,,,,,pending
+goal,goal,noun,A1,cat-hobbies-sports,,,,,,,,pending
+gym,gym,noun,A1,cat-hobbies-sports,,,,,,,,pending
+camping,camping,noun,A1,cat-hobbies-sports,,,,,,,,pending
+fishing,fishing,noun,A1,cat-hobbies-sports,,,,,,,,pending
+chess,chess,noun,A1,cat-hobbies-sports,,,,,,,,pending
+paint,paint,verb,A1,cat-hobbies-sports,,,,,,,,pending
+jump,jump,verb,A1,cat-hobbies-sports,,,,,,,,pending
+win,win,verb,A1,cat-hobbies-sports,,,,,,,,pending
+enjoy,enjoy,verb,A1,cat-hobbies-sports,,,,,,,,pending
+collect,collect,verb,A1,cat-hobbies-sports,,,,,,,,pending
+mobile-phone,mobile phone,noun,A1,cat-tech-phone,,,,,,,,pending
+laptop,laptop,noun,A1,cat-tech-phone,,,,,,,,pending
+tablet,tablet,noun,A1,cat-tech-phone,,,,,,,,pending
+screen,screen,noun,A1,cat-tech-phone,,,,,,,,pending
+keyboard,keyboard,noun,A1,cat-tech-phone,,,,,,,,pending
+internet,internet,noun,A1,cat-tech-phone,,,,,,,,pending
+email,email,noun,A1,cat-tech-phone,,,,,,,,pending
+message,message,noun,A1,cat-tech-phone,,,,,,,,pending
+website,website,noun,A1,cat-tech-phone,,,,,,,,pending
+app,app,noun,A1,cat-tech-phone,,,,,,,,pending
+password,password,noun,A1,cat-tech-phone,,,,,,,,pending
+video,video,noun,A1,cat-tech-phone,,,,,,,,pending
+battery,battery,noun,A1,cat-tech-phone,,,,,,,,pending
+charger,charger,noun,A1,cat-tech-phone,,,,,,,,pending
+accept,accept,verb,A2,cat-basic-verbs,,,,,,,,pending
+add,add,verb,A2,cat-basic-verbs,,,,,,,,pending
+agree,agree,verb,A2,cat-basic-verbs,,,,,,,,pending
+allow,allow,verb,A2,cat-basic-verbs,,,,,,,,pending
+appear,appear,verb,A2,cat-basic-verbs,,,,,,,,pending
+arrange,arrange,verb,A2,cat-basic-verbs,,,,,,,,pending
+attack,attack,verb,A2,cat-basic-verbs,,,,,,,,pending
+avoid,avoid,verb,A2,cat-basic-verbs,,,,,,,,pending
+believe,believe,verb,A2,cat-basic-verbs,,,,,,,,pending
+belong,belong,verb,A2,cat-basic-verbs,,,,,,,,pending
+borrow,borrow,verb,A2,cat-basic-verbs,,,,,,,,pending
+lend,lend,verb,A2,cat-basic-verbs,,,,,,,,pending
+calculate,calculate,verb,A2,cat-basic-verbs,,,,,,,,pending
+care,care,verb,A2,cat-basic-verbs,,,,,,,,pending
+celebrate,celebrate,verb,A2,cat-basic-verbs,,,,,,,,pending
+check,check,verb,A2,cat-basic-verbs,,,,,,,,pending
+compare,compare,verb,A2,cat-basic-verbs,,,,,,,,pending
+complain,complain,verb,A2,cat-basic-verbs,,,,,,,,pending
+complete,complete,verb,A2,cat-basic-verbs,,,,,,,,pending
+connect,connect,verb,A2,cat-basic-verbs,,,,,,,,pending
+contain,contain,verb,A2,cat-basic-verbs,,,,,,,,pending
+continue,continue,verb,A2,cat-basic-verbs,,,,,,,,pending
+copy,copy,verb,A2,cat-basic-verbs,,,,,,,,pending
+cover,cover,verb,A2,cat-basic-verbs,,,,,,,,pending
+create,create,verb,A2,cat-basic-verbs,,,,,,,,pending
+cross,cross,verb,A2,cat-basic-verbs,,,,,,,,pending
+decide,decide,verb,A2,cat-basic-verbs,,,,,,,,pending
+describe,describe,verb,A2,cat-basic-verbs,,,,,,,,pending
+design,design,verb,A2,cat-basic-verbs,,,,,,,,pending
+destroy,destroy,verb,A2,cat-basic-verbs,,,,,,,,pending
+develop,develop,verb,A2,cat-basic-verbs,,,,,,,,pending
+disagree,disagree,verb,A2,cat-basic-verbs,,,,,,,,pending
+discover,discover,verb,A2,cat-basic-verbs,,,,,,,,pending
+discuss,discuss,verb,A2,cat-basic-verbs,,,,,,,,pending
+divide,divide,verb,A2,cat-basic-verbs,,,,,,,,pending
+dream,dream,verb,A2,cat-basic-verbs,,,,,,,,pending
+drop,drop,verb,A2,cat-basic-verbs,,,,,,,,pending
+earn,earn,verb,A2,cat-basic-verbs,,,,,,,,pending
+encourage,encourage,verb,A2,cat-basic-verbs,,,,,,,,pending
+enter,enter,verb,A2,cat-basic-verbs,,,,,,,,pending
+escape,escape,verb,A2,cat-basic-verbs,,,,,,,,pending
+exist,exist,verb,A2,cat-basic-verbs,,,,,,,,pending
+expect,expect,verb,A2,cat-basic-verbs,,,,,,,,pending
+fill,fill,verb,A2,cat-basic-verbs,,,,,,,,pending
+follow,follow,verb,A2,cat-basic-verbs,,,,,,,,pending
+forgive,forgive,verb,A2,cat-basic-verbs,,,,,,,,pending
+gain,gain,verb,A2,cat-basic-verbs,,,,,,,,pending
+guess,guess,verb,A2,cat-basic-verbs,,,,,,,,pending
+happen,happen,verb,A2,cat-basic-verbs,,,,,,,,pending
+hide,hide,verb,A2,cat-basic-verbs,,,,,,,,pending
+hit,hit,verb,A2,cat-basic-verbs,,,,,,,,pending
+hope,hope,verb,A2,cat-basic-verbs,,,,,,,,pending
+hurt,hurt,verb,A2,cat-basic-verbs,,,,,,,,pending
+imagine,imagine,verb,A2,cat-basic-verbs,,,,,,,,pending
+improve,improve,verb,A2,cat-basic-verbs,,,,,,,,pending
+include,include,verb,A2,cat-basic-verbs,,,,,,,,pending
+increase,increase,verb,A2,cat-basic-verbs,,,,,,,,pending
+invite,invite,verb,A2,cat-basic-verbs,,,,,,,,pending
+join,join,verb,A2,cat-basic-verbs,,,,,,,,pending
+kill,kill,verb,A2,cat-basic-verbs,,,,,,,,pending
+kiss,kiss,verb,A2,cat-basic-verbs,,,,,,,,pending
+knock,knock,verb,A2,cat-basic-verbs,,,,,,,,pending
+lead,lead,verb,A2,cat-basic-verbs,,,,,,,,pending
+lie,lie,verb,A2,cat-basic-verbs,,,,,,,,pending
+lift,lift,verb,A2,cat-basic-verbs,,,,,,,,pending
+look-after,look after,verb,A2,cat-basic-verbs,,,,,,,,pending
+mention,mention,verb,A2,cat-basic-verbs,,,,,,,,pending
+mind,mind,verb,A2,cat-basic-verbs,,,,,,,,pending
+notice,notice,verb,A2,cat-basic-verbs,,,,,,,,pending
+offer,offer,verb,A2,cat-basic-verbs,,,,,,,,pending
+organize,organize,verb,A2,cat-basic-verbs,,,,,,,,pending
+own,own,verb,A2,cat-basic-verbs,,,,,,,,pending
+pick,pick,verb,A2,cat-basic-verbs,,,,,,,,pending
+plan,plan,verb,A2,cat-basic-verbs,,,,,,,,pending
+point,point,verb,A2,cat-basic-verbs,,,,,,,,pending
+prepare,prepare,verb,A2,cat-basic-verbs,,,,,,,,pending
+press,press,verb,A2,cat-basic-verbs,,,,,,,,pending
+pretend,pretend,verb,A2,cat-basic-verbs,,,,,,,,pending
+prevent,prevent,verb,A2,cat-basic-verbs,,,,,,,,pending
+produce,produce,verb,A2,cat-basic-verbs,,,,,,,,pending
+promise,promise,verb,A2,cat-basic-verbs,,,,,,,,pending
+protect,protect,verb,A2,cat-basic-verbs,,,,,,,,pending
+provide,provide,verb,A2,cat-basic-verbs,,,,,,,,pending
+pull,pull,verb,A2,cat-basic-verbs,,,,,,,,pending
+push,push,verb,A2,cat-basic-verbs,,,,,,,,pending
+reach,reach,verb,A2,cat-basic-verbs,,,,,,,,pending
+realize,realize,verb,A2,cat-basic-verbs,,,,,,,,pending
+receive,receive,verb,A2,cat-basic-verbs,,,,,,,,pending
+recognize,recognize,verb,A2,cat-basic-verbs,,,,,,,,pending
+recommend,recommend,verb,A2,cat-basic-verbs,,,,,,,,pending
+reduce,reduce,verb,A2,cat-basic-verbs,,,,,,,,pending
+refuse,refuse,verb,A2,cat-basic-verbs,,,,,,,,pending
+relax,relax,verb,A2,cat-basic-verbs,,,,,,,,pending
+remove,remove,verb,A2,cat-basic-verbs,,,,,,,,pending
+rent,rent,verb,A2,cat-basic-verbs,,,,,,,,pending
+repair,repair,verb,A2,cat-basic-verbs,,,,,,,,pending
+replace,replace,verb,A2,cat-basic-verbs,,,,,,,,pending
+reply,reply,verb,A2,cat-basic-verbs,,,,,,,,pending
+report,report,verb,A2,cat-basic-verbs,,,,,,,,pending
+rescue,rescue,verb,A2,cat-basic-verbs,,,,,,,,pending
+rest,rest,verb,A2,cat-basic-verbs,,,,,,,,pending
+review,review,verb,A2,cat-basic-verbs,,,,,,,,pending
+ring-verb,ring,verb,A2,cat-basic-verbs,,,,,,,,pending
+save,save,verb,A2,cat-basic-verbs,,,,,,,,pending
+search,search,verb,A2,cat-basic-verbs,,,,,,,,pending
+seem,seem,verb,A2,cat-basic-verbs,,,,,,,,pending
+serve,serve,verb,A2,cat-basic-verbs,,,,,,,,pending
+shake,shake,verb,A2,cat-basic-verbs,,,,,,,,pending
+shout,shout,verb,A2,cat-basic-verbs,,,,,,,,pending
+solve,solve,verb,A2,cat-basic-verbs,,,,,,,,pending
+sound,sound,verb,A2,cat-basic-verbs,,,,,,,,pending
+steal,steal,verb,A2,cat-basic-verbs,,,,,,,,pending
+succeed,succeed,verb,A2,cat-basic-verbs,,,,,,,,pending
+suggest,suggest,verb,A2,cat-basic-verbs,,,,,,,,pending
+supply,supply,verb,A2,cat-basic-verbs,,,,,,,,pending
+support,support,verb,A2,cat-basic-verbs,,,,,,,,pending
+suppose,suppose,verb,A2,cat-basic-verbs,,,,,,,,pending
+surprise,surprise,verb,A2,cat-basic-verbs,,,,,,,,pending
+take-part,take part,verb,A2,cat-basic-verbs,,,,,,,,pending
+tidy,tidy,verb,A2,cat-basic-verbs,,,,,,,,pending
+touch,touch,verb,A2,cat-basic-verbs,,,,,,,,pending
+train-verb,train,verb,A2,cat-basic-verbs,,,,,,,,pending
+translate,translate,verb,A2,cat-basic-verbs,,,,,,,,pending
+trust,trust,verb,A2,cat-basic-verbs,,,,,,,,pending
+wonder,wonder,verb,A2,cat-basic-verbs,,,,,,,,pending
+worry,worry,verb,A2,cat-basic-verbs,,,,,,,,pending
+wrap,wrap,verb,A2,cat-basic-verbs,,,,,,,,pending
+give-up,give up,verb,A2,cat-basic-verbs,,,,,,,,pending
+find-out,find out,verb,A2,cat-basic-verbs,,,,,,,,pending
+look-up,look up,verb,A2,cat-basic-verbs,,,,,,,,pending
+set-up,set up,verb,A2,cat-basic-verbs,,,,,,,,pending
+pick-up,pick up,verb,A2,cat-basic-verbs,,,,,,,,pending
+put-off,put off,verb,A2,cat-basic-verbs,,,,,,,,pending
+turn-down,turn down,verb,A2,cat-basic-verbs,,,,,,,,pending
+go-on,go on,verb,A2,cat-basic-verbs,,,,,,,,pending
+get-on,get on,verb,A2,cat-basic-verbs,,,,,,,,pending
+get-off,get off,verb,A2,cat-basic-verbs,,,,,,,,pending
+break-down,break down,verb,A2,cat-basic-verbs,,,,,,,,pending
+fill-in,fill in,verb,A2,cat-basic-verbs,,,,,,,,pending
+carry-on,carry on,verb,A2,cat-basic-verbs,,,,,,,,pending
+grow-up,grow up,verb,A2,cat-basic-verbs,,,,,,,,pending
+run-out-of,run out of,verb,A2,cat-basic-verbs,,,,,,,,pending
+take-care-of,take care of,verb,A2,cat-basic-verbs,,,,,,,,pending
+as-soon-as-possible,as soon as possible,phrase,A2,cat-common-phrases,,,,,,,,pending
+at-least,at least,phrase,A2,cat-common-phrases,,,,,,,,pending
+at-the-moment,at the moment,phrase,A2,cat-common-phrases,,,,,,,,pending
+by-the-way,by the way,phrase,A2,cat-common-phrases,,,,,,,,pending
+for-example,for example,phrase,A2,cat-common-phrases,,,,,,,,pending
+in-fact,in fact,phrase,A2,cat-common-phrases,,,,,,,,pending
+in-my-opinion,in my opinion,phrase,A2,cat-common-phrases,,,,,,,,pending
+on-time,on time,phrase,A2,cat-common-phrases,,,,,,,,pending
+in-time,in time,phrase,A2,cat-common-phrases,,,,,,,,pending
+at-first,at first,phrase,A2,cat-common-phrases,,,,,,,,pending
+in-the-end,in the end,phrase,A2,cat-common-phrases,,,,,,,,pending
+from-time-to-time,from time to time,phrase,A2,cat-common-phrases,,,,,,,,pending
+as-well,as well,phrase,A2,cat-common-phrases,,,,,,,,pending
+no-way,no way,phrase,A2,cat-common-phrases,,,,,,,,pending
+it-depends,it depends,phrase,A2,cat-common-phrases,,,,,,,,pending
+so-far,so far,phrase,A2,cat-common-phrases,,,,,,,,pending
+on-purpose,on purpose,phrase,A2,cat-common-phrases,,,,,,,,pending
+by-mistake,by mistake,phrase,A2,cat-common-phrases,,,,,,,,pending
+at-all,at all,phrase,A2,cat-common-phrases,,,,,,,,pending
+how-about,how about,phrase,A2,cat-common-phrases,,,,,,,,pending
+what-about,what about,phrase,A2,cat-common-phrases,,,,,,,,pending
+would-you-mind,would you mind,phrase,A2,cat-common-phrases,,,,,,,,pending
+im-afraid,I'm afraid,phrase,A2,cat-common-phrases,,,,,,,,pending
+as-usual,as usual,phrase,A2,cat-common-phrases,,,,,,,,pending
+in-general,in general,phrase,A2,cat-common-phrases,,,,,,,,pending
+as-a-result,as a result,phrase,A2,cat-common-phrases,,,,,,,,pending
+on-the-other-hand,on the other hand,phrase,A2,cat-common-phrases,,,,,,,,pending
+sooner-or-later,sooner or later,phrase,A2,cat-common-phrases,,,,,,,,pending
+i-cant-wait,I can't wait,phrase,A2,cat-common-phrases,,,,,,,,pending
+its-up-to-you,it's up to you,phrase,A2,cat-common-phrases,,,,,,,,pending
+make-sure,make sure,phrase,A2,cat-common-phrases,,,,,,,,pending
+take-your-time,take your time,phrase,A2,cat-common-phrases,,,,,,,,pending
+keep-in-touch,keep in touch,phrase,A2,cat-common-phrases,,,,,,,,pending
+make-a-decision,make a decision,phrase,A2,cat-common-phrases,,,,,,,,pending
+make-a-mistake,make a mistake,phrase,A2,cat-common-phrases,,,,,,,,pending
+have-a-look,have a look,phrase,A2,cat-common-phrases,,,,,,,,pending
+have-fun,have fun,phrase,A2,cat-common-phrases,,,,,,,,pending
+pay-attention,pay attention,phrase,A2,cat-common-phrases,,,,,,,,pending
+take-a-photo,take a photo,phrase,A2,cat-common-phrases,,,,,,,,pending
+do-your-best,do your best,phrase,A2,cat-common-phrases,,,,,,,,pending
+actually,actually,adverb,A2,cat-common-phrases,,,,,,,,pending
+finally,finally,adverb,A2,cat-common-phrases,,,,,,,,pending
+suddenly,suddenly,adverb,A2,cat-common-phrases,,,,,,,,pending
+probably,probably,adverb,A2,cat-common-phrases,,,,,,,,pending
+certainly,certainly,adverb,A2,cat-common-phrases,,,,,,,,pending
+especially,especially,adverb,A2,cat-common-phrases,,,,,,,,pending
+exactly,exactly,adverb,A2,cat-common-phrases,,,,,,,,pending
+nearly,nearly,adverb,A2,cat-common-phrases,,,,,,,,pending
+quite,quite,adverb,A2,cat-common-phrases,,,,,,,,pending
+rather,rather,adverb,A2,cat-common-phrases,,,,,,,,pending
+recently,recently,adverb,A2,cat-common-phrases,,,,,,,,pending
+immediately,immediately,adverb,A2,cat-common-phrases,,,,,,,,pending
+carefully,carefully,adverb,A2,cat-common-phrases,,,,,,,,pending
+easily,easily,adverb,A2,cat-common-phrases,,,,,,,,pending
+clearly,clearly,adverb,A2,cat-common-phrases,,,,,,,,pending
+hardly,hardly,adverb,A2,cat-common-phrases,,,,,,,,pending
+simply,simply,adverb,A2,cat-common-phrases,,,,,,,,pending
+anywhere,anywhere,adverb,A2,cat-common-phrases,,,,,,,,pending
+everywhere,everywhere,adverb,A2,cat-common-phrases,,,,,,,,pending
+somewhere,somewhere,adverb,A2,cat-common-phrases,,,,,,,,pending
+nowhere,nowhere,adverb,A2,cat-common-phrases,,,,,,,,pending
+abroad,abroad,adverb,A2,cat-common-phrases,,,,,,,,pending
+ahead,ahead,adverb,A2,cat-common-phrases,,,,,,,,pending
+anyway,anyway,adverb,A2,cat-common-phrases,,,,,,,,pending
+else,else,adverb,A2,cat-common-phrases,,,,,,,,pending
+enough,enough,adverb,A2,cat-common-phrases,,,,,,,,pending
+even,even,adverb,A2,cat-common-phrases,,,,,,,,pending
+ever,ever,adverb,A2,cat-common-phrases,,,,,,,,pending
+instead,instead,adverb,A2,cat-common-phrases,,,,,,,,pending
+once,once,adverb,A2,cat-common-phrases,,,,,,,,pending
+twice,twice,adverb,A2,cat-common-phrases,,,,,,,,pending
+otherwise,otherwise,adverb,A2,cat-common-phrases,,,,,,,,pending
+perhaps,perhaps,adverb,A2,cat-common-phrases,,,,,,,,pending
+unfortunately,unfortunately,adverb,A2,cat-common-phrases,,,,,,,,pending
+luckily,luckily,adverb,A2,cat-common-phrases,,,,,,,,pending
+yet,yet,adverb,A2,cat-common-phrases,,,,,,,,pending
+lately,lately,adverb,A2,cat-common-phrases,,,,,,,,pending
+mostly,mostly,adverb,A2,cat-common-phrases,,,,,,,,pending
+although,although,conjunction,A2,cat-common-phrases,,,,,,,,pending
+while,while,conjunction,A2,cat-common-phrases,,,,,,,,pending
+unless,unless,conjunction,A2,cat-common-phrases,,,,,,,,pending
+until,until,conjunction,A2,cat-common-phrases,,,,,,,,pending
+since,since,conjunction,A2,cat-common-phrases,,,,,,,,pending
+whether,whether,conjunction,A2,cat-common-phrases,,,,,,,,pending
+as,as,conjunction,A2,cat-common-phrases,,,,,,,,pending
+either,either,conjunction,A2,cat-common-phrases,,,,,,,,pending
+neither,neither,conjunction,A2,cat-common-phrases,,,,,,,,pending
+nor,nor,conjunction,A2,cat-common-phrases,,,,,,,,pending
+however,however,conjunction,A2,cat-common-phrases,,,,,,,,pending
+though,though,conjunction,A2,cat-common-phrases,,,,,,,,pending
+above,above,preposition,A2,cat-common-phrases,,,,,,,,pending
+below,below,preposition,A2,cat-common-phrases,,,,,,,,pending
+across,across,preposition,A2,cat-common-phrases,,,,,,,,pending
+along,along,preposition,A2,cat-common-phrases,,,,,,,,pending
+among,among,preposition,A2,cat-common-phrases,,,,,,,,pending
+around,around,preposition,A2,cat-common-phrases,,,,,,,,pending
+against,against,preposition,A2,cat-common-phrases,,,,,,,,pending
+beside,beside,preposition,A2,cat-common-phrases,,,,,,,,pending
+beyond,beyond,preposition,A2,cat-common-phrases,,,,,,,,pending
+except,except,preposition,A2,cat-common-phrases,,,,,,,,pending
+opposite,opposite,preposition,A2,cat-common-phrases,,,,,,,,pending
+towards,towards,preposition,A2,cat-common-phrases,,,,,,,,pending
+within,within,preposition,A2,cat-common-phrases,,,,,,,,pending
+per,per,preposition,A2,cat-common-phrases,,,,,,,,pending
+like-preposition,like,preposition,A2,cat-common-phrases,,,,,,,,pending
+past-preposition,past,preposition,A2,cat-common-phrases,,,,,,,,pending
+since-preposition,since,preposition,A2,cat-common-phrases,,,,,,,,pending
+until-preposition,until,preposition,A2,cat-common-phrases,,,,,,,,pending
+able,able,adjective,A2,cat-common-phrases,,,,,,,,pending
+possible,possible,adjective,A2,cat-common-phrases,,,,,,,,pending
+impossible,impossible,adjective,A2,cat-common-phrases,,,,,,,,pending
+necessary,necessary,adjective,A2,cat-common-phrases,,,,,,,,pending
+important,important,adjective,A2,cat-common-phrases,,,,,,,,pending
+different,different,adjective,A2,cat-common-phrases,,,,,,,,pending
+similar,similar,adjective,A2,cat-common-phrases,,,,,,,,pending
+same,same,adjective,A2,cat-common-phrases,,,,,,,,pending
+special,special,adjective,A2,cat-common-phrases,,,,,,,,pending
+normal,normal,adjective,A2,cat-common-phrases,,,,,,,,pending
+usual,usual,adjective,A2,cat-common-phrases,,,,,,,,pending
+strange,strange,adjective,A2,cat-common-phrases,,,,,,,,pending
+simple,simple,adjective,A2,cat-common-phrases,,,,,,,,pending
+easy,easy,adjective,A2,cat-common-phrases,,,,,,,,pending
+difficult,difficult,adjective,A2,cat-common-phrases,,,,,,,,pending
+clear,clear,adjective,A2,cat-common-phrases,,,,,,,,pending
+true,true,adjective,A2,cat-common-phrases,,,,,,,,pending
+false,false,adjective,A2,cat-common-phrases,,,,,,,,pending
+real,real,adjective,A2,cat-common-phrases,,,,,,,,pending
+correct,correct,adjective,A2,cat-common-phrases,,,,,,,,pending
+wrong,wrong,adjective,A2,cat-common-phrases,,,,,,,,pending
+right,right,adjective,A2,cat-common-phrases,,,,,,,,pending
+ready,ready,adjective,A2,cat-common-phrases,,,,,,,,pending
+sure,sure,adjective,A2,cat-common-phrases,,,,,,,,pending
+certain,certain,adjective,A2,cat-common-phrases,,,,,,,,pending
+safe,safe,adjective,A2,cat-common-phrases,,,,,,,,pending
+dangerous,dangerous,adjective,A2,cat-common-phrases,,,,,,,,pending
+useful,useful,adjective,A2,cat-common-phrases,,,,,,,,pending
+useless,useless,adjective,A2,cat-common-phrases,,,,,,,,pending
+available,available,adjective,A2,cat-common-phrases,,,,,,,,pending
+enough-adjective,enough,adjective,A2,cat-common-phrases,,,,,,,,pending
+whole,whole,adjective,A2,cat-common-phrases,,,,,,,,pending
+main,main,adjective,A2,cat-common-phrases,,,,,,,,pending
+own-adjective,own,adjective,A2,cat-common-phrases,,,,,,,,pending
+final,final,adjective,A2,cat-common-phrases,,,,,,,,pending
+general,general,adjective,A2,cat-common-phrases,,,,,,,,pending
+public,public,adjective,A2,cat-common-phrases,,,,,,,,pending
+private,private,adjective,A2,cat-common-phrases,,,,,,,,pending
+local,local,adjective,A2,cat-common-phrases,,,,,,,,pending
+international,international,adjective,A2,cat-common-phrases,,,,,,,,pending
+national,national,adjective,A2,cat-common-phrases,,,,,,,,pending
+popular,popular,adjective,A2,cat-common-phrases,,,,,,,,pending
+perfect,perfect,adjective,A2,cat-common-phrases,,,,,,,,pending
+terrible,terrible,adjective,A2,cat-common-phrases,,,,,,,,pending
+awful,awful,adjective,A2,cat-common-phrases,,,,,,,,pending
+excellent,excellent,adjective,A2,cat-common-phrases,,,,,,,,pending
+amazing,amazing,adjective,A2,cat-common-phrases,,,,,,,,pending
+wonderful,wonderful,adjective,A2,cat-common-phrases,,,,,,,,pending
+fantastic,fantastic,adjective,A2,cat-common-phrases,,,,,,,,pending
+great,great,adjective,A2,cat-common-phrases,,,,,,,,pending
+bad,bad,adjective,A2,cat-common-phrases,,,,,,,,pending
+worse,worse,adjective,A2,cat-common-phrases,,,,,,,,pending
+worst,worst,adjective,A2,cat-common-phrases,,,,,,,,pending
+better,better,adjective,A2,cat-common-phrases,,,,,,,,pending
+best,best,adjective,A2,cat-common-phrases,,,,,,,,pending
+decade,decade,noun,A2,cat-numbers-time,,,,,,,,pending
+period,period,noun,A2,cat-numbers-time,,,,,,,,pending
+schedule,schedule,noun,A2,cat-numbers-time,,,,,,,,pending
+timetable,timetable,noun,A2,cat-numbers-time,,,,,,,,pending
+deadline,deadline,noun,A2,cat-numbers-time,,,,,,,,pending
+appointment,appointment,noun,A2,cat-numbers-time,,,,,,,,pending
+delay,delay,noun,A2,cat-numbers-time,,,,,,,,pending
+anniversary,anniversary,noun,A2,cat-numbers-time,,,,,,,,pending
+daily-routine,daily routine,noun,A2,cat-numbers-time,,,,,,,,pending
+weekday,weekday,noun,A2,cat-numbers-time,,,,,,,,pending
+sunset,sunset,noun,A2,cat-numbers-time,,,,,,,,pending
+sunrise,sunrise,noun,A2,cat-numbers-time,,,,,,,,pending
+lunchtime,lunchtime,noun,A2,cat-numbers-time,,,,,,,,pending
+half-an-hour,half an hour,noun,A2,cat-numbers-time,,,,,,,,pending
+fortnight,fortnight,noun,A2,cat-numbers-time,,,,,,,,pending
+twentieth,twentieth,noun,A2,cat-numbers-time,,,,,,,,pending
+hundredth,hundredth,noun,A2,cat-numbers-time,,,,,,,,pending
+daily,daily,adjective,A2,cat-numbers-time,,,,,,,,pending
+weekly,weekly,adjective,A2,cat-numbers-time,,,,,,,,pending
+monthly,monthly,adjective,A2,cat-numbers-time,,,,,,,,pending
+yearly,yearly,adjective,A2,cat-numbers-time,,,,,,,,pending
+annual,annual,adjective,A2,cat-numbers-time,,,,,,,,pending
+recent,recent,adjective,A2,cat-numbers-time,,,,,,,,pending
+ancient,ancient,adjective,A2,cat-numbers-time,,,,,,,,pending
+current,current,adjective,A2,cat-numbers-time,,,,,,,,pending
+previous,previous,adjective,A2,cat-numbers-time,,,,,,,,pending
+following,following,adjective,A2,cat-numbers-time,,,,,,,,pending
+early-adjective,early,adjective,A2,cat-numbers-time,,,,,,,,pending
+punctual,punctual,adjective,A2,cat-numbers-time,,,,,,,,pending
+couple,couple,noun,A2,cat-family-people,,,,,,,,pending
+marriage,marriage,noun,A2,cat-family-people,,,,,,,,pending
+wedding,wedding,noun,A2,cat-family-people,,,,,,,,pending
+divorce,divorce,noun,A2,cat-family-people,,,,,,,,pending
+father-in-law,father-in-law,noun,A2,cat-family-people,,,,,,,,pending
+mother-in-law,mother-in-law,noun,A2,cat-family-people,,,,,,,,pending
+stepmother,stepmother,noun,A2,cat-family-people,,,,,,,,pending
+stepfather,stepfather,noun,A2,cat-family-people,,,,,,,,pending
+ancestor,ancestor,noun,A2,cat-family-people,,,,,,,,pending
+generation,generation,noun,A2,cat-family-people,,,,,,,,pending
+childhood,childhood,noun,A2,cat-family-people,,,,,,,,pending
+youth,youth,noun,A2,cat-family-people,,,,,,,,pending
+elderly,elderly,noun,A2,cat-family-people,,,,,,,,pending
+colleague,colleague,noun,A2,cat-family-people,,,,,,,,pending
+boss,boss,noun,A2,cat-family-people,,,,,,,,pending
+stranger,stranger,noun,A2,cat-family-people,,,,,,,,pending
+crowd,crowd,noun,A2,cat-family-people,,,,,,,,pending
+population,population,noun,A2,cat-family-people,,,,,,,,pending
+citizen,citizen,noun,A2,cat-family-people,,,,,,,,pending
+member,member,noun,A2,cat-family-people,,,,,,,,pending
+owner,owner,noun,A2,cat-family-people,,,,,,,,pending
+hero,hero,noun,A2,cat-family-people,,,,,,,,pending
+enemy,enemy,noun,A2,cat-family-people,,,,,,,,pending
+friendship,friendship,noun,A2,cat-family-people,,,,,,,,pending
+relationship,relationship,noun,A2,cat-family-people,,,,,,,,pending
+personality,personality,noun,A2,cat-family-people,,,,,,,,pending
+character,character,noun,A2,cat-family-people,,,,,,,,pending
+behavior,behavior,noun,A2,cat-family-people,,,,,,,,pending
+appearance,appearance,noun,A2,cat-family-people,,,,,,,,pending
+beard,beard,noun,A2,cat-family-people,,,,,,,,pending
+moustache,moustache,noun,A2,cat-family-people,,,,,,,,pending
+hair,hair,noun,A2,cat-family-people,,,,,,,,pending
+face,face,noun,A2,cat-family-people,,,,,,,,pending
+eye,eye,noun,A2,cat-family-people,,,,,,,,pending
+ear,ear,noun,A2,cat-family-people,,,,,,,,pending
+nose,nose,noun,A2,cat-family-people,,,,,,,,pending
+mouth,mouth,noun,A2,cat-family-people,,,,,,,,pending
+tooth,tooth,noun,A2,cat-family-people,,,,,,,,pending
+neck,neck,noun,A2,cat-family-people,,,,,,,,pending
+shoulder,shoulder,noun,A2,cat-family-people,,,,,,,,pending
+arm,arm,noun,A2,cat-family-people,,,,,,,,pending
+hand,hand,noun,A2,cat-family-people,,,,,,,,pending
+finger,finger,noun,A2,cat-family-people,,,,,,,,pending
+leg,leg,noun,A2,cat-family-people,,,,,,,,pending
+knee,knee,noun,A2,cat-family-people,,,,,,,,pending
+foot,foot,noun,A2,cat-family-people,,,,,,,,pending
+back-noun,back,noun,A2,cat-family-people,,,,,,,,pending
+skin,skin,noun,A2,cat-family-people,,,,,,,,pending
+body,body,noun,A2,cat-family-people,,,,,,,,pending
+heart,heart,noun,A2,cat-family-people,,,,,,,,pending
+honest,honest,adjective,A2,cat-family-people,,,,,,,,pending
+generous,generous,adjective,A2,cat-family-people,,,,,,,,pending
+patient,patient,adjective,A2,cat-family-people,,,,,,,,pending
+impatient,impatient,adjective,A2,cat-family-people,,,,,,,,pending
+careful,careful,adjective,A2,cat-family-people,,,,,,,,pending
+careless,careless,adjective,A2,cat-family-people,,,,,,,,pending
+confident,confident,adjective,A2,cat-family-people,,,,,,,,pending
+independent,independent,adjective,A2,cat-family-people,,,,,,,,pending
+serious,serious,adjective,A2,cat-family-people,,,,,,,,pending
+sensitive,sensitive,adjective,A2,cat-family-people,,,,,,,,pending
+selfish,selfish,adjective,A2,cat-family-people,,,,,,,,pending
+brave,brave,adjective,A2,cat-family-people,,,,,,,,pending
+cruel,cruel,adjective,A2,cat-family-people,,,,,,,,pending
+gentle,gentle,adjective,A2,cat-family-people,,,,,,,,pending
+hard-working,hard-working,adjective,A2,cat-family-people,,,,,,,,pending
+reliable,reliable,adjective,A2,cat-family-people,,,,,,,,pending
+ambitious,ambitious,adjective,A2,cat-family-people,,,,,,,,pending
+cheerful,cheerful,adjective,A2,cat-family-people,,,,,,,,pending
+creative,creative,adjective,A2,cat-family-people,,,,,,,,pending
+sociable,sociable,adjective,A2,cat-family-people,,,,,,,,pending
+attractive,attractive,adjective,A2,cat-family-people,,,,,,,,pending
+elegant,elegant,adjective,A2,cat-family-people,,,,,,,,pending
+slim,slim,adjective,A2,cat-family-people,,,,,,,,pending
+overweight,overweight,adjective,A2,cat-family-people,,,,,,,,pending
+bald,bald,adjective,A2,cat-family-people,,,,,,,,pending
+middle-aged,middle-aged,adjective,A2,cat-family-people,,,,,,,,pending
+elderly-adjective,elderly,adjective,A2,cat-family-people,,,,,,,,pending
+divorced,divorced,adjective,A2,cat-family-people,,,,,,,,pending
+engaged,engaged,adjective,A2,cat-family-people,,,,,,,,pending
+pregnant,pregnant,adjective,A2,cat-family-people,,,,,,,,pending
+related,related,adjective,A2,cat-family-people,,,,,,,,pending
+marry,marry,verb,A2,cat-family-people,,,,,,,,pending
+get-married,get married,verb,A2,cat-family-people,,,,,,,,pending
+divorce-verb,divorce,verb,A2,cat-family-people,,,,,,,,pending
+look-like,look like,verb,A2,cat-family-people,,,,,,,,pending
+take-after,take after,verb,A2,cat-family-people,,,,,,,,pending
+get-along,get along,verb,A2,cat-family-people,,,,,,,,pending
+introduce,introduce,verb,A2,cat-family-people,,,,,,,,pending
+raise,raise,verb,A2,cat-family-people,,,,,,,,pending
+bring-up,bring up,verb,A2,cat-family-people,,,,,,,,pending
+respect,respect,verb,A2,cat-family-people,,,,,,,,pending
+argue,argue,verb,A2,cat-family-people,,,,,,,,pending
+hug,hug,verb,A2,cat-family-people,,,,,,,,pending
+furniture,furniture,noun,A2,cat-home-objects,,,,,,,,pending
+armchair,armchair,noun,A2,cat-home-objects,,,,,,,,pending
+wardrobe,wardrobe,noun,A2,cat-home-objects,,,,,,,,pending
+bookcase,bookcase,noun,A2,cat-home-objects,,,,,,,,pending
+heater,heater,noun,A2,cat-home-objects,,,,,,,,pending
+air-conditioner,air conditioner,noun,A2,cat-home-objects,,,,,,,,pending
+washing-machine,washing machine,noun,A2,cat-home-objects,,,,,,,,pending
+dishwasher,dishwasher,noun,A2,cat-home-objects,,,,,,,,pending
+microwave,microwave,noun,A2,cat-home-objects,,,,,,,,pending
+vacuum-cleaner,vacuum cleaner,noun,A2,cat-home-objects,,,,,,,,pending
+iron,iron,noun,A2,cat-home-objects,,,,,,,,pending
+tap,tap,noun,A2,cat-home-objects,,,,,,,,pending
+plug,plug,noun,A2,cat-home-objects,,,,,,,,pending
+socket,socket,noun,A2,cat-home-objects,,,,,,,,pending
+switch,switch,noun,A2,cat-home-objects,,,,,,,,pending
+lock,lock,noun,A2,cat-home-objects,,,,,,,,pending
+alarm,alarm,noun,A2,cat-home-objects,,,,,,,,pending
+balcony,balcony,noun,A2,cat-home-objects,,,,,,,,pending
+basement,basement,noun,A2,cat-home-objects,,,,,,,,pending
+hall,hall,noun,A2,cat-home-objects,,,,,,,,pending
+corridor,corridor,noun,A2,cat-home-objects,,,,,,,,pending
+yard,yard,noun,A2,cat-home-objects,,,,,,,,pending
+neighborhood,neighborhood,noun,A2,cat-home-objects,,,,,,,,pending
+rent-noun,rent,noun,A2,cat-home-objects,,,,,,,,pending
+landlord,landlord,noun,A2,cat-home-objects,,,,,,,,pending
+tenant,tenant,noun,A2,cat-home-objects,,,,,,,,pending
+housework,housework,noun,A2,cat-home-objects,,,,,,,,pending
+rubbish,rubbish,noun,A2,cat-home-objects,,,,,,,,pending
+trash,trash,noun,A2,cat-home-objects,,,,,,,,pending
+bin,bin,noun,A2,cat-home-objects,,,,,,,,pending
+tool,tool,noun,A2,cat-home-objects,,,,,,,,pending
+hammer,hammer,noun,A2,cat-home-objects,,,,,,,,pending
+scissors,scissors,noun,A2,cat-home-objects,,,,,,,,pending
+bucket,bucket,noun,A2,cat-home-objects,,,,,,,,pending
+brush,brush,noun,A2,cat-home-objects,,,,,,,,pending
+needle,needle,noun,A2,cat-home-objects,,,,,,,,pending
+thread,thread,noun,A2,cat-home-objects,,,,,,,,pending
+bulb,bulb,noun,A2,cat-home-objects,,,,,,,,pending
+move-in,move in,verb,A2,cat-home-objects,,,,,,,,pending
+move-out,move out,verb,A2,cat-home-objects,,,,,,,,pending
+decorate,decorate,verb,A2,cat-home-objects,,,,,,,,pending
+tidy-up,tidy up,verb,A2,cat-home-objects,,,,,,,,pending
+clean-up,clean up,verb,A2,cat-home-objects,,,,,,,,pending
+vacuum,vacuum,verb,A2,cat-home-objects,,,,,,,,pending
+iron-verb,iron,verb,A2,cat-home-objects,,,,,,,,pending
+wash-up,wash up,verb,A2,cat-home-objects,,,,,,,,pending
+lock-verb,lock,verb,A2,cat-home-objects,,,,,,,,pending
+unlock,unlock,verb,A2,cat-home-objects,,,,,,,,pending
+plug-in,plug in,verb,A2,cat-home-objects,,,,,,,,pending
+switch-on,switch on,verb,A2,cat-home-objects,,,,,,,,pending
+switch-off,switch off,verb,A2,cat-home-objects,,,,,,,,pending
+hang,hang,verb,A2,cat-home-objects,,,,,,,,pending
+tidy-adjective,tidy,adjective,A2,cat-home-objects,,,,,,,,pending
+messy,messy,adjective,A2,cat-home-objects,,,,,,,,pending
+spacious,spacious,adjective,A2,cat-home-objects,,,,,,,,pending
+cozy,cozy,adjective,A2,cat-home-objects,,,,,,,,pending
+furnished,furnished,adjective,A2,cat-home-objects,,,,,,,,pending
+shared,shared,adjective,A2,cat-home-objects,,,,,,,,pending
+broken,broken,adjective,A2,cat-home-objects,,,,,,,,pending
+plastic,plastic,adjective,A2,cat-home-objects,,,,,,,,pending
+wooden,wooden,adjective,A2,cat-home-objects,,,,,,,,pending
+metal,metal,adjective,A2,cat-home-objects,,,,,,,,pending
+glass-adjective,glass,adjective,A2,cat-home-objects,,,,,,,,pending
+electric,electric,adjective,A2,cat-home-objects,,,,,,,,pending
+ingredient,ingredient,noun,A2,cat-food-drink,,,,,,,,pending
+recipe,recipe,noun,A2,cat-food-drink,,,,,,,,pending
+portion,portion,noun,A2,cat-food-drink,,,,,,,,pending
+slice,slice,noun,A2,cat-food-drink,,,,,,,,pending
+piece,piece,noun,A2,cat-food-drink,,,,,,,,pending
+kilo,kilo,noun,A2,cat-food-drink,,,,,,,,pending
+gram,gram,noun,A2,cat-food-drink,,,,,,,,pending
+liter,liter,noun,A2,cat-food-drink,,,,,,,,pending
+cereal,cereal,noun,A2,cat-food-drink,,,,,,,,pending
+grain,grain,noun,A2,cat-food-drink,,,,,,,,pending
+nut,nut,noun,A2,cat-food-drink,,,,,,,,pending
+seed,seed,noun,A2,cat-food-drink,,,,,,,,pending
+spice,spice,noun,A2,cat-food-drink,,,,,,,,pending
+herb,herb,noun,A2,cat-food-drink,,,,,,,,pending
+vinegar,vinegar,noun,A2,cat-food-drink,,,,,,,,pending
+mustard,mustard,noun,A2,cat-food-drink,,,,,,,,pending
+ketchup,ketchup,noun,A2,cat-food-drink,,,,,,,,pending
+mayonnaise,mayonnaise,noun,A2,cat-food-drink,,,,,,,,pending
+crisps,crisps,noun,A2,cat-food-drink,,,,,,,,pending
+chips,chips,noun,A2,cat-food-drink,,,,,,,,pending
+fries,fries,noun,A2,cat-food-drink,,,,,,,,pending
+burger,burger,noun,A2,cat-food-drink,,,,,,,,pending
+kebab,kebab,noun,A2,cat-food-drink,,,,,,,,pending
+rice-pudding,rice pudding,noun,A2,cat-food-drink,,,,,,,,pending
+pie,pie,noun,A2,cat-food-drink,,,,,,,,pending
+toast,toast,noun,A2,cat-food-drink,,,,,,,,pending
+omelette,omelette,noun,A2,cat-food-drink,,,,,,,,pending
+seafood,seafood,noun,A2,cat-food-drink,,,,,,,,pending
+shrimp,shrimp,noun,A2,cat-food-drink,,,,,,,,pending
+tuna,tuna,noun,A2,cat-food-drink,,,,,,,,pending
+salmon,salmon,noun,A2,cat-food-drink,,,,,,,,pending
+diet,diet,noun,A2,cat-food-drink,,,,,,,,pending
+vitamin,vitamin,noun,A2,cat-food-drink,,,,,,,,pending
+protein,protein,noun,A2,cat-food-drink,,,,,,,,pending
+calorie,calorie,noun,A2,cat-food-drink,,,,,,,,pending
+appetite,appetite,noun,A2,cat-food-drink,,,,,,,,pending
+flavor,flavor,noun,A2,cat-food-drink,,,,,,,,pending
+taste-noun,taste,noun,A2,cat-food-drink,,,,,,,,pending
+smell-noun,smell,noun,A2,cat-food-drink,,,,,,,,pending
+packet,packet,noun,A2,cat-food-drink,,,,,,,,pending
+jar,jar,noun,A2,cat-food-drink,,,,,,,,pending
+tin,tin,noun,A2,cat-food-drink,,,,,,,,pending
+carton,carton,noun,A2,cat-food-drink,,,,,,,,pending
+mug,mug,noun,A2,cat-food-drink,,,,,,,,pending
+tray,tray,noun,A2,cat-food-drink,,,,,,,,pending
+cooker,cooker,noun,A2,cat-food-drink,,,,,,,,pending
+frying-pan,frying pan,noun,A2,cat-food-drink,,,,,,,,pending
+roast,roast,verb,A2,cat-food-drink,,,,,,,,pending
+grill,grill,verb,A2,cat-food-drink,,,,,,,,pending
+peel,peel,verb,A2,cat-food-drink,,,,,,,,pending
+chop,chop,verb,A2,cat-food-drink,,,,,,,,pending
+slice-verb,slice,verb,A2,cat-food-drink,,,,,,,,pending
+stir,stir,verb,A2,cat-food-drink,,,,,,,,pending
+heat,heat,verb,A2,cat-food-drink,,,,,,,,pending
+melt,melt,verb,A2,cat-food-drink,,,,,,,,pending
+freeze,freeze,verb,A2,cat-food-drink,,,,,,,,pending
+swallow,swallow,verb,A2,cat-food-drink,,,,,,,,pending
+chew,chew,verb,A2,cat-food-drink,,,,,,,,pending
+bite,bite,verb,A2,cat-food-drink,,,,,,,,pending
+feed,feed,verb,A2,cat-food-drink,,,,,,,,pending
+digest,digest,verb,A2,cat-food-drink,,,,,,,,pending
+disgusting,disgusting,adjective,A2,cat-food-drink,,,,,,,,pending
+crispy,crispy,adjective,A2,cat-food-drink,,,,,,,,pending
+juicy,juicy,adjective,A2,cat-food-drink,,,,,,,,pending
+frozen,frozen,adjective,A2,cat-food-drink,,,,,,,,pending
+fried,fried,adjective,A2,cat-food-drink,,,,,,,,pending
+boiled,boiled,adjective,A2,cat-food-drink,,,,,,,,pending
+grilled,grilled,adjective,A2,cat-food-drink,,,,,,,,pending
+roasted,roasted,adjective,A2,cat-food-drink,,,,,,,,pending
+vegetarian,vegetarian,adjective,A2,cat-food-drink,,,,,,,,pending
+vegan,vegan,adjective,A2,cat-food-drink,,,,,,,,pending
+homemade,homemade,adjective,A2,cat-food-drink,,,,,,,,pending
+organic,organic,adjective,A2,cat-food-drink,,,,,,,,pending
+rich,rich,adjective,A2,cat-food-drink,,,,,,,,pending
+service,service,noun,A2,cat-restaurant-cafe,,,,,,,,pending
+booking,booking,noun,A2,cat-restaurant-cafe,,,,,,,,pending
+dish,dish,noun,A2,cat-restaurant-cafe,,,,,,,,pending
+course,course,noun,A2,cat-restaurant-cafe,,,,,,,,pending
+side-dish,side dish,noun,A2,cat-restaurant-cafe,,,,,,,,pending
+specialty,specialty,noun,A2,cat-restaurant-cafe,,,,,,,,pending
+buffet,buffet,noun,A2,cat-restaurant-cafe,,,,,,,,pending
+takeaway,takeaway,noun,A2,cat-restaurant-cafe,,,,,,,,pending
+delivery,delivery,noun,A2,cat-restaurant-cafe,,,,,,,,pending
+self-service,self-service,noun,A2,cat-restaurant-cafe,,,,,,,,pending
+counter,counter,noun,A2,cat-restaurant-cafe,,,,,,,,pending
+queue,queue,noun,A2,cat-restaurant-cafe,,,,,,,,pending
+staff,staff,noun,A2,cat-restaurant-cafe,,,,,,,,pending
+manager,manager,noun,A2,cat-restaurant-cafe,,,,,,,,pending
+cook-noun,cook,noun,A2,cat-restaurant-cafe,,,,,,,,pending
+bartender,bartender,noun,A2,cat-restaurant-cafe,,,,,,,,pending
+terrace,terrace,noun,A2,cat-restaurant-cafe,,,,,,,,pending
+cafeteria,cafeteria,noun,A2,cat-restaurant-cafe,,,,,,,,pending
+canteen,canteen,noun,A2,cat-restaurant-cafe,,,,,,,,pending
+snack-bar,snack bar,noun,A2,cat-restaurant-cafe,,,,,,,,pending
+fast-food,fast food,noun,A2,cat-restaurant-cafe,,,,,,,,pending
+reserve,reserve,verb,A2,cat-restaurant-cafe,,,,,,,,pending
+split,split,verb,A2,cat-restaurant-cafe,,,,,,,,pending
+tip-verb,tip,verb,A2,cat-restaurant-cafe,,,,,,,,pending
+are-you-ready-to-order,are you ready to order,phrase,A2,cat-restaurant-cafe,,,,,,,,pending
+could-i-have,could I have,phrase,A2,cat-restaurant-cafe,,,,,,,,pending
+keep-the-change,keep the change,phrase,A2,cat-restaurant-cafe,,,,,,,,pending
+im-allergic-to,I'm allergic to,phrase,A2,cat-restaurant-cafe,,,,,,,,pending
+what-do-you-recommend,what do you recommend,phrase,A2,cat-restaurant-cafe,,,,,,,,pending
+separate-bills-please,separate bills please,phrase,A2,cat-restaurant-cafe,,,,,,,,pending
+can-i-pay-by-card,can I pay by card,phrase,A2,cat-restaurant-cafe,,,,,,,,pending
+is-this-seat-free,is this seat free,phrase,A2,cat-restaurant-cafe,,,,,,,,pending
+shopping-center,shopping center,noun,A2,cat-shopping,,,,,,,,pending
+department-store,department store,noun,A2,cat-shopping,,,,,,,,pending
+boutique,boutique,noun,A2,cat-shopping,,,,,,,,pending
+bookshop,bookshop,noun,A2,cat-shopping,,,,,,,,pending
+butcher,butcher,noun,A2,cat-shopping,,,,,,,,pending
+baker,baker,noun,A2,cat-shopping,,,,,,,,pending
+chemist,chemist,noun,A2,cat-shopping,,,,,,,,pending
+greengrocer,greengrocer,noun,A2,cat-shopping,,,,,,,,pending
+florist,florist,noun,A2,cat-shopping,,,,,,,,pending
+kiosk,kiosk,noun,A2,cat-shopping,,,,,,,,pending
+stall,stall,noun,A2,cat-shopping,,,,,,,,pending
+brand,brand,noun,A2,cat-shopping,,,,,,,,pending
+product,product,noun,A2,cat-shopping,,,,,,,,pending
+item,item,noun,A2,cat-shopping,,,,,,,,pending
+quality,quality,noun,A2,cat-shopping,,,,,,,,pending
+quantity,quantity,noun,A2,cat-shopping,,,,,,,,pending
+total,total,noun,A2,cat-shopping,,,,,,,,pending
+offer-noun,offer,noun,A2,cat-shopping,,,,,,,,pending
+bargain,bargain,noun,A2,cat-shopping,,,,,,,,pending
+refund,refund,noun,A2,cat-shopping,,,,,,,,pending
+guarantee,guarantee,noun,A2,cat-shopping,,,,,,,,pending
+label,label,noun,A2,cat-shopping,,,,,,,,pending
+price-tag,price tag,noun,A2,cat-shopping,,,,,,,,pending
+fitting-room,fitting room,noun,A2,cat-shopping,,,,,,,,pending
+trolley,trolley,noun,A2,cat-shopping,,,,,,,,pending
+checkout,checkout,noun,A2,cat-shopping,,,,,,,,pending
+order-noun,order,noun,A2,cat-shopping,,,,,,,,pending
+online-shopping,online shopping,noun,A2,cat-shopping,,,,,,,,pending
+credit-card,credit card,noun,A2,cat-shopping,,,,,,,,pending
+debit-card,debit card,noun,A2,cat-shopping,,,,,,,,pending
+bank-account,bank account,noun,A2,cat-shopping,,,,,,,,pending
+atm,ATM,noun,A2,cat-shopping,,,,,,,,pending
+pin,PIN,noun,A2,cat-shopping,,,,,,,,pending
+afford,afford,verb,A2,cat-shopping,,,,,,,,pending
+bargain-verb,bargain,verb,A2,cat-shopping,,,,,,,,pending
+exchange,exchange,verb,A2,cat-shopping,,,,,,,,pending
+deliver,deliver,verb,A2,cat-shopping,,,,,,,,pending
+refund-verb,refund,verb,A2,cat-shopping,,,,,,,,pending
+waste,waste,verb,A2,cat-shopping,,,,,,,,pending
+owe,owe,verb,A2,cat-shopping,,,,,,,,pending
+charge,charge,verb,A2,cat-shopping,,,,,,,,pending
+sold-out,sold out,adjective,A2,cat-shopping,,,,,,,,pending
+reasonable,reasonable,adjective,A2,cat-shopping,,,,,,,,pending
+valuable,valuable,adjective,A2,cat-shopping,,,,,,,,pending
+worth,worth,adjective,A2,cat-shopping,,,,,,,,pending
+fashionable,fashionable,adjective,A2,cat-shopping,,,,,,,,pending
+trendy,trendy,adjective,A2,cat-shopping,,,,,,,,pending
+second-hand-adjective,second-hand,adjective,A2,cat-shopping,,,,,,,,pending
+branded,branded,adjective,A2,cat-shopping,,,,,,,,pending
+plain,plain,adjective,A2,cat-shopping,,,,,,,,pending
+striped,striped,adjective,A2,cat-shopping,,,,,,,,pending
+patterned,patterned,adjective,A2,cat-shopping,,,,,,,,pending
+tight,tight,adjective,A2,cat-shopping,,,,,,,,pending
+loose,loose,adjective,A2,cat-shopping,,,,,,,,pending
+fashion,fashion,noun,A2,cat-clothes,,,,,,,,pending
+style,style,noun,A2,cat-clothes,,,,,,,,pending
+outfit,outfit,noun,A2,cat-clothes,,,,,,,,pending
+raincoat,raincoat,noun,A2,cat-clothes,,,,,,,,pending
+swimsuit,swimsuit,noun,A2,cat-clothes,,,,,,,,pending
+underwear,underwear,noun,A2,cat-clothes,,,,,,,,pending
+vest,vest,noun,A2,cat-clothes,,,,,,,,pending
+tracksuit,tracksuit,noun,A2,cat-clothes,,,,,,,,pending
+slippers,slippers,noun,A2,cat-clothes,,,,,,,,pending
+sandals,sandals,noun,A2,cat-clothes,,,,,,,,pending
+heels,heels,noun,A2,cat-clothes,,,,,,,,pending
+handbag,handbag,noun,A2,cat-clothes,,,,,,,,pending
+purse,purse,noun,A2,cat-clothes,,,,,,,,pending
+sunglasses,sunglasses,noun,A2,cat-clothes,,,,,,,,pending
+bracelet,bracelet,noun,A2,cat-clothes,,,,,,,,pending
+jewellery,jewellery,noun,A2,cat-clothes,,,,,,,,pending
+cotton,cotton,noun,A2,cat-clothes,,,,,,,,pending
+wool,wool,noun,A2,cat-clothes,,,,,,,,pending
+silk,silk,noun,A2,cat-clothes,,,,,,,,pending
+leather,leather,noun,A2,cat-clothes,,,,,,,,pending
+collar,collar,noun,A2,cat-clothes,,,,,,,,pending
+sleeve,sleeve,noun,A2,cat-clothes,,,,,,,,pending
+zip,zip,noun,A2,cat-clothes,,,,,,,,pending
+pattern,pattern,noun,A2,cat-clothes,,,,,,,,pending
+suit-verb,suit,verb,A2,cat-clothes,,,,,,,,pending
+match-verb,match,verb,A2,cat-clothes,,,,,,,,pending
+fold,fold,verb,A2,cat-clothes,,,,,,,,pending
+sew,sew,verb,A2,cat-clothes,,,,,,,,pending
+dress-up,dress up,verb,A2,cat-clothes,,,,,,,,pending
+get-dressed,get dressed,verb,A2,cat-clothes,,,,,,,,pending
+zip-up,zip up,verb,A2,cat-clothes,,,,,,,,pending
+casual,casual,adjective,A2,cat-clothes,,,,,,,,pending
+formal,formal,adjective,A2,cat-clothes,,,,,,,,pending
+colorful,colorful,adjective,A2,cat-clothes,,,,,,,,pending
+long-sleeved,long-sleeved,adjective,A2,cat-clothes,,,,,,,,pending
+short-sleeved,short-sleeved,adjective,A2,cat-clothes,,,,,,,,pending
+waterproof,waterproof,adjective,A2,cat-clothes,,,,,,,,pending
+woolen,woolen,adjective,A2,cat-clothes,,,,,,,,pending
+cotton-adjective,cotton,adjective,A2,cat-clothes,,,,,,,,pending
+area,area,noun,A2,cat-city-directions,,,,,,,,pending
+district,district,noun,A2,cat-city-directions,,,,,,,,pending
+suburb,suburb,noun,A2,cat-city-directions,,,,,,,,pending
+downtown,downtown,noun,A2,cat-city-directions,,,,,,,,pending
+sidewalk,sidewalk,noun,A2,cat-city-directions,,,,,,,,pending
+pavement,pavement,noun,A2,cat-city-directions,,,,,,,,pending
+path,path,noun,A2,cat-city-directions,,,,,,,,pending
+lane,lane,noun,A2,cat-city-directions,,,,,,,,pending
+highway,highway,noun,A2,cat-city-directions,,,,,,,,pending
+motorway,motorway,noun,A2,cat-city-directions,,,,,,,,pending
+roundabout,roundabout,noun,A2,cat-city-directions,,,,,,,,pending
+junction,junction,noun,A2,cat-city-directions,,,,,,,,pending
+traffic-jam,traffic jam,noun,A2,cat-city-directions,,,,,,,,pending
+parking,parking,noun,A2,cat-city-directions,,,,,,,,pending
+car-park,car park,noun,A2,cat-city-directions,,,,,,,,pending
+gas-station,gas station,noun,A2,cat-city-directions,,,,,,,,pending
+petrol-station,petrol station,noun,A2,cat-city-directions,,,,,,,,pending
+bus-station,bus station,noun,A2,cat-city-directions,,,,,,,,pending
+town-hall,town hall,noun,A2,cat-city-directions,,,,,,,,pending
+stadium,stadium,noun,A2,cat-city-directions,,,,,,,,pending
+zoo,zoo,noun,A2,cat-city-directions,,,,,,,,pending
+gallery,gallery,noun,A2,cat-city-directions,,,,,,,,pending
+palace,palace,noun,A2,cat-city-directions,,,,,,,,pending
+castle,castle,noun,A2,cat-city-directions,,,,,,,,pending
+monument,monument,noun,A2,cat-city-directions,,,,,,,,pending
+statue,statue,noun,A2,cat-city-directions,,,,,,,,pending
+fountain,fountain,noun,A2,cat-city-directions,,,,,,,,pending
+market-square,market square,noun,A2,cat-city-directions,,,,,,,,pending
+harbor,harbor,noun,A2,cat-city-directions,,,,,,,,pending
+port,port,noun,A2,cat-city-directions,,,,,,,,pending
+coast,coast,noun,A2,cat-city-directions,,,,,,,,pending
+direction,direction,noun,A2,cat-city-directions,,,,,,,,pending
+north,north,noun,A2,cat-city-directions,,,,,,,,pending
+south,south,noun,A2,cat-city-directions,,,,,,,,pending
+east,east,noun,A2,cat-city-directions,,,,,,,,pending
+west,west,noun,A2,cat-city-directions,,,,,,,,pending
+distance,distance,noun,A2,cat-city-directions,,,,,,,,pending
+kilometer,kilometer,noun,A2,cat-city-directions,,,,,,,,pending
+mile,mile,noun,A2,cat-city-directions,,,,,,,,pending
+park-verb,park,verb,A2,cat-city-directions,,,,,,,,pending
+get-lost,get lost,verb,A2,cat-city-directions,,,,,,,,pending
+find-your-way,find your way,verb,A2,cat-city-directions,,,,,,,,pending
+head,head,verb,A2,cat-city-directions,,,,,,,,pending
+show-the-way,show the way,verb,A2,cat-city-directions,,,,,,,,pending
+go-past,go past,verb,A2,cat-city-directions,,,,,,,,pending
+central,central,adjective,A2,cat-city-directions,,,,,,,,pending
+urban,urban,adjective,A2,cat-city-directions,,,,,,,,pending
+rural,rural,adjective,A2,cat-city-directions,,,,,,,,pending
+historic,historic,adjective,A2,cat-city-directions,,,,,,,,pending
+nearby,nearby,adjective,A2,cat-city-directions,,,,,,,,pending
+opposite-adjective,opposite,adjective,A2,cat-city-directions,,,,,,,,pending
+straight,straight,adjective,A2,cat-city-directions,,,,,,,,pending
+polluted,polluted,adjective,A2,cat-city-directions,,,,,,,,pending
+lively,lively,adjective,A2,cat-city-directions,,,,,,,,pending
+peaceful,peaceful,adjective,A2,cat-city-directions,,,,,,,,pending
+transport,transport,noun,A2,cat-transport-travel,,,,,,,,pending
+public-transport,public transport,noun,A2,cat-transport-travel,,,,,,,,pending
+vehicle,vehicle,noun,A2,cat-transport-travel,,,,,,,,pending
+lorry,lorry,noun,A2,cat-transport-travel,,,,,,,,pending
+truck,truck,noun,A2,cat-transport-travel,,,,,,,,pending
+van,van,noun,A2,cat-transport-travel,,,,,,,,pending
+ferry,ferry,noun,A2,cat-transport-travel,,,,,,,,pending
+cruise,cruise,noun,A2,cat-transport-travel,,,,,,,,pending
+flight,flight,noun,A2,cat-transport-travel,,,,,,,,pending
+platform,platform,noun,A2,cat-transport-travel,,,,,,,,pending
+route,route,noun,A2,cat-transport-travel,,,,,,,,pending
+return-ticket,return ticket,noun,A2,cat-transport-travel,,,,,,,,pending
+single-ticket,single ticket,noun,A2,cat-transport-travel,,,,,,,,pending
+fare,fare,noun,A2,cat-transport-travel,,,,,,,,pending
+connection,connection,noun,A2,cat-transport-travel,,,,,,,,pending
+destination,destination,noun,A2,cat-transport-travel,,,,,,,,pending
+departure,departure,noun,A2,cat-transport-travel,,,,,,,,pending
+arrival,arrival,noun,A2,cat-transport-travel,,,,,,,,pending
+abroad-noun,abroad,noun,A2,cat-transport-travel,,,,,,,,pending
+border,border,noun,A2,cat-transport-travel,,,,,,,,pending
+customs,customs,noun,A2,cat-transport-travel,,,,,,,,pending
+visa,visa,noun,A2,cat-transport-travel,,,,,,,,pending
+souvenir,souvenir,noun,A2,cat-transport-travel,,,,,,,,pending
+guidebook,guidebook,noun,A2,cat-transport-travel,,,,,,,,pending
+backpack,backpack,noun,A2,cat-transport-travel,,,,,,,,pending
+tent,tent,noun,A2,cat-transport-travel,,,,,,,,pending
+accommodation,accommodation,noun,A2,cat-transport-travel,,,,,,,,pending
+travel-agency,travel agency,noun,A2,cat-transport-travel,,,,,,,,pending
+sightseeing,sightseeing,noun,A2,cat-transport-travel,,,,,,,,pending
+excursion,excursion,noun,A2,cat-transport-travel,,,,,,,,pending
+adventure,adventure,noun,A2,cat-transport-travel,,,,,,,,pending
+speed,speed,noun,A2,cat-transport-travel,,,,,,,,pending
+accident,accident,noun,A2,cat-transport-travel,,,,,,,,pending
+seat-belt,seat belt,noun,A2,cat-transport-travel,,,,,,,,pending
+helmet,helmet,noun,A2,cat-transport-travel,,,,,,,,pending
+license,license,noun,A2,cat-transport-travel,,,,,,,,pending
+fuel,fuel,noun,A2,cat-transport-travel,,,,,,,,pending
+cancel,cancel,verb,A2,cat-transport-travel,,,,,,,,pending
+commute,commute,verb,A2,cat-transport-travel,,,,,,,,pending
+explore,explore,verb,A2,cat-transport-travel,,,,,,,,pending
+go-abroad,go abroad,verb,A2,cat-transport-travel,,,,,,,,pending
+land,land,verb,A2,cat-transport-travel,,,,,,,,pending
+set-off,set off,verb,A2,cat-transport-travel,,,,,,,,pending
+overtake,overtake,verb,A2,cat-transport-travel,,,,,,,,pending
+crash,crash,verb,A2,cat-transport-travel,,,,,,,,pending
+hitchhike,hitchhike,verb,A2,cat-transport-travel,,,,,,,,pending
+sail,sail,verb,A2,cat-transport-travel,,,,,,,,pending
+cycle,cycle,verb,A2,cat-transport-travel,,,,,,,,pending
+delay-verb,delay,verb,A2,cat-transport-travel,,,,,,,,pending
+board-verb,board,verb,A2,cat-transport-travel,,,,,,,,pending
+direct,direct,adjective,A2,cat-transport-travel,,,,,,,,pending
+convenient,convenient,adjective,A2,cat-transport-travel,,,,,,,,pending
+delayed,delayed,adjective,A2,cat-transport-travel,,,,,,,,pending
+cancelled,cancelled,adjective,A2,cat-transport-travel,,,,,,,,pending
+foreign,foreign,adjective,A2,cat-transport-travel,,,,,,,,pending
+exciting,exciting,adjective,A2,cat-transport-travel,,,,,,,,pending
+relaxing,relaxing,adjective,A2,cat-transport-travel,,,,,,,,pending
+tiring,tiring,adjective,A2,cat-transport-travel,,,,,,,,pending
+terminal,terminal,noun,A2,cat-airport-hotel,,,,,,,,pending
+check-in,check-in,noun,A2,cat-airport-hotel,,,,,,,,pending
+boarding-pass,boarding pass,noun,A2,cat-airport-hotel,,,,,,,,pending
+passport-control,passport control,noun,A2,cat-airport-hotel,,,,,,,,pending
+security,security,noun,A2,cat-airport-hotel,,,,,,,,pending
+baggage,baggage,noun,A2,cat-airport-hotel,,,,,,,,pending
+hand-luggage,hand luggage,noun,A2,cat-airport-hotel,,,,,,,,pending
+baggage-claim,baggage claim,noun,A2,cat-airport-hotel,,,,,,,,pending
+departure-lounge,departure lounge,noun,A2,cat-airport-hotel,,,,,,,,pending
+flight-attendant,flight attendant,noun,A2,cat-airport-hotel,,,,,,,,pending
+pilot,pilot,noun,A2,cat-airport-hotel,,,,,,,,pending
+runway,runway,noun,A2,cat-airport-hotel,,,,,,,,pending
+airline,airline,noun,A2,cat-airport-hotel,,,,,,,,pending
+aisle-seat,aisle seat,noun,A2,cat-airport-hotel,,,,,,,,pending
+window-seat,window seat,noun,A2,cat-airport-hotel,,,,,,,,pending
+reception,reception,noun,A2,cat-airport-hotel,,,,,,,,pending
+receptionist,receptionist,noun,A2,cat-airport-hotel,,,,,,,,pending
+room-service,room service,noun,A2,cat-airport-hotel,,,,,,,,pending
+single-room,single room,noun,A2,cat-airport-hotel,,,,,,,,pending
+double-room,double room,noun,A2,cat-airport-hotel,,,,,,,,pending
+twin-room,twin room,noun,A2,cat-airport-hotel,,,,,,,,pending
+suite,suite,noun,A2,cat-airport-hotel,,,,,,,,pending
+key-card,key card,noun,A2,cat-airport-hotel,,,,,,,,pending
+lift-noun,lift,noun,A2,cat-airport-hotel,,,,,,,,pending
+elevator,elevator,noun,A2,cat-airport-hotel,,,,,,,,pending
+lobby,lobby,noun,A2,cat-airport-hotel,,,,,,,,pending
+check-out,check-out,noun,A2,cat-airport-hotel,,,,,,,,pending
+deposit,deposit,noun,A2,cat-airport-hotel,,,,,,,,pending
+view,view,noun,A2,cat-airport-hotel,,,,,,,,pending
+hostel,hostel,noun,A2,cat-airport-hotel,,,,,,,,pending
+campsite,campsite,noun,A2,cat-airport-hotel,,,,,,,,pending
+resort,resort,noun,A2,cat-airport-hotel,,,,,,,,pending
+check-in-verb,check in,verb,A2,cat-airport-hotel,,,,,,,,pending
+check-out-verb,check out,verb,A2,cat-airport-hotel,,,,,,,,pending
+confirm,confirm,verb,A2,cat-airport-hotel,,,,,,,,pending
+upgrade,upgrade,verb,A2,cat-airport-hotel,,,,,,,,pending
+unpack,unpack,verb,A2,cat-airport-hotel,,,,,,,,pending
+declare,declare,verb,A2,cat-airport-hotel,,,,,,,,pending
+fully-booked,fully booked,adjective,A2,cat-airport-hotel,,,,,,,,pending
+luxurious,luxurious,adjective,A2,cat-airport-hotel,,,,,,,,pending
+included,included,adjective,A2,cat-airport-hotel,,,,,,,,pending
+on-time-adjective,on time,adjective,A2,cat-airport-hotel,,,,,,,,pending
+health,health,noun,A2,cat-health-doctor,,,,,,,,pending
+doctor,doctor,noun,A2,cat-health-doctor,,,,,,,,pending
+nurse,nurse,noun,A2,cat-health-doctor,,,,,,,,pending
+dentist,dentist,noun,A2,cat-health-doctor,,,,,,,,pending
+patient-noun,patient,noun,A2,cat-health-doctor,,,,,,,,pending
+clinic,clinic,noun,A2,cat-health-doctor,,,,,,,,pending
+medicine,medicine,noun,A2,cat-health-doctor,,,,,,,,pending
+pill,pill,noun,A2,cat-health-doctor,,,,,,,,pending
+prescription,prescription,noun,A2,cat-health-doctor,,,,,,,,pending
+illness,illness,noun,A2,cat-health-doctor,,,,,,,,pending
+disease,disease,noun,A2,cat-health-doctor,,,,,,,,pending
+pain,pain,noun,A2,cat-health-doctor,,,,,,,,pending
+headache,headache,noun,A2,cat-health-doctor,,,,,,,,pending
+stomachache,stomachache,noun,A2,cat-health-doctor,,,,,,,,pending
+toothache,toothache,noun,A2,cat-health-doctor,,,,,,,,pending
+backache,backache,noun,A2,cat-health-doctor,,,,,,,,pending
+earache,earache,noun,A2,cat-health-doctor,,,,,,,,pending
+cold-noun,cold,noun,A2,cat-health-doctor,,,,,,,,pending
+flu,flu,noun,A2,cat-health-doctor,,,,,,,,pending
+fever,fever,noun,A2,cat-health-doctor,,,,,,,,pending
+cough,cough,noun,A2,cat-health-doctor,,,,,,,,pending
+sore-throat,sore throat,noun,A2,cat-health-doctor,,,,,,,,pending
+allergy,allergy,noun,A2,cat-health-doctor,,,,,,,,pending
+injury,injury,noun,A2,cat-health-doctor,,,,,,,,pending
+wound,wound,noun,A2,cat-health-doctor,,,,,,,,pending
+cut-noun,cut,noun,A2,cat-health-doctor,,,,,,,,pending
+blood,blood,noun,A2,cat-health-doctor,,,,,,,,pending
+check-up,check-up,noun,A2,cat-health-doctor,,,,,,,,pending
+operation,operation,noun,A2,cat-health-doctor,,,,,,,,pending
+ambulance,ambulance,noun,A2,cat-health-doctor,,,,,,,,pending
+emergency,emergency,noun,A2,cat-health-doctor,,,,,,,,pending
+treatment,treatment,noun,A2,cat-health-doctor,,,,,,,,pending
+exercise,exercise,noun,A2,cat-health-doctor,,,,,,,,pending
+rest-noun,rest,noun,A2,cat-health-doctor,,,,,,,,pending
+sleep-noun,sleep,noun,A2,cat-health-doctor,,,,,,,,pending
+stress,stress,noun,A2,cat-health-doctor,,,,,,,,pending
+chest,chest,noun,A2,cat-health-doctor,,,,,,,,pending
+stomach,stomach,noun,A2,cat-health-doctor,,,,,,,,pending
+throat,throat,noun,A2,cat-health-doctor,,,,,,,,pending
+brain,brain,noun,A2,cat-health-doctor,,,,,,,,pending
+bone,bone,noun,A2,cat-health-doctor,,,,,,,,pending
+ache,ache,verb,A2,cat-health-doctor,,,,,,,,pending
+cough-verb,cough,verb,A2,cat-health-doctor,,,,,,,,pending
+sneeze,sneeze,verb,A2,cat-health-doctor,,,,,,,,pending
+bleed,bleed,verb,A2,cat-health-doctor,,,,,,,,pending
+breathe,breathe,verb,A2,cat-health-doctor,,,,,,,,pending
+recover,recover,verb,A2,cat-health-doctor,,,,,,,,pending
+examine,examine,verb,A2,cat-health-doctor,,,,,,,,pending
+treat,treat,verb,A2,cat-health-doctor,,,,,,,,pending
+cure,cure,verb,A2,cat-health-doctor,,,,,,,,pending
+heal,heal,verb,A2,cat-health-doctor,,,,,,,,pending
+injure,injure,verb,A2,cat-health-doctor,,,,,,,,pending
+faint,faint,verb,A2,cat-health-doctor,,,,,,,,pending
+vomit,vomit,verb,A2,cat-health-doctor,,,,,,,,pending
+feel-sick,feel sick,verb,A2,cat-health-doctor,,,,,,,,pending
+get-better,get better,verb,A2,cat-health-doctor,,,,,,,,pending
+take-medicine,take medicine,verb,A2,cat-health-doctor,,,,,,,,pending
+lie-down,lie down,verb,A2,cat-health-doctor,,,,,,,,pending
+unhealthy,unhealthy,adjective,A2,cat-health-doctor,,,,,,,,pending
+ill-looking,ill-looking,adjective,A2,cat-health-doctor,,,,,,,,pending
+painful,painful,adjective,A2,cat-health-doctor,,,,,,,,pending
+sore,sore,adjective,A2,cat-health-doctor,,,,,,,,pending
+dizzy,dizzy,adjective,A2,cat-health-doctor,,,,,,,,pending
+fit-adjective,fit,adjective,A2,cat-health-doctor,,,,,,,,pending
+unfit,unfit,adjective,A2,cat-health-doctor,,,,,,,,pending
+allergic,allergic,adjective,A2,cat-health-doctor,,,,,,,,pending
+injured,injured,adjective,A2,cat-health-doctor,,,,,,,,pending
+amazed,amazed,adjective,A2,cat-feelings,,,,,,,,pending
+annoyed,annoyed,adjective,A2,cat-feelings,,,,,,,,pending
+anxious,anxious,adjective,A2,cat-feelings,,,,,,,,pending
+ashamed,ashamed,adjective,A2,cat-feelings,,,,,,,,pending
+confused,confused,adjective,A2,cat-feelings,,,,,,,,pending
+delighted,delighted,adjective,A2,cat-feelings,,,,,,,,pending
+depressed,depressed,adjective,A2,cat-feelings,,,,,,,,pending
+disappointed,disappointed,adjective,A2,cat-feelings,,,,,,,,pending
+embarrassed,embarrassed,adjective,A2,cat-feelings,,,,,,,,pending
+frightened,frightened,adjective,A2,cat-feelings,,,,,,,,pending
+furious,furious,adjective,A2,cat-feelings,,,,,,,,pending
+grateful,grateful,adjective,A2,cat-feelings,,,,,,,,pending
+guilty,guilty,adjective,A2,cat-feelings,,,,,,,,pending
+jealous,jealous,adjective,A2,cat-feelings,,,,,,,,pending
+miserable,miserable,adjective,A2,cat-feelings,,,,,,,,pending
+pleased,pleased,adjective,A2,cat-feelings,,,,,,,,pending
+satisfied,satisfied,adjective,A2,cat-feelings,,,,,,,,pending
+shocked,shocked,adjective,A2,cat-feelings,,,,,,,,pending
+stressed,stressed,adjective,A2,cat-feelings,,,,,,,,pending
+terrified,terrified,adjective,A2,cat-feelings,,,,,,,,pending
+thankful,thankful,adjective,A2,cat-feelings,,,,,,,,pending
+unhappy,unhappy,adjective,A2,cat-feelings,,,,,,,,pending
+hopeful,hopeful,adjective,A2,cat-feelings,,,,,,,,pending
+curious,curious,adjective,A2,cat-feelings,,,,,,,,pending
+homesick,homesick,adjective,A2,cat-feelings,,,,,,,,pending
+fed-up,fed up,adjective,A2,cat-feelings,,,,,,,,pending
+in-love,in love,adjective,A2,cat-feelings,,,,,,,,pending
+positive,positive,adjective,A2,cat-feelings,,,,,,,,pending
+negative,negative,adjective,A2,cat-feelings,,,,,,,,pending
+emotion,emotion,noun,A2,cat-feelings,,,,,,,,pending
+happiness,happiness,noun,A2,cat-feelings,,,,,,,,pending
+sadness,sadness,noun,A2,cat-feelings,,,,,,,,pending
+anger,anger,noun,A2,cat-feelings,,,,,,,,pending
+joy,joy,noun,A2,cat-feelings,,,,,,,,pending
+hope-noun,hope,noun,A2,cat-feelings,,,,,,,,pending
+worry-noun,worry,noun,A2,cat-feelings,,,,,,,,pending
+mood,mood,noun,A2,cat-feelings,,,,,,,,pending
+pleasure,pleasure,noun,A2,cat-feelings,,,,,,,,pending
+surprise-noun,surprise,noun,A2,cat-feelings,,,,,,,,pending
+trust-noun,trust,noun,A2,cat-feelings,,,,,,,,pending
+peace,peace,noun,A2,cat-feelings,,,,,,,,pending
+hate-noun,hate,noun,A2,cat-feelings,,,,,,,,pending
+pride,pride,noun,A2,cat-feelings,,,,,,,,pending
+shame,shame,noun,A2,cat-feelings,,,,,,,,pending
+regret,regret,verb,A2,cat-feelings,,,,,,,,pending
+calm-down,calm down,verb,A2,cat-feelings,,,,,,,,pending
+cheer-up,cheer up,verb,A2,cat-feelings,,,,,,,,pending
+scream,scream,verb,A2,cat-feelings,,,,,,,,pending
+sigh,sigh,verb,A2,cat-feelings,,,,,,,,pending
+job,job,noun,A2,cat-work-office,,,,,,,,pending
+work-noun,work,noun,A2,cat-work-office,,,,,,,,pending
+career,career,noun,A2,cat-work-office,,,,,,,,pending
+profession,profession,noun,A2,cat-work-office,,,,,,,,pending
+occupation,occupation,noun,A2,cat-work-office,,,,,,,,pending
+company,company,noun,A2,cat-work-office,,,,,,,,pending
+business,business,noun,A2,cat-work-office,,,,,,,,pending
+firm,firm,noun,A2,cat-work-office,,,,,,,,pending
+employee,employee,noun,A2,cat-work-office,,,,,,,,pending
+employer,employer,noun,A2,cat-work-office,,,,,,,,pending
+meeting,meeting,noun,A2,cat-work-office,,,,,,,,pending
+project,project,noun,A2,cat-work-office,,,,,,,,pending
+report-noun,report,noun,A2,cat-work-office,,,,,,,,pending
+document,document,noun,A2,cat-work-office,,,,,,,,pending
+file,file,noun,A2,cat-work-office,,,,,,,,pending
+contract,contract,noun,A2,cat-work-office,,,,,,,,pending
+salary,salary,noun,A2,cat-work-office,,,,,,,,pending
+wage,wage,noun,A2,cat-work-office,,,,,,,,pending
+income,income,noun,A2,cat-work-office,,,,,,,,pending
+interview,interview,noun,A2,cat-work-office,,,,,,,,pending
+application,application,noun,A2,cat-work-office,,,,,,,,pending
+cv,CV,noun,A2,cat-work-office,,,,,,,,pending
+experience,experience,noun,A2,cat-work-office,,,,,,,,pending
+skill,skill,noun,A2,cat-work-office,,,,,,,,pending
+training,training,noun,A2,cat-work-office,,,,,,,,pending
+promotion,promotion,noun,A2,cat-work-office,,,,,,,,pending
+overtime,overtime,noun,A2,cat-work-office,,,,,,,,pending
+shift,shift,noun,A2,cat-work-office,,,,,,,,pending
+client,client,noun,A2,cat-work-office,,,,,,,,pending
+department,department,noun,A2,cat-work-office,,,,,,,,pending
+printer,printer,noun,A2,cat-work-office,,,,,,,,pending
+photocopier,photocopier,noun,A2,cat-work-office,,,,,,,,pending
+stapler,stapler,noun,A2,cat-work-office,,,,,,,,pending
+task,task,noun,A2,cat-work-office,,,,,,,,pending
+presentation,presentation,noun,A2,cat-work-office,,,,,,,,pending
+conference,conference,noun,A2,cat-work-office,,,,,,,,pending
+lawyer,lawyer,noun,A2,cat-work-office,,,,,,,,pending
+engineer,engineer,noun,A2,cat-work-office,,,,,,,,pending
+architect,architect,noun,A2,cat-work-office,,,,,,,,pending
+accountant,accountant,noun,A2,cat-work-office,,,,,,,,pending
+secretary,secretary,noun,A2,cat-work-office,,,,,,,,pending
+mechanic,mechanic,noun,A2,cat-work-office,,,,,,,,pending
+electrician,electrician,noun,A2,cat-work-office,,,,,,,,pending
+plumber,plumber,noun,A2,cat-work-office,,,,,,,,pending
+farmer,farmer,noun,A2,cat-work-office,,,,,,,,pending
+soldier,soldier,noun,A2,cat-work-office,,,,,,,,pending
+firefighter,firefighter,noun,A2,cat-work-office,,,,,,,,pending
+journalist,journalist,noun,A2,cat-work-office,,,,,,,,pending
+artist,artist,noun,A2,cat-work-office,,,,,,,,pending
+actor,actor,noun,A2,cat-work-office,,,,,,,,pending
+singer,singer,noun,A2,cat-work-office,,,,,,,,pending
+writer,writer,noun,A2,cat-work-office,,,,,,,,pending
+scientist,scientist,noun,A2,cat-work-office,,,,,,,,pending
+businessman,businessman,noun,A2,cat-work-office,,,,,,,,pending
+businesswoman,businesswoman,noun,A2,cat-work-office,,,,,,,,pending
+apply,apply,verb,A2,cat-work-office,,,,,,,,pending
+hire,hire,verb,A2,cat-work-office,,,,,,,,pending
+employ,employ,verb,A2,cat-work-office,,,,,,,,pending
+fire,fire,verb,A2,cat-work-office,,,,,,,,pending
+retire,retire,verb,A2,cat-work-office,,,,,,,,pending
+manage,manage,verb,A2,cat-work-office,,,,,,,,pending
+attend,attend,verb,A2,cat-work-office,,,,,,,,pending
+sign-verb,sign,verb,A2,cat-work-office,,,,,,,,pending
+print,print,verb,A2,cat-work-office,,,,,,,,pending
+type,type,verb,A2,cat-work-office,,,,,,,,pending
+file-verb,file,verb,A2,cat-work-office,,,,,,,,pending
+present-verb,present,verb,A2,cat-work-office,,,,,,,,pending
+negotiate,negotiate,verb,A2,cat-work-office,,,,,,,,pending
+deal-with,deal with,verb,A2,cat-work-office,,,,,,,,pending
+work-out,work out,verb,A2,cat-work-office,,,,,,,,pending
+be-in-charge-of,be in charge of,verb,A2,cat-work-office,,,,,,,,pending
+take-part-in,take part in,verb,A2,cat-work-office,,,,,,,,pending
+full-time,full-time,adjective,A2,cat-work-office,,,,,,,,pending
+part-time,part-time,adjective,A2,cat-work-office,,,,,,,,pending
+permanent,permanent,adjective,A2,cat-work-office,,,,,,,,pending
+temporary,temporary,adjective,A2,cat-work-office,,,,,,,,pending
+unemployed,unemployed,adjective,A2,cat-work-office,,,,,,,,pending
+experienced,experienced,adjective,A2,cat-work-office,,,,,,,,pending
+professional,professional,adjective,A2,cat-work-office,,,,,,,,pending
+responsible,responsible,adjective,A2,cat-work-office,,,,,,,,pending
+successful,successful,adjective,A2,cat-work-office,,,,,,,,pending
+well-paid,well-paid,adjective,A2,cat-work-office,,,,,,,,pending
+badly-paid,badly-paid,adjective,A2,cat-work-office,,,,,,,,pending
+stressful,stressful,adjective,A2,cat-work-office,,,,,,,,pending
+boring,boring,adjective,A2,cat-work-office,,,,,,,,pending
+interesting,interesting,adjective,A2,cat-work-office,,,,,,,,pending
+flexible,flexible,adjective,A2,cat-work-office,,,,,,,,pending
+education,education,noun,A2,cat-school-education,,,,,,,,pending
+college,college,noun,A2,cat-school-education,,,,,,,,pending
+campus,campus,noun,A2,cat-school-education,,,,,,,,pending
+diploma,diploma,noun,A2,cat-school-education,,,,,,,,pending
+certificate,certificate,noun,A2,cat-school-education,,,,,,,,pending
+term,term,noun,A2,cat-school-education,,,,,,,,pending
+semester,semester,noun,A2,cat-school-education,,,,,,,,pending
+biology,biology,noun,A2,cat-school-education,,,,,,,,pending
+chemistry,chemistry,noun,A2,cat-school-education,,,,,,,,pending
+physics,physics,noun,A2,cat-school-education,,,,,,,,pending
+literature,literature,noun,A2,cat-school-education,,,,,,,,pending
+economics,economics,noun,A2,cat-school-education,,,,,,,,pending
+research,research,noun,A2,cat-school-education,,,,,,,,pending
+essay,essay,noun,A2,cat-school-education,,,,,,,,pending
+result,result,noun,A2,cat-school-education,,,,,,,,pending
+mark,mark,noun,A2,cat-school-education,,,,,,,,pending
+score,score,noun,A2,cat-school-education,,,,,,,,pending
+knowledge,knowledge,noun,A2,cat-school-education,,,,,,,,pending
+dictionary,dictionary,noun,A2,cat-school-education,,,,,,,,pending
+textbook,textbook,noun,A2,cat-school-education,,,,,,,,pending
+principal,principal,noun,A2,cat-school-education,,,,,,,,pending
+professor,professor,noun,A2,cat-school-education,,,,,,,,pending
+lecture,lecture,noun,A2,cat-school-education,,,,,,,,pending
+lecturer,lecturer,noun,A2,cat-school-education,,,,,,,,pending
+classmate,classmate,noun,A2,cat-school-education,,,,,,,,pending
+break-noun,break,noun,A2,cat-school-education,,,,,,,,pending
+rule,rule,noun,A2,cat-school-education,,,,,,,,pending
+scholarship,scholarship,noun,A2,cat-school-education,,,,,,,,pending
+graduation,graduation,noun,A2,cat-school-education,,,,,,,,pending
+kindergarten,kindergarten,noun,A2,cat-school-education,,,,,,,,pending
+primary-school,primary school,noun,A2,cat-school-education,,,,,,,,pending
+secondary-school,secondary school,noun,A2,cat-school-education,,,,,,,,pending
+high-school,high school,noun,A2,cat-school-education,,,,,,,,pending
+graduate,graduate,verb,A2,cat-school-education,,,,,,,,pending
+revise,revise,verb,A2,cat-school-education,,,,,,,,pending
+memorize,memorize,verb,A2,cat-school-education,,,,,,,,pending
+pronounce,pronounce,verb,A2,cat-school-education,,,,,,,,pending
+pass-an-exam,pass an exam,verb,A2,cat-school-education,,,,,,,,pending
+fail-an-exam,fail an exam,verb,A2,cat-school-education,,,,,,,,pending
+take-an-exam,take an exam,verb,A2,cat-school-education,,,,,,,,pending
+cheat,cheat,verb,A2,cat-school-education,,,,,,,,pending
+concentrate,concentrate,verb,A2,cat-school-education,,,,,,,,pending
+educate,educate,verb,A2,cat-school-education,,,,,,,,pending
+intelligent,intelligent,adjective,A2,cat-school-education,,,,,,,,pending
+incorrect,incorrect,adjective,A2,cat-school-education,,,,,,,,pending
+compulsory,compulsory,adjective,A2,cat-school-education,,,,,,,,pending
+optional,optional,adjective,A2,cat-school-education,,,,,,,,pending
+educational,educational,adjective,A2,cat-school-education,,,,,,,,pending
+academic,academic,adjective,A2,cat-school-education,,,,,,,,pending
+climate,climate,noun,A2,cat-weather-nature,,,,,,,,pending
+forecast,forecast,noun,A2,cat-weather-nature,,,,,,,,pending
+thunder,thunder,noun,A2,cat-weather-nature,,,,,,,,pending
+lightning,lightning,noun,A2,cat-weather-nature,,,,,,,,pending
+rainbow,rainbow,noun,A2,cat-weather-nature,,,,,,,,pending
+flood,flood,noun,A2,cat-weather-nature,,,,,,,,pending
+drought,drought,noun,A2,cat-weather-nature,,,,,,,,pending
+heat-noun,heat,noun,A2,cat-weather-nature,,,,,,,,pending
+frost,frost,noun,A2,cat-weather-nature,,,,,,,,pending
+sunshine,sunshine,noun,A2,cat-weather-nature,,,,,,,,pending
+humidity,humidity,noun,A2,cat-weather-nature,,,,,,,,pending
+environment,environment,noun,A2,cat-weather-nature,,,,,,,,pending
+nature,nature,noun,A2,cat-weather-nature,,,,,,,,pending
+pollution,pollution,noun,A2,cat-weather-nature,,,,,,,,pending
+recycling,recycling,noun,A2,cat-weather-nature,,,,,,,,pending
+energy,energy,noun,A2,cat-weather-nature,,,,,,,,pending
+planet,planet,noun,A2,cat-weather-nature,,,,,,,,pending
+ocean,ocean,noun,A2,cat-weather-nature,,,,,,,,pending
+desert,desert,noun,A2,cat-weather-nature,,,,,,,,pending
+jungle,jungle,noun,A2,cat-weather-nature,,,,,,,,pending
+valley,valley,noun,A2,cat-weather-nature,,,,,,,,pending
+waterfall,waterfall,noun,A2,cat-weather-nature,,,,,,,,pending
+cave,cave,noun,A2,cat-weather-nature,,,,,,,,pending
+rock,rock,noun,A2,cat-weather-nature,,,,,,,,pending
+stone,stone,noun,A2,cat-weather-nature,,,,,,,,pending
+sand,sand,noun,A2,cat-weather-nature,,,,,,,,pending
+soil,soil,noun,A2,cat-weather-nature,,,,,,,,pending
+wood,wood,noun,A2,cat-weather-nature,,,,,,,,pending
+wave,wave,noun,A2,cat-weather-nature,,,,,,,,pending
+volcano,volcano,noun,A2,cat-weather-nature,,,,,,,,pending
+earthquake,earthquake,noun,A2,cat-weather-nature,,,,,,,,pending
+wildlife,wildlife,noun,A2,cat-weather-nature,,,,,,,,pending
+root,root,noun,A2,cat-weather-nature,,,,,,,,pending
+branch,branch,noun,A2,cat-weather-nature,,,,,,,,pending
+bee,bee,noun,A2,cat-weather-nature,,,,,,,,pending
+butterfly,butterfly,noun,A2,cat-weather-nature,,,,,,,,pending
+spider,spider,noun,A2,cat-weather-nature,,,,,,,,pending
+snake,snake,noun,A2,cat-weather-nature,,,,,,,,pending
+wolf,wolf,noun,A2,cat-weather-nature,,,,,,,,pending
+fox,fox,noun,A2,cat-weather-nature,,,,,,,,pending
+deer,deer,noun,A2,cat-weather-nature,,,,,,,,pending
+tiger,tiger,noun,A2,cat-weather-nature,,,,,,,,pending
+giraffe,giraffe,noun,A2,cat-weather-nature,,,,,,,,pending
+dolphin,dolphin,noun,A2,cat-weather-nature,,,,,,,,pending
+whale,whale,noun,A2,cat-weather-nature,,,,,,,,pending
+shark,shark,noun,A2,cat-weather-nature,,,,,,,,pending
+duck,duck,noun,A2,cat-weather-nature,,,,,,,,pending
+eagle,eagle,noun,A2,cat-weather-nature,,,,,,,,pending
+rain-verb,rain,verb,A2,cat-weather-nature,,,,,,,,pending
+snow-verb,snow,verb,A2,cat-weather-nature,,,,,,,,pending
+shine,shine,verb,A2,cat-weather-nature,,,,,,,,pending
+blow,blow,verb,A2,cat-weather-nature,,,,,,,,pending
+recycle,recycle,verb,A2,cat-weather-nature,,,,,,,,pending
+pollute,pollute,verb,A2,cat-weather-nature,,,,,,,,pending
+plant-verb,plant,verb,A2,cat-weather-nature,,,,,,,,pending
+disappear,disappear,verb,A2,cat-weather-nature,,,,,,,,pending
+freezing,freezing,adjective,A2,cat-weather-nature,,,,,,,,pending
+boiling,boiling,adjective,A2,cat-weather-nature,,,,,,,,pending
+mild,mild,adjective,A2,cat-weather-nature,,,,,,,,pending
+stormy,stormy,adjective,A2,cat-weather-nature,,,,,,,,pending
+humid,humid,adjective,A2,cat-weather-nature,,,,,,,,pending
+environmental,environmental,adjective,A2,cat-weather-nature,,,,,,,,pending
+endangered,endangered,adjective,A2,cat-weather-nature,,,,,,,,pending
+free-time,free time,noun,A2,cat-hobbies-sports,,,,,,,,pending
+leisure,leisure,noun,A2,cat-hobbies-sports,,,,,,,,pending
+activity,activity,noun,A2,cat-hobbies-sports,,,,,,,,pending
+interest,interest,noun,A2,cat-hobbies-sports,,,,,,,,pending
+competition,competition,noun,A2,cat-hobbies-sports,,,,,,,,pending
+championship,championship,noun,A2,cat-hobbies-sports,,,,,,,,pending
+tournament,tournament,noun,A2,cat-hobbies-sports,,,,,,,,pending
+race,race,noun,A2,cat-hobbies-sports,,,,,,,,pending
+prize,prize,noun,A2,cat-hobbies-sports,,,,,,,,pending
+medal,medal,noun,A2,cat-hobbies-sports,,,,,,,,pending
+winner,winner,noun,A2,cat-hobbies-sports,,,,,,,,pending
+loser,loser,noun,A2,cat-hobbies-sports,,,,,,,,pending
+coach,coach,noun,A2,cat-hobbies-sports,,,,,,,,pending
+referee,referee,noun,A2,cat-hobbies-sports,,,,,,,,pending
+fan,fan,noun,A2,cat-hobbies-sports,,,,,,,,pending
+point-noun,point,noun,A2,cat-hobbies-sports,,,,,,,,pending
+pool,pool,noun,A2,cat-hobbies-sports,,,,,,,,pending
+court,court,noun,A2,cat-hobbies-sports,,,,,,,,pending
+track,track,noun,A2,cat-hobbies-sports,,,,,,,,pending
+sports-center,sports center,noun,A2,cat-hobbies-sports,,,,,,,,pending
+hiking,hiking,noun,A2,cat-hobbies-sports,,,,,,,,pending
+climbing,climbing,noun,A2,cat-hobbies-sports,,,,,,,,pending
+skiing,skiing,noun,A2,cat-hobbies-sports,,,,,,,,pending
+surfing,surfing,noun,A2,cat-hobbies-sports,,,,,,,,pending
+sailing,sailing,noun,A2,cat-hobbies-sports,,,,,,,,pending
+yoga,yoga,noun,A2,cat-hobbies-sports,,,,,,,,pending
+karate,karate,noun,A2,cat-hobbies-sports,,,,,,,,pending
+boxing,boxing,noun,A2,cat-hobbies-sports,,,,,,,,pending
+golf,golf,noun,A2,cat-hobbies-sports,,,,,,,,pending
+baseball,baseball,noun,A2,cat-hobbies-sports,,,,,,,,pending
+photography,photography,noun,A2,cat-hobbies-sports,,,,,,,,pending
+gardening,gardening,noun,A2,cat-hobbies-sports,,,,,,,,pending
+knitting,knitting,noun,A2,cat-hobbies-sports,,,,,,,,pending
+reading,reading,noun,A2,cat-hobbies-sports,,,,,,,,pending
+writing,writing,noun,A2,cat-hobbies-sports,,,,,,,,pending
+video-game,video game,noun,A2,cat-hobbies-sports,,,,,,,,pending
+board-game,board game,noun,A2,cat-hobbies-sports,,,,,,,,pending
+puzzle,puzzle,noun,A2,cat-hobbies-sports,,,,,,,,pending
+instrument,instrument,noun,A2,cat-hobbies-sports,,,,,,,,pending
+drum,drum,noun,A2,cat-hobbies-sports,,,,,,,,pending
+violin,violin,noun,A2,cat-hobbies-sports,,,,,,,,pending
+band,band,noun,A2,cat-hobbies-sports,,,,,,,,pending
+orchestra,orchestra,noun,A2,cat-hobbies-sports,,,,,,,,pending
+festival,festival,noun,A2,cat-hobbies-sports,,,,,,,,pending
+exhibition,exhibition,noun,A2,cat-hobbies-sports,,,,,,,,pending
+show-noun,show,noun,A2,cat-hobbies-sports,,,,,,,,pending
+compete,compete,verb,A2,cat-hobbies-sports,,,,,,,,pending
+score-verb,score,verb,A2,cat-hobbies-sports,,,,,,,,pending
+beat,beat,verb,A2,cat-hobbies-sports,,,,,,,,pending
+cheer,cheer,verb,A2,cat-hobbies-sports,,,,,,,,pending
+climb,climb,verb,A2,cat-hobbies-sports,,,,,,,,pending
+hike,hike,verb,A2,cat-hobbies-sports,,,,,,,,pending
+ski,ski,verb,A2,cat-hobbies-sports,,,,,,,,pending
+surf,surf,verb,A2,cat-hobbies-sports,,,,,,,,pending
+skate,skate,verb,A2,cat-hobbies-sports,,,,,,,,pending
+take-up,take up,verb,A2,cat-hobbies-sports,,,,,,,,pending
+go-hiking,go hiking,verb,A2,cat-hobbies-sports,,,,,,,,pending
+go-camping,go camping,verb,A2,cat-hobbies-sports,,,,,,,,pending
+go-fishing,go fishing,verb,A2,cat-hobbies-sports,,,,,,,,pending
+do-yoga,do yoga,verb,A2,cat-hobbies-sports,,,,,,,,pending
+exercise-verb,exercise,verb,A2,cat-hobbies-sports,,,,,,,,pending
+active,active,adjective,A2,cat-hobbies-sports,,,,,,,,pending
+sporty,sporty,adjective,A2,cat-hobbies-sports,,,,,,,,pending
+competitive,competitive,adjective,A2,cat-hobbies-sports,,,,,,,,pending
+amateur,amateur,adjective,A2,cat-hobbies-sports,,,,,,,,pending
+keen,keen,adjective,A2,cat-hobbies-sports,,,,,,,,pending
+technology,technology,noun,A2,cat-tech-phone,,,,,,,,pending
+device,device,noun,A2,cat-tech-phone,,,,,,,,pending
+smartphone,smartphone,noun,A2,cat-tech-phone,,,,,,,,pending
+touchscreen,touchscreen,noun,A2,cat-tech-phone,,,,,,,,pending
+speaker,speaker,noun,A2,cat-tech-phone,,,,,,,,pending
+headphones,headphones,noun,A2,cat-tech-phone,,,,,,,,pending
+microphone,microphone,noun,A2,cat-tech-phone,,,,,,,,pending
+webcam,webcam,noun,A2,cat-tech-phone,,,,,,,,pending
+software,software,noun,A2,cat-tech-phone,,,,,,,,pending
+program,program,noun,A2,cat-tech-phone,,,,,,,,pending
+download,download,noun,A2,cat-tech-phone,,,,,,,,pending
+upload,upload,noun,A2,cat-tech-phone,,,,,,,,pending
+folder,folder,noun,A2,cat-tech-phone,,,,,,,,pending
+link,link,noun,A2,cat-tech-phone,,,,,,,,pending
+browser,browser,noun,A2,cat-tech-phone,,,,,,,,pending
+search-engine,search engine,noun,A2,cat-tech-phone,,,,,,,,pending
+social-media,social media,noun,A2,cat-tech-phone,,,,,,,,pending
+account,account,noun,A2,cat-tech-phone,,,,,,,,pending
+profile,profile,noun,A2,cat-tech-phone,,,,,,,,pending
+username,username,noun,A2,cat-tech-phone,,,,,,,,pending
+online,online,noun,A2,cat-tech-phone,,,,,,,,pending
+network,network,noun,A2,cat-tech-phone,,,,,,,,pending
+wi-fi,Wi-Fi,noun,A2,cat-tech-phone,,,,,,,,pending
+signal,signal,noun,A2,cat-tech-phone,,,,,,,,pending
+data,data,noun,A2,cat-tech-phone,,,,,,,,pending
+storage,storage,noun,A2,cat-tech-phone,,,,,,,,pending
+memory,memory,noun,A2,cat-tech-phone,,,,,,,,pending
+update,update,noun,A2,cat-tech-phone,,,,,,,,pending
+settings,settings,noun,A2,cat-tech-phone,,,,,,,,pending
+notification,notification,noun,A2,cat-tech-phone,,,,,,,,pending
+text-message,text message,noun,A2,cat-tech-phone,,,,,,,,pending
+voice-message,voice message,noun,A2,cat-tech-phone,,,,,,,,pending
+video-call,video call,noun,A2,cat-tech-phone,,,,,,,,pending
+selfie,selfie,noun,A2,cat-tech-phone,,,,,,,,pending
+emoji,emoji,noun,A2,cat-tech-phone,,,,,,,,pending
+robot,robot,noun,A2,cat-tech-phone,,,,,,,,pending
+electricity,electricity,noun,A2,cat-tech-phone,,,,,,,,pending
+download-verb,download,verb,A2,cat-tech-phone,,,,,,,,pending
+upload-verb,upload,verb,A2,cat-tech-phone,,,,,,,,pending
+install,install,verb,A2,cat-tech-phone,,,,,,,,pending
+delete,delete,verb,A2,cat-tech-phone,,,,,,,,pending
+post,post,verb,A2,cat-tech-phone,,,,,,,,pending
+click,click,verb,A2,cat-tech-phone,,,,,,,,pending
+scroll,scroll,verb,A2,cat-tech-phone,,,,,,,,pending
+log-in,log in,verb,A2,cat-tech-phone,,,,,,,,pending
+log-out,log out,verb,A2,cat-tech-phone,,,,,,,,pending
+sign-up,sign up,verb,A2,cat-tech-phone,,,,,,,,pending
+disconnect,disconnect,verb,A2,cat-tech-phone,,,,,,,,pending
+restart,restart,verb,A2,cat-tech-phone,,,,,,,,pending
+update-verb,update,verb,A2,cat-tech-phone,,,,,,,,pending
+back-up,back up,verb,A2,cat-tech-phone,,,,,,,,pending
+text,text,verb,A2,cat-tech-phone,,,,,,,,pending
+call-back,call back,verb,A2,cat-tech-phone,,,,,,,,pending
+hang-up,hang up,verb,A2,cat-tech-phone,,,,,,,,pending
+online-adjective,online,adjective,A2,cat-tech-phone,,,,,,,,pending
+offline,offline,adjective,A2,cat-tech-phone,,,,,,,,pending
+digital,digital,adjective,A2,cat-tech-phone,,,,,,,,pending
+electronic,electronic,adjective,A2,cat-tech-phone,,,,,,,,pending
+wireless,wireless,adjective,A2,cat-tech-phone,,,,,,,,pending
+fast,fast,adjective,A2,cat-tech-phone,,,,,,,,pending
+slow,slow,adjective,A2,cat-tech-phone,,,,,,,,pending
+connected,connected,adjective,A2,cat-tech-phone,,,,,,,,pending
+dead,dead,adjective,A2,cat-tech-phone,,,,,,,,pending

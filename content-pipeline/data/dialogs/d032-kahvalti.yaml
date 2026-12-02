@@ -1,0 +1,35 @@
+id: d032
+title_tr: "Kahvaltıda"
+scene: "Bir aile kahvaltı masasında"
+level: preA1
+category: cat-food-drink
+status: draft
+lines:
+  - speaker: "Anne"
+    en: "Good morning! Breakfast is ready."
+    tr: "Günaydın! Kahvaltı hazır."
+  - speaker: "Oğul"
+    en: "Good morning, Mom. I'm very hungry."
+    tr: "Günaydın anne. Çok açım."
+  - speaker: "Anne"
+    en: "Do you want eggs?"
+    tr: "Yumurta ister misin?"
+  - speaker: "Oğul"
+    en: "Yes, please. And some cheese."
+    tr: "Evet, lütfen. Biraz da peynir."
+  - speaker: "Anne"
+    en: "Tea or milk?"
+    tr: "Çay mı süt mü?"
+  - speaker: "Oğul"
+    en: "Tea, please. Thank you, Mom!"
+    tr: "Çay lütfen. Teşekkürler anne!"
+questions:
+  - prompt_tr: "Oğul nasıl hissediyor?"
+    options: ["Çok aç", "Yorgun", "Hasta"]
+    answer: 0
+  - prompt_tr: "Oğul yumurtanın yanında ne istiyor?"
+    options: ["Ekmek", "Peynir", "Bal"]
+    answer: 1
+  - prompt_tr: "Oğul ne içiyor?"
+    options: ["Süt", "Su", "Çay"]
+    answer: 2

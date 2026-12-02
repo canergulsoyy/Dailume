@@ -1,0 +1,41 @@
+id: d016
+title_tr: "Hesap lütfen"
+scene: "Yemekten sonra hesap isteniyor"
+level: A1
+category: cat-restaurant-cafe
+status: draft
+lines:
+  - speaker: "Garson"
+    en: "Did you enjoy your meal?"
+    tr: "Yemeğinizi beğendiniz mi?"
+  - speaker: "Nil"
+    en: "Yes, it was delicious, thank you."
+    tr: "Evet, çok lezzetliydi, teşekkürler."
+  - speaker: "Garson"
+    en: "Would you like some dessert or coffee?"
+    tr: "Tatlı ya da kahve ister misiniz?"
+  - speaker: "Nil"
+    en: "No, thanks. Can we have the bill, please?"
+    tr: "Hayır, teşekkürler. Hesabı alabilir miyiz lütfen?"
+  - speaker: "Garson"
+    en: "Here you are. That's thirty-four euros."
+    tr: "Buyurun. Otuz dört euro."
+  - speaker: "Nil"
+    en: "Is service included?"
+    tr: "Servis dahil mi?"
+  - speaker: "Garson"
+    en: "No, it isn't."
+    tr: "Hayır, değil."
+  - speaker: "Nil"
+    en: "OK. Here's forty. Keep the change."
+    tr: "Tamam. Buyurun kırk. Üstü kalsın."
+questions:
+  - prompt_tr: "Nil yemeği nasıl buldu?"
+    options: ["Lezzetli", "Soğuk", "Tuzlu"]
+    answer: 0
+  - prompt_tr: "Nil tatlı istiyor mu?"
+    options: ["Evet", "Hayır", "Sadece kahve"]
+    answer: 1
+  - prompt_tr: "Hesap kaç euro?"
+    options: ["Otuz dört", "Kırk", "Yirmi dört"]
+    answer: 0

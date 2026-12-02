@@ -1,0 +1,41 @@
+id: d012
+title_tr: "Taksiye binmek"
+scene: "Bir yolcu taksiyle otele gidiyor"
+level: A1
+category: cat-transport-travel
+status: draft
+lines:
+  - speaker: "Şoför"
+    en: "Good afternoon. Where to?"
+    tr: "Tünaydın. Nereye?"
+  - speaker: "Mert"
+    en: "To the Grand Hotel, please."
+    tr: "Grand Otel'e lütfen."
+  - speaker: "Şoför"
+    en: "Sure. Is this your first time in the city?"
+    tr: "Tabii. Şehre ilk gelişiniz mi?"
+  - speaker: "Mert"
+    en: "Yes, I'm here for a meeting."
+    tr: "Evet, bir toplantı için buradayım."
+  - speaker: "Mert"
+    en: "How long does it take?"
+    tr: "Ne kadar sürer?"
+  - speaker: "Şoför"
+    en: "About twenty minutes. There is a lot of traffic now."
+    tr: "Yaklaşık yirmi dakika. Şu an çok trafik var."
+  - speaker: "Şoför"
+    en: "Here we are. That's fifteen euros."
+    tr: "Geldik. On beş euro."
+  - speaker: "Mert"
+    en: "Here's twenty. Keep the change."
+    tr: "Buyurun yirmi. Üstü kalsın."
+questions:
+  - prompt_tr: "Mert nereye gidiyor?"
+    options: ["Havalimanına", "Bir otele", "Müzeye"]
+    answer: 1
+  - prompt_tr: "Yolculuk ne kadar sürüyor?"
+    options: ["Beş dakika", "Yirmi dakika", "Bir saat"]
+    answer: 1
+  - prompt_tr: "Mert şoföre kaç euro veriyor?"
+    options: ["On beş", "Yirmi", "On"]
+    answer: 1

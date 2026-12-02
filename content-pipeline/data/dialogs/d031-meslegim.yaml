@@ -1,0 +1,35 @@
+id: d031
+title_tr: "Ne iş yapıyorsun?"
+scene: "İki kişi bir partide tanışıp mesleklerini soruyor"
+level: preA1
+category: cat-greetings
+status: draft
+lines:
+  - speaker: "Sam"
+    en: "Hello! I'm Sam."
+    tr: "Merhaba! Ben Sam."
+  - speaker: "Elif"
+    en: "Hi Sam. I'm Elif. Nice to meet you."
+    tr: "Selam Sam. Ben Elif. Tanıştığıma memnun oldum."
+  - speaker: "Sam"
+    en: "Nice to meet you too. What do you do?"
+    tr: "Ben de memnun oldum. Ne iş yapıyorsun?"
+  - speaker: "Elif"
+    en: "I'm a teacher. And you?"
+    tr: "Öğretmenim. Ya sen?"
+  - speaker: "Sam"
+    en: "I'm a student. I study English."
+    tr: "Öğrenciyim. İngilizce okuyorum."
+  - speaker: "Elif"
+    en: "Great! Good luck!"
+    tr: "Harika! Bol şans!"
+questions:
+  - prompt_tr: "Elif ne iş yapıyor?"
+    options: ["Doktor", "Öğretmen", "Öğrenci"]
+    answer: 1
+  - prompt_tr: "Sam ne okuyor?"
+    options: ["İngilizce", "Tarih", "Matematik"]
+    answer: 0
+  - prompt_tr: "Elif Sam'e ne diyor?"
+    options: ["Bol şans", "İyi geceler", "Hoşça kal"]
+    answer: 0
