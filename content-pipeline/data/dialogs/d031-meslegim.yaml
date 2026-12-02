@@ -3,7 +3,7 @@ title_tr: "Ne iş yapıyorsun?"
 scene: "İki kişi bir partide tanışıp mesleklerini soruyor"
 level: preA1
 category: cat-greetings
-status: draft
+status: approved
 lines:
   - speaker: "Sam"
     en: "Hello! I'm Sam."

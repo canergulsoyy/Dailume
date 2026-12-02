@@ -3,7 +3,7 @@ title_tr: "Hediye almak"
 scene: "Bir müşteri annesine hediye arıyor"
 level: A2
 category: cat-shopping
-status: draft
+status: approved
 lines:
   - speaker: "Satıcı"
     en: "Hi, are you looking for anything special?"

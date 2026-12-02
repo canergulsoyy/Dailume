@@ -3,7 +3,7 @@ title_tr: "Odada sorun var"
 scene: "Bir otel misafiri resepsiyonu arayıp şikâyet ediyor"
 level: A2
 category: cat-airport-hotel
-status: draft
+status: approved
 lines:
   - speaker: "Resepsiyon"
     en: "Reception, how can I help you?"

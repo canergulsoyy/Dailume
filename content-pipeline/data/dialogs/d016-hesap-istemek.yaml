@@ -3,7 +3,7 @@ title_tr: "Hesap lütfen"
 scene: "Yemekten sonra hesap isteniyor"
 level: A1
 category: cat-restaurant-cafe
-status: draft
+status: approved
 lines:
   - speaker: "Garson"
     en: "Did you enjoy your meal?"

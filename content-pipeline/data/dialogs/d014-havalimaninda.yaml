@@ -3,7 +3,7 @@ title_tr: "Havalimanında check-in"
 scene: "Bir yolcu uçuş için bagaj veriyor"
 level: A2
 category: cat-airport-hotel
-status: draft
+status: approved
 lines:
   - speaker: "Görevli"
     en: "Good morning. Where are you flying to today?"

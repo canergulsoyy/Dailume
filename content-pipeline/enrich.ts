@@ -37,7 +37,7 @@ Her kelime için verilen sözcük türü ve CEFR seviyesine uygun alanları dold
 - Örnek cümleler gündelik, kültürel olarak nötr ve seviyeye uygun olsun; kelimeyi (veya basit çekimini) içersin.
 - IPA'yı sözlük standardında yaz; emin olmadığın telaffuzu uydurma, en yaygın biçimi seç.
 - Türkçe metinler doğal ve doğru Türkçe olsun.
-Bu çıktı bir insan editör tarafından kontrol edilecek bir taslaktır.`;
+Bu çıktı bir taslaktır; yayından önce otomatik kalite kapısından (content:autoapprove) geçer.`;
 
 type Row = Record<string, string>;
 

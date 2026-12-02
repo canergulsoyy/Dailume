@@ -21,8 +21,9 @@ Aynısını iç test için `preview` ortamına da ekleyebilirsin.
 ## 2. İçerik
 Yayın derlemesi yalnızca **onaylı** içerikle yapılır:
 ```
-npm run content:enrich        # bekleyen kelimeleri taslak olarak doldur (Claude API)
-npm run content:review        # http://127.0.0.1:4321 — taslakları düzelt ve onayla
+npm run content:enrich        # bekleyen kelimeleri taslak olarak doldur (Claude API) — ya da data/enrich/*.psv + content:apply-enrich
+npm run content:autoapprove   # otomatik kalite kapısı: geçen taslakları onaylar (ADR 004)
+npm run content:review        # isteğe bağlı: http://127.0.0.1:4321 elle düzeltme
 npm run content:validate
 npm run content:build         # yalnız approved; taslak varsa build:dev yerine bunu kullan
 ```

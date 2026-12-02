@@ -3,7 +3,7 @@ title_tr: "Kahvaltıda"
 scene: "Bir aile kahvaltı masasında"
 level: preA1
 category: cat-food-drink
-status: draft
+status: approved
 lines:
   - speaker: "Anne"
     en: "Good morning! Breakfast is ready."

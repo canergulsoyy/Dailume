@@ -3,7 +3,7 @@ title_tr: "Taksiye binmek"
 scene: "Bir yolcu taksiyle otele gidiyor"
 level: A1
 category: cat-transport-travel
-status: draft
+status: approved
 lines:
   - speaker: "Şoför"
     en: "Good afternoon. Where to?"

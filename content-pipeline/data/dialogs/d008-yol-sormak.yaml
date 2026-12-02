@@ -3,7 +3,7 @@ title_tr: "Yol sormak"
 scene: "Bir turist sokakta müzeye nasıl gideceğini soruyor"
 level: A1
 category: cat-city-directions
-status: draft
+status: approved
 lines:
   - speaker: "Turist"
     en: "Excuse me, where is the city museum?"

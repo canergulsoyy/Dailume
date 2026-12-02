@@ -3,7 +3,7 @@ title_tr: "Mağazada kıyafet"
 scene: "Bir müşteri mağazada ceket deniyor"
 level: A1
 category: cat-clothes
-status: draft
+status: approved
 lines:
   - speaker: "Satıcı"
     en: "Hello! Can I help you?"

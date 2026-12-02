@@ -3,7 +3,7 @@ title_tr: "Doktorda"
 scene: "Hasta doktora şikâyetini anlatıyor"
 level: A2
 category: cat-health-doctor
-status: draft
+status: approved
 lines:
   - speaker: "Doktor"
     en: "Good morning. What seems to be the problem?"

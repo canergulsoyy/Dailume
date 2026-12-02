@@ -3,7 +3,7 @@ title_tr: Kafede sipariş vermek
 scene: Bir kafede garsona sipariş veriliyor
 level: preA1
 category: cat-restaurant-cafe
-status: draft
+status: approved
 lines:
   - speaker: Garson
     en: Good morning! What would you like?

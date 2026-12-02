@@ -3,7 +3,7 @@ title_tr: "Doğum günü daveti"
 scene: "Bir arkadaş doğum günü partisine davet ediyor"
 level: A1
 category: cat-family-people
-status: draft
+status: approved
 lines:
   - speaker: "Ada"
     en: "Hi Ben! It's my birthday on Friday."

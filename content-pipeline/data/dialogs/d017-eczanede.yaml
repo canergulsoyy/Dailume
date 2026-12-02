@@ -3,7 +3,7 @@ title_tr: "Eczanede"
 scene: "Bir müşteri öksürük için ilaç alıyor"
 level: A2
 category: cat-health-doctor
-status: draft
+status: approved
 lines:
   - speaker: "Eczacı"
     en: "Hello, how can I help you?"

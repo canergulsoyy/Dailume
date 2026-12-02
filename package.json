@@ -86,7 +86,10 @@
     "e2e": "maestro test e2e",
     "content:skeleton": "tsx content-pipeline/skeleton.ts",
     "content:review": "tsx content-pipeline/review.ts",
-    "assets:icons": "node scripts/generate-icons.mjs"
+    "assets:icons": "node scripts/generate-icons.mjs",
+    "content:apply-enrich": "tsx content-pipeline/apply-enrich.ts",
+    "content:autoapprove": "tsx content-pipeline/autoapprove.ts",
+    "content:check-enrich": "tsx content-pipeline/check-enrich.ts"
   },
   "private": true,
   "jest": {

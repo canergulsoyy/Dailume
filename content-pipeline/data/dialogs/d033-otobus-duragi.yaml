@@ -3,7 +3,7 @@ title_tr: "Otobüs durağında"
 scene: "Bir yolcu hangi otobüsün merkeze gittiğini soruyor"
 level: A1
 category: cat-transport-travel
-status: draft
+status: approved
 lines:
   - speaker: "Yolcu"
     en: "Excuse me, does this bus go to the city center?"

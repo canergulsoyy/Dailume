@@ -19,7 +19,8 @@ Tam plan: docs/PLAN.md. Kararlar: docs/decisions/. Mobil tasarım ilkeleri: .cla
 - npm run content:build:dev              # taslaklar dahil (geliştirme)
 - npm run content:skeleton               # data/skeleton.txt -> words.csv (status=pending)
 - npm run content:enrich / content:audio # Claude API / TTS ile taslak içerik ve ses
-- npm run content:review                 # http://127.0.0.1:4321 taslak inceleme ve onay
+- npm run content:apply-enrich / content:autoapprove  # PSV taslaklarını uygula / otomatik kalite kapısıyla onayla
+- npm run content:review                 # http://127.0.0.1:4321 isteğe bağlı elle düzeltme
 - npm run assets:icons                   # ikon + açılış görseli (scripts/generate-icons.mjs)
 - npm run db:generate                    # şema değişince migration üret
 - npx expo export --platform ios         # Metro bundle doğrulaması

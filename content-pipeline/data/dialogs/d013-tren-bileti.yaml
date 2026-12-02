@@ -3,7 +3,7 @@ title_tr: "Tren bileti almak"
 scene: "Bir yolcu istasyonda gidiş-dönüş bilet alıyor"
 level: A2
 category: cat-transport-travel
-status: draft
+status: approved
 lines:
   - speaker: "Yolcu"
     en: "Hello, I'd like a return ticket to Ankara, please."

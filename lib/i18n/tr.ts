@@ -359,7 +359,7 @@ export const tr = {
     body: 'Dailume, Türkçe konuşanlar için widget ve bildirim öncelikli bir İngilizce kelime uygulamasıdır.',
     sources: 'İçerik kaynakları',
     contentNote:
-      'Bu sürümdeki kelime, cümle ve diyaloglar yapay zekâ desteğiyle taslak olarak hazırlanmıştır; editör kontrolü sürmektedir. Türkçe okunuşlar yaklaşıktır, doğru telaffuz için sesi dinle.',
+      'Bu sürümdeki kelime, cümle ve diyaloglar yapay zekâ ile üretilmiş ve otomatik kalite kontrollerinden geçirilmiştir; insan editör incelemesi yapılmamıştır, hata görürsen bize bildir. Türkçe okunuşlar yaklaşıktır, doğru telaffuz için sesi dinle.',
     noExternalSources: 'Şu anki içerik dış bir sözlük veya cümle veritabanından alınmamıştır.',
     tts: 'Sesler: cihazın metin okuma motoru',
   },

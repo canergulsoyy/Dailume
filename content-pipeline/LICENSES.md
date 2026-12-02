@@ -5,11 +5,11 @@ Her kaynak kullanılmadan önce lisans koşulları kontrol edilir ve buraya not 
 
 | Kaynak | Kullanım | Lisans | Durum |
 | --- | --- | --- | --- |
-| Proje içeriği (209 taslak + 2.561 bekleyen kelime, 45 cümle, 40 diyalog) | `data/*.csv`, `data/skeleton.txt`, `data/dialogs/*.yaml` | Proje içinde yazıldı (yapay zekâ taslağı) | **Taslak — insan kontrolü bekliyor** |
+| Proje içeriği (2.770 kelime, 45 cümle, 40 diyalog) | `data/*.csv`, `data/enrich/*.psv`, `data/skeleton.txt`, `data/dialogs/*.yaml` | Proje içinde yazıldı (yapay zekâ ile üretildi) | Onaylı — otomatik kalite kapısı (`content:autoapprove`), insan incelemesi yok (kullanıcı kararı, ADR 004) |
 | New General Service List (NGSL) | Sıklık sırası / kelime seçimi (planlanan) | CC BY-SA 4.0 | Henüz kullanılmadı |
 | Wiktionary | IPA kontrolü (planlanan) | CC BY-SA 4.0 | Henüz kullanılmadı |
 | Tatoeba | Örnek cümle çiftleri (planlanan) | CC BY 2.0 FR | Henüz kullanılmadı; atıf zorunlu |
-| Claude API (`content:enrich`) | Türkçe anlam / örnek taslakları | Anthropic ticari kullanım koşulları | İnsan kontrolü zorunlu |
+| Claude API (`content:enrich`) | Türkçe anlam / örnek taslakları | Anthropic ticari kullanım koşulları | Çıktılar otomatik kalite kapısından geçer; elle düzeltme `content:review` ile isteğe bağlı |
 | Google Cloud TTS (`content:audio`) | Kelime ve cümle sesleri | Sağlayıcı koşulları | **Ticari saklama/dağıtım izni doğrulanmalı** |
 | Seslendirme sanatçıları | Diyalog sesleri (planlanan) | Sözleşme ile | — |
 | Oxford 3000 / 5000 (© OUP, `docs/sources/`) | **Yalnız iç referans**: A1/A2 kapsam boşluklarını görmek için karşılaştırıldı | Ticari liste | İçe aktarılmadı; liste, sıralama veya seviye etiketleri kopyalanmadı. PDF'ler depoya girmez (.gitignore) |

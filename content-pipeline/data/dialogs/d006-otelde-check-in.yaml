@@ -3,7 +3,7 @@ title_tr: "Otelde check-in"
 scene: "Resepsiyonda rezervasyonlu bir odaya giriş yapılıyor"
 level: A2
 category: cat-airport-hotel
-status: draft
+status: approved
 lines:
   - speaker: "Resepsiyonist"
     en: "Good evening. Welcome to the Sea View Hotel."

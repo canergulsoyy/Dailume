@@ -3,7 +3,7 @@ title_tr: "Ev arkadaşı arıyorum"
 scene: "Bir öğrenci kiralık oda için arıyor"
 level: A2
 category: cat-home-objects
-status: draft
+status: approved
 lines:
   - speaker: "Kemal"
     en: "Hi, I'm calling about the room for rent."

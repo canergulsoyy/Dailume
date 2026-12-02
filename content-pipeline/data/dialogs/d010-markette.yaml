@@ -3,7 +3,7 @@ title_tr: "Markette alışveriş"
 scene: "Bir müşteri markette ürün arıyor"
 level: A1
 category: cat-shopping
-status: draft
+status: approved
 lines:
   - speaker: "Can"
     en: "Excuse me, where can I find the milk?"

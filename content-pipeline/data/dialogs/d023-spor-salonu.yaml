@@ -3,7 +3,7 @@ title_tr: "Spor salonuna kayıt"
 scene: "Bir kişi spor salonuna üye olmak istiyor"
 level: A2
 category: cat-hobbies-sports
-status: draft
+status: approved
 lines:
   - speaker: "Görevli"
     en: "Hi there! Are you interested in joining the gym?"

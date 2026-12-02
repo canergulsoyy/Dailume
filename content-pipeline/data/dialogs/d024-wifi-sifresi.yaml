@@ -3,7 +3,7 @@ title_tr: "Wi-Fi şifresi"
 scene: "Bir müşteri kafede internete bağlanmaya çalışıyor"
 level: A2
 category: cat-tech-phone
-status: draft
+status: approved
 lines:
   - speaker: "Müşteri"
     en: "Excuse me, do you have Wi-Fi here?"

@@ -3,7 +3,7 @@ title_tr: "Bavulum kayıp"
 scene: "Bir yolcu havalimanında kayıp bavulunu bildiriyor"
 level: A2
 category: cat-airport-hotel
-status: draft
+status: approved
 lines:
   - speaker: "Yolcu"
     en: "Excuse me, my suitcase didn't arrive."

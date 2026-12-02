@@ -3,7 +3,7 @@ title_tr: "Pazarda"
 scene: "Bir müşteri pazarda meyve alıyor"
 level: A1
 category: cat-shopping
-status: draft
+status: approved
 lines:
   - speaker: "Satıcı"
     en: "Fresh strawberries! Fresh peaches!"

@@ -3,7 +3,7 @@ title_tr: "Diş ağrısı"
 scene: "Bir hasta diş hekiminden acil randevu istiyor"
 level: A2
 category: cat-health-doctor
-status: draft
+status: approved
 lines:
   - speaker: "Sekreter"
     en: "Good morning, City Dental Clinic."
